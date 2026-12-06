@@ -1,0 +1,21 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "DR",
+  "accept_also": [],
+  "decoys": [
+   "Dagbladet Børsen",
+   "McKinsey & Company",
+   "Social Democrats",
+   "The Parliamentary Group of the Danish Socialdemocrats in the European Parliament"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Kolding",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

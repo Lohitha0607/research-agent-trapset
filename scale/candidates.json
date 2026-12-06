@@ -1,0 +1,1831 @@
+[
+ {
+  "name": "Frank Thomas",
+  "qid": "Q3082840",
+  "description": "American baseball player",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Frank_Thomas",
+  "current_employer": "Apple TV",
+  "start": "2023-06-01",
+  "older_employers": [
+   "Fox Sports"
+  ],
+  "schools": [
+   "Auburn University",
+   "Columbus High School"
+  ],
+  "birthplace": [
+   "Columbus"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": [
+   {
+    "desc": "American animator (1912-2004)",
+    "schools": [
+     "Chouinard Art Institute",
+     "Stanford University"
+    ],
+    "birthplace": [
+     "Santa Monica"
+    ]
+   },
+   {
+    "desc": "French music executive and lyricist",
+    "schools": [],
+    "birthplace": [
+     "Montpellier"
+    ]
+   },
+   {
+    "desc": "American football player and coach (1898-1954)",
+    "schools": [
+     "University of Notre Dame",
+     "Western Michigan University"
+    ],
+    "birthplace": [
+     "Muncie"
+    ]
+   },
+   {
+    "desc": "cartoonist",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "cricketer (1877-1924)",
+    "schools": [],
+    "birthplace": [
+     "Bristol"
+    ]
+   },
+   {
+    "desc": "American baseball player (1929–2023)",
+    "schools": [],
+    "birthplace": [
+     "Pittsburgh"
+    ]
+   },
+   {
+    "desc": "American singer-songwriter",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "Australian rules footballer (1905-2001)",
+    "schools": [],
+    "birthplace": [
+     "Kerang"
+    ]
+   },
+   {
+    "desc": "Barbadian cricketer (1924-2010)",
+    "schools": [],
+    "birthplace": [
+     "Saint Michael"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Don Hall",
+  "qid": "Q18921842",
+  "description": "American film director",
+  "occupation": "film director",
+  "article": "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)",
+  "current_employer": "Skydance Animation",
+  "start": "2024-01-01",
+  "older_employers": [
+   "Walt Disney Animation Studios"
+  ],
+  "schools": [
+   "University of Iowa"
+  ],
+  "birthplace": [
+   "Glenwood"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": [
+   {
+    "desc": "Canadian ice hockey player (1930-2017)",
+    "schools": [],
+    "birthplace": [
+     "Toronto"
+    ]
+   },
+   {
+    "desc": "Australian rules footballer",
+    "schools": [],
+    "birthplace": [
+     "Trafalgar"
+    ]
+   },
+   {
+    "desc": "American sound editor",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "American football coach",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "American politician",
+    "schools": [],
+    "birthplace": []
+   }
+  ]
+ },
+ {
+  "name": "Jeff Dean",
+  "qid": "Q6173703",
+  "description": "American computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Jeff_Dean",
+  "current_employer": "Discovery Loop",
+  "start": "2026-01-01",
+  "older_employers": [
+   "Google"
+  ],
+  "schools": [
+   "The Paideia School",
+   "University of Minnesota"
+  ],
+  "birthplace": [
+   "Hawaii"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": [
+   {
+    "desc": "musician",
+    "schools": [],
+    "birthplace": []
+   }
+  ]
+ },
+ {
+  "name": "Alan Armstrong",
+  "qid": "Q138781196",
+  "description": "American businessman and politician (born 1962)",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Alan_Armstrong",
+  "current_employer": "Constellation Energy",
+  "start": "2026-01-01",
+  "older_employers": [
+   "Williams Companies"
+  ],
+  "schools": [
+   "Bartlesville High School",
+   "University of Oklahoma"
+  ],
+  "birthplace": [
+   "McLennan County"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": [
+   {
+    "desc": "American children's writer and environmental lawyer",
+    "schools": [
+     "Haverford College",
+     "Princeton University",
+     "Yale Law School"
+    ],
+    "birthplace": []
+   }
+  ]
+ },
+ {
+  "name": "Jun Liu",
+  "qid": "Q6311502",
+  "description": "Chinese-American mathematician and statistician",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Jun_S._Liu",
+  "current_employer": "Tsinghua University",
+  "start": "2025-08-30",
+  "older_employers": [
+   "Stanford University"
+  ],
+  "schools": [
+   "Peking University",
+   "Rutgers University",
+   "University of Chicago"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": [
+   {
+    "desc": "Malaysian choreographer, singer, dancer",
+    "schools": [],
+    "birthplace": [
+     "Seremban"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "John Schulman",
+  "qid": "Q103236782",
+  "description": "American computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/John_Schulman",
+  "current_employer": "Thinking Machines Lab",
+  "start": "2025-02-01",
+  "older_employers": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "schools": [
+   "California Institute of Technology",
+   "University of California, Berkeley"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Martin Dougiamas",
+  "qid": "Q1794993",
+  "description": "Australian computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Martin_Dougiamas",
+  "current_employer": "Moodle",
+  "start": "2024-01-01",
+  "older_employers": [
+   "Curtin University",
+   "http://www.wikidata.org/.well-known/genid/77a4432c8a193780cf89f10b986a9f95"
+  ],
+  "schools": [
+   "Curtin University",
+   "University of Western Australia"
+  ],
+  "birthplace": [
+   "Perth"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Oriol Vinyals",
+  "qid": "Q47030267",
+  "description": "machine learning researcher",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Oriol_Vinyals",
+  "current_employer": "Discovery Loop",
+  "start": "2026-01-01",
+  "older_employers": [
+   "Google"
+  ],
+  "schools": [
+   "Carnegie Mellon University",
+   "Escola Sant Nicolau",
+   "Polytechnic University of Catalonia",
+   "University of California, Berkeley",
+   "University of California, San Diego"
+  ],
+  "birthplace": [
+   "Sabadell"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Niklas Elmqvist",
+  "qid": "Q58493999",
+  "description": "computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Niklas_Elmqvist",
+  "current_employer": "Aarhus University",
+  "start": "2023-07-01",
+  "older_employers": [
+   "Purdue University"
+  ],
+  "schools": [
+   "Chalmers University of Technology"
+  ],
+  "birthplace": [
+   "Sweden"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Charles Lee Isbell, Jr.",
+  "qid": "Q60215473",
+  "description": "American computationalist, researcher, and educator",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Charles_Lee_Isbell_Jr.",
+  "current_employer": "University of Illinois Urbana-Champaign",
+  "start": "2025-01-01",
+  "older_employers": [
+   "AT&T Labs",
+   "Georgia Tech",
+   "University of Wisconsin–Madison"
+  ],
+  "schools": [
+   "Benjamin Elijah Mays High School",
+   "Georgia Tech",
+   "Massachusetts Institute of Technology"
+  ],
+  "birthplace": [
+   "Chattanooga"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Yahtzee Croshaw",
+  "qid": "Q730941",
+  "description": "British video game journalist and author (born 1983)",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Yahtzee_Croshaw",
+  "current_employer": "Second Wind",
+  "start": "2023-11-07",
+  "older_employers": [
+   "The Escapist"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Rugby"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "William Fedus",
+  "qid": "Q112326380",
+  "description": "American machine learning researcher and entrepreneur, co-founder of Periodic Labs",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Liam_Fedus",
+  "current_employer": "Periodic Labs",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Google Brain",
+   "OpenAI"
+  ],
+  "schools": [
+   "Massachusetts Institute of Technology",
+   "University of California, San Diego",
+   "Université de Montréal"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Bogdan Nesvit",
+  "qid": "Q137917356",
+  "description": "entrepreneur and technology executive",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Bogdan_Nesvit",
+  "current_employer": "Holywater Tech",
+  "start": "2025-05-01",
+  "older_employers": [
+   "United Nations"
+  ],
+  "schools": [
+   "University College London",
+   "University of Oxford"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Jesús Manuel Muñoz Tejeda",
+  "qid": "Q134427017",
+  "description": "Spanish aerospace engineer and entrepreneur",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Jes%C3%BAs_Manuel_Mu%C3%B1oz_Tejeda",
+  "current_employer": "PERSEI Space",
+  "start": "2023-09-01",
+  "older_employers": [
+   "CERN",
+   "European Space Agency",
+   "Jet Propulsion Laboratory"
+  ],
+  "schools": [
+   "Delft University of Technology",
+   "IE University",
+   "Imperial College London",
+   "Stanford University",
+   "Technical University of Madrid",
+   "Universidad Carlos III de Madrid"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Håkan Samuelsson",
+  "qid": "Q1445880",
+  "description": "Swedish businessman",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/H%C3%A5kan_Samuelsson",
+  "current_employer": "Volvo Cars",
+  "start": "2025-01-01",
+  "older_employers": [
+   "MAN Truck & Bus",
+   "Scania"
+  ],
+  "schools": [
+   "Royal Institute of Technology"
+  ],
+  "birthplace": [
+   "Motala"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Pablo Isla",
+  "qid": "Q3391698",
+  "description": "Spanish lawyer and businessperson",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Pablo_Isla",
+  "current_employer": "Nestlé",
+  "start": "2025-10-01",
+  "older_employers": [
+   "Altadis",
+   "Directorate-General for State Assets",
+   "Inditex",
+   "Spanish Popular Bank"
+  ],
+  "schools": [
+   "Complutense University of Madrid",
+   "Our Lady of Remembrance College"
+  ],
+  "birthplace": [
+   "Madrid"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Erik Fyrwald",
+  "qid": "Q61471321",
+  "description": "American businessman",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Jon_Erik_Fyrwald",
+  "current_employer": "International Flavors & Fragrances",
+  "start": "2024-02-06",
+  "older_employers": [
+   "Syngenta Group"
+  ],
+  "schools": [],
+  "birthplace": [
+   "West Virginia"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Stefan Raab",
+  "qid": "Q6969",
+  "description": "German entertainer",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Stefan_Raab",
+  "current_employer": "RTL",
+  "start": "2024-01-01",
+  "older_employers": [
+   "ProSieben",
+   "VIVA Germany"
+  ],
+  "schools": [
+   "Aloisiuskolleg",
+   "Bielefeld University",
+   "University of Cologne"
+  ],
+  "birthplace": [
+   "Cologne"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Joi Ito",
+  "qid": "Q934616",
+  "description": "Japanese-American activist, entrepreneur, and venture capitalist",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Joi_Ito",
+  "current_employer": "Chiba Institute of Technology",
+  "start": "2023-07-01",
+  "older_employers": [
+   "Massachusetts Institute of Technology"
+  ],
+  "schools": [
+   "Keio University",
+   "Nishimachi International School",
+   "Tufts University",
+   "University of Chicago"
+  ],
+  "birthplace": [
+   "Kyoto"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Jamie Fly",
+  "qid": "Q111081541",
+  "description": "American business executive",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Jamie_Fly",
+  "current_employer": "Freedom House",
+  "start": "2026-01-01",
+  "older_employers": [
+   "Palantir Technologies",
+   "Radio Free Europe/Radio Liberty"
+  ],
+  "schools": [
+   "American University",
+   "Georgetown University"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Herman Smetanin",
+  "qid": "Q120029159",
+  "description": "Ukrainian politician (born 1992)",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Herman_Smetanin",
+  "current_employer": "Ukrainian Defense Industry",
+  "start": "2023-06-28",
+  "older_employers": [
+   "Kharkiv Morozov Machine Building Design Bureau",
+   "Malyshev Factory"
+  ],
+  "schools": [
+   "Igor Sikorsky Kyiv Polytechnic Institute",
+   "Kharkiv National Automobile and Highway University"
+  ],
+  "birthplace": [
+   "Kharkiv"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Julie Masino",
+  "qid": "Q135921908",
+  "description": "American executive, CEO and president of Cracker Barrel",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Julie_Masino",
+  "current_employer": "Cracker Barrel",
+  "start": "2023-07-01",
+  "older_employers": [
+   "Fisher-Price",
+   "Sprinkles Cupcakes",
+   "Starbucks",
+   "Taco Bell"
+  ],
+  "schools": [
+   "Miami University"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Mira Murati",
+  "qid": "Q116706551",
+  "description": "Albanian-American business executive (born 1988)",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Mira_Murati",
+  "current_employer": "Thinking Machines Lab",
+  "start": "2025-02-01",
+  "older_employers": [
+   "OpenAI"
+  ],
+  "schools": [
+   "Colby College",
+   "Dartmouth College",
+   "Pearson College UWC",
+   "Thayer School of Engineering"
+  ],
+  "birthplace": [
+   "Vlorë"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Domenico Casalino",
+  "qid": "Q16910059",
+  "description": "Italian businessman",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Domenico_Casalino",
+  "current_employer": "Luiss Business School",
+  "start": "2024-01-01",
+  "older_employers": [
+   "AC Group",
+   "Consip",
+   "ENAV",
+   "Ministry of Economy and Finance",
+   "Techno Sky"
+  ],
+  "schools": [
+   "Centre for Higher Defense Studies",
+   "Link Campus University",
+   "SIOI",
+   "Sapienza University of Rome"
+  ],
+  "birthplace": [
+   "Turin"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Ingrid Røynesdal",
+  "qid": "Q17107034",
+  "description": "Norwegian musician and managing director",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Ingrid_R%C3%B8ynesdal",
+  "current_employer": "National Museum of Art, Architecture and Design",
+  "start": "2023-10-01",
+  "older_employers": [
+   "Oslo Philharmonic"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Trondheim"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Michael Lohscheller",
+  "qid": "Q56509715",
+  "description": "German manager, CEO of Polestar",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Michael_Lohscheller",
+  "current_employer": "Polestar",
+  "start": "2024-01-01",
+  "older_employers": [
+   "Opel"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Bocholt"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Bjarne Corydon",
+  "qid": "Q879350",
+  "description": "Danish Social Democrat, politician, and media personality",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Bjarne_Corydon",
+  "current_employer": "DR",
+  "start": "2025-08-01",
+  "older_employers": [
+   "Dagbladet Børsen",
+   "McKinsey & Company",
+   "Social Democrats",
+   "The Parliamentary Group of the Danish Socialdemocrats in the European Parliament"
+  ],
+  "schools": [
+   "Aarhus University",
+   "Kolding Gymnasium"
+  ],
+  "birthplace": [
+   "Kolding"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Salim Ramji",
+  "qid": "Q142183933",
+  "description": "chief executive officer of Vanguard",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Salim_Ramji_(businessman)",
+  "current_employer": "The Vanguard Group",
+  "start": "2024-01-01",
+  "older_employers": [
+   "BlackRock"
+  ],
+  "schools": [
+   "University of Cambridge",
+   "University of Toronto"
+  ],
+  "birthplace": [
+   "British Columbia"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Rossy Ogawa",
+  "qid": "Q11350482",
+  "description": "Japanese businessman",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Rossy_Ogawa",
+  "current_employer": "Dream Star Fighting Marigold",
+  "start": "2024-01-01",
+  "older_employers": [
+   "World Wonder Ring Stardom"
+  ],
+  "schools": [
+   "Tokyo Visual Arts"
+  ],
+  "birthplace": [
+   "Chiba"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Maria Grazia Chiuri",
+  "qid": "Q25647315",
+  "description": "Italian fashion designer (born 1964)",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Maria_Grazia_Chiuri",
+  "current_employer": "Fendi",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Christian Dior",
+   "Valentino"
+  ],
+  "schools": [
+   "Istituto Europeo di Design"
+  ],
+  "birthplace": [
+   "Rome"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Juan Luis Cebrián",
+  "qid": "Q472956",
+  "description": "Spanish journalist and writer",
+  "occupation": "businessperson",
+  "article": "https://en.wikipedia.org/wiki/Juan_Luis_Cebri%C3%A1n",
+  "current_employer": "The Objective",
+  "start": "2024-04-04",
+  "older_employers": [
+   "Grupo PRISA",
+   "RTVE"
+  ],
+  "schools": [
+   "Colegio del Pilar",
+   "Escuela Oficial de Periodismo",
+   "Faculty of Information Sciences, Complutense University of Madrid",
+   "Faculty of Philosophy and Letters, Complutense University of Madrid"
+  ],
+  "birthplace": [
+   "Madrid"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Marcin Budkowski",
+  "qid": "Q11767508",
+  "description": "Polish engineer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Marcin_Budkowski",
+  "current_employer": "Cadillac Formula 1 Team",
+  "start": "2026-01-01",
+  "older_employers": [
+   "Alpine F1 Team",
+   "Fédération Internationale de l'Automobile",
+   "McLaren",
+   "Prost Grand Prix",
+   "Renault F1 Team",
+   "Scuderia Ferrari"
+  ],
+  "schools": [
+   "Imperial College London",
+   "Institut Supérieur de l'Aéronautique et de l'Espace",
+   "École polytechnique"
+  ],
+  "birthplace": [
+   "Warsaw"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Pedro Duque",
+  "qid": "Q448547",
+  "description": "Spanish astronaut and politician",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Pedro_Duque",
+  "current_employer": "Hispasat",
+  "start": "2023-12-19",
+  "older_employers": [
+   "Deimos Imaging",
+   "European Space Agency",
+   "GMV Innovating Solutions"
+  ],
+  "schools": [
+   "Technical University of Madrid"
+  ],
+  "birthplace": [
+   "Madrid"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Boris Murmann",
+  "qid": "Q29258294",
+  "description": "American electrical engineer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Boris_Murmann",
+  "current_employer": "University of Hawaiʻi at Mānoa",
+  "start": "2023-08-01",
+  "older_employers": [
+   "Stanford University"
+  ],
+  "schools": [
+   "University of California, Berkeley"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Alejandro Frangi Caregnato",
+  "qid": "Q29349052",
+  "description": "researcher",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Alejandro_Frangi",
+  "current_employer": "University of Manchester",
+  "start": "2023-07-01",
+  "older_employers": [
+   "University of Leeds"
+  ],
+  "schools": [],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Michaela Benthaus",
+  "qid": "Q137204362",
+  "description": "German aerospace engineer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Michaela_Benthaus",
+  "current_employer": "European Space Agency",
+  "start": "2024-01-01",
+  "older_employers": [
+   "German Aerospace Center"
+  ],
+  "schools": [
+   "Technical University of Munich"
+  ],
+  "birthplace": [
+   "Kiel"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Klaas Knot",
+  "qid": "Q631864",
+  "description": "Dutch economist (born 1967)",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Klaas_Knot",
+  "current_employer": "Peterson Institute for International Economics",
+  "start": "2025-01-01",
+  "older_employers": [
+   "De Nederlandsche Bank",
+   "International Monetary Fund"
+  ],
+  "schools": [
+   "Andreas College",
+   "University of Groningen"
+  ],
+  "birthplace": [
+   "Onderdendam"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Uta Schoenberg",
+  "qid": "Q41804512",
+  "description": "economist (University College London (UCL))",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Uta_Sch%C3%B6nberg",
+  "current_employer": "University of Hong Kong",
+  "start": "2023-07-01",
+  "older_employers": [
+   "University College London",
+   "University of Rochester"
+  ],
+  "schools": [
+   "Leibniz University Hannover",
+   "University College London"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Erika McEntarfer",
+  "qid": "Q124401973",
+  "description": "Commissioner of the U.S. Bureau of Labor Statistics",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Erika_McEntarfer",
+  "current_employer": "Stanford Institute for Economic Policy Research",
+  "start": "2025-11-01",
+  "older_employers": [
+   "Bureau of Labor Statistics"
+  ],
+  "schools": [
+   "Bard College",
+   "Virginia Tech"
+  ],
+  "birthplace": [
+   "upstate New York"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Clare Lombardelli",
+  "qid": "Q104719215",
+  "description": "British economist. Chief Economic Advisor and Director General Economics, HM Treasury, since 2018; Joint Head, Government Economic Service, since 2018",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Clare_Lombardelli",
+  "current_employer": "Bank of England",
+  "start": "2024-07-01",
+  "older_employers": [
+   "Organization for Economic Cooperation and Development"
+  ],
+  "schools": [
+   "London School of Economics and Political Science",
+   "Magdalen College"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Nadia Calviño",
+  "qid": "Q20535388",
+  "description": "Spanish economist and politician",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Nadia_Calvi%C3%B1o",
+  "current_employer": "European Investment Bank",
+  "start": "2024-01-01",
+  "older_employers": [
+   "European Commission",
+   "Ministry of Economy, Industry and Competitiveness"
+  ],
+  "schools": [
+   "Complutense University of Madrid",
+   "National University of Distance Education"
+  ],
+  "birthplace": [
+   "A Coruña"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Oleg Itskhoki",
+  "qid": "Q41799928",
+  "description": "Russian-American economist",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Oleg_Itskhoki",
+  "current_employer": "Harvard University",
+  "start": "2024-07-01",
+  "older_employers": [
+   "Princeton University",
+   "University of California, Los Angeles"
+  ],
+  "schools": [
+   "Harvard University",
+   "Lomonosov Moscow State University",
+   "New Economic School"
+  ],
+  "birthplace": [
+   "Moscow"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Céline Louche",
+  "qid": "Q55949318",
+  "description": "economist academic based in New Zealand",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/C%C3%A9line_Louche",
+  "current_employer": "University of Waikato",
+  "start": "2023-09-01",
+  "older_employers": [
+   "Erasmus University Rotterdam"
+  ],
+  "schools": [
+   "Aix-Marseille University",
+   "Erasmus University Rotterdam"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Nicola Phillips",
+  "qid": "Q106451013",
+  "description": "academic, administrator",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Nicola_Phillips",
+  "current_employer": "Adelaide University",
+  "start": "2026-01-12",
+  "older_employers": [
+   "King's College London"
+  ],
+  "schools": [
+   "London School of Economics and Political Science"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Danny Buijs",
+  "qid": "Q779338",
+  "description": "Dutch football manager and former footballer",
+  "occupation": "association football manager",
+  "article": "https://en.wikipedia.org/wiki/Danny_Buijs",
+  "current_employer": "Fortuna Sittard",
+  "start": "2023-07-01",
+  "older_employers": [
+   "FC Groningen"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Dordrecht"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Pellegrino Matarazzo",
+  "qid": "Q80310717",
+  "description": "American soccer coach",
+  "occupation": "association football manager",
+  "article": "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo",
+  "current_employer": "Real Sociedad",
+  "start": "2025-01-01",
+  "older_employers": [
+   "TSG 1899 Hoffenheim",
+   "VfB Stuttgart"
+  ],
+  "schools": [
+   "Fair Lawn High School"
+  ],
+  "birthplace": [
+   "Wayne"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Hong Wang",
+  "qid": "Q132968784",
+  "description": "Chinese mathematician (1991–)",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Hong_Wang",
+  "current_employer": "Institut des Hautes Études Scientifiques",
+  "start": "2025-09-01",
+  "older_employers": [
+   "Institute for Advanced Study",
+   "University of California, Los Angeles"
+  ],
+  "schools": [
+   "Massachusetts Institute of Technology",
+   "Peking University",
+   "École polytechnique"
+  ],
+  "birthplace": [
+   "Shazi Town, Pingle"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Dawid Kielak",
+  "qid": "Q57957939",
+  "description": "Polish mathematician and professor",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Dawid_Kielak",
+  "current_employer": "University of Oxford",
+  "start": "2023-10-01",
+  "older_employers": [
+   "Institute of Mathematics, Polish Academy of Sciences",
+   "University of Bonn",
+   "Universität Bielefeld Lehrstuhl Anorganische Chemie I"
+  ],
+  "schools": [
+   "University of Oxford"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Jacqueline Ramagge",
+  "qid": "Q69629883",
+  "description": "mathematician",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Jacqui_Ramagge",
+  "current_employer": "University of South Australia",
+  "start": "2023-07-31",
+  "older_employers": [
+   "Durham University"
+  ],
+  "schools": [
+   "University of Warwick"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Susanna Zimmermann",
+  "qid": "Q102536119",
+  "description": "Ph.D. Universität Basel 2016",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Susanna_Zimmermann",
+  "current_employer": "University of Basel",
+  "start": "2025-02-15",
+  "older_employers": [
+   "Paris-Saclay University",
+   "University of Angers"
+  ],
+  "schools": [
+   "University of Basel"
+  ],
+  "birthplace": [
+   "Canton of Glarus"
+  ],
+  "wikipedia_mentions_current_employer": true,
+  "namesakes": []
+ },
+ {
+  "name": "Tim Johnson",
+  "qid": "Q3991363",
+  "description": "American film director and animator",
+  "occupation": "film director",
+  "article": "https://en.wikipedia.org/wiki/Tim_Johnson_(film_director)",
+  "current_employer": "Warner Bros. Animation",
+  "start": "2025-01-01",
+  "older_employers": [
+   "DreamWorks Animation"
+  ],
+  "schools": [
+   "Northwestern University",
+   "Weinberg College of Arts and Sciences"
+  ],
+  "birthplace": [
+   "Chicago"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": [
+   {
+    "desc": "American professional racing cyclist",
+    "schools": [
+     "Lindsey Wilson University",
+     "Masconomet Regional High School"
+    ],
+    "birthplace": [
+     "Middleton"
+    ]
+   },
+   {
+    "desc": "American politician in Illinois (born 1946)",
+    "schools": [
+     "United States Military Academy",
+     "University of Illinois College of Law",
+     "University of Illinois Urbana-Champaign",
+     "Urbana High School"
+    ],
+    "birthplace": [
+     "Champaign"
+    ]
+   },
+   {
+    "desc": "American politician of South Dakota (1946–2024)",
+    "schools": [
+     "Michigan State University",
+     "University of South Dakota"
+    ],
+    "birthplace": [
+     "Canton"
+    ]
+   },
+   {
+    "desc": "American football player and coach",
+    "schools": [],
+    "birthplace": [
+     "Kansas City"
+    ]
+   },
+   {
+    "desc": "American player of American and Canadian football",
+    "schools": [],
+    "birthplace": [
+     "Fairfield"
+    ]
+   },
+   {
+    "desc": "American songwriter (1960–2012)",
+    "schools": [],
+    "birthplace": [
+     "Noti"
+    ]
+   },
+   {
+    "desc": "American baseball player and coach",
+    "schools": [],
+    "birthplace": [
+     "Grand Forks"
+    ]
+   },
+   {
+    "desc": "player of American football",
+    "schools": [
+     "Pennsylvania State University",
+     "Sarasota High School"
+    ],
+    "birthplace": [
+     "Sarasota"
+    ]
+   },
+   {
+    "desc": "New Zealand rugby union player",
+    "schools": [
+     "University of Canterbury"
+    ],
+    "birthplace": [
+     "Christchurch"
+    ]
+   },
+   {
+    "desc": "American male curler",
+    "schools": [],
+    "birthplace": [
+     "Hallock"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Tom McGrath",
+  "qid": "Q74227",
+  "description": "American voice actor, animator and film director",
+  "occupation": "film director",
+  "article": "https://en.wikipedia.org/wiki/Tom_McGrath_(animator)",
+  "current_employer": "Skydance Animation",
+  "start": "2026-01-01",
+  "older_employers": [
+   "DreamWorks Animation"
+  ],
+  "schools": [
+   "California Institute of the Arts",
+   "Meadowdale High School"
+  ],
+  "birthplace": [
+   "Lynnwood"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": [
+   {
+    "desc": "Scottish playwright and jazz pianist (1940-2009)",
+    "schools": [],
+    "birthplace": [
+     "Rutherglen"
+    ]
+   },
+   {
+    "desc": "American artist (born 1978)",
+    "schools": [
+     "Columbia University",
+     "Columbia University School of the Arts",
+     "Cooper Union"
+    ],
+    "birthplace": []
+   },
+   {
+    "desc": "American businessman",
+    "schools": [
+     "Harvard Business School",
+     "Harvard University",
+     "St. John's College High School"
+    ],
+    "birthplace": [
+     "Washington, D.C."
+    ]
+   },
+   {
+    "desc": "Irish hurler (1891–1958)",
+    "schools": [],
+    "birthplace": [
+     "Limerick"
+    ]
+   },
+   {
+    "desc": "Australian rugby league player",
+    "schools": [],
+    "birthplace": [
+     "Glebe"
+    ]
+   },
+   {
+    "desc": "Irish-American ultra-runner (born 1950)",
+    "schools": [],
+    "birthplace": [
+     "Ederney"
+    ]
+   },
+   {
+    "desc": "television producer",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "Irish hurler",
+    "schools": [],
+    "birthplace": []
+   },
+   {
+    "desc": "Irish hurler (1888–1977)",
+    "schools": [],
+    "birthplace": []
+   }
+  ]
+ },
+ {
+  "name": "Alan Miller",
+  "qid": "Q2830557",
+  "description": "American video game designer and programmer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Alan_Miller_(game_designer)",
+  "current_employer": "Mob Entertainment",
+  "start": "2023-11-01",
+  "older_employers": [
+   "Accolade",
+   "Skyworks Interactive"
+  ],
+  "schools": [
+   "University of California, Berkeley",
+   "University of California, Berkeley College of Engineering"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": [
+   {
+    "desc": "English footballer (1970-2021)",
+    "schools": [],
+    "birthplace": [
+     "Epping"
+    ]
+   },
+   {
+    "desc": "American football player (born 1937)",
+    "schools": [
+     "Boston University School of Law"
+    ],
+    "birthplace": [
+     "Mount Kisco"
+    ]
+   },
+   {
+    "desc": "American journalist",
+    "schools": [
+     "Wesleyan University"
+    ],
+    "birthplace": []
+   },
+   {
+    "desc": "Australian football coach (1925-2000)",
+    "schools": [],
+    "birthplace": [
+     "Colac"
+    ]
+   },
+   {
+    "desc": "",
+    "schools": [],
+    "birthplace": []
+   }
+  ]
+ },
+ {
+  "name": "David Sanchez",
+  "qid": "Q110317087",
+  "description": "French Formula One engineer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/David_Sanchez_(engineer)",
+  "current_employer": "Alpine F1 Team",
+  "start": "2024-05-02",
+  "older_employers": [
+   "Scuderia Ferrari"
+  ],
+  "schools": [
+   "École nationale supérieure de mécanique et d'aérotechnique"
+  ],
+  "birthplace": [
+   "Clermont-l'Hérault"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": [
+   {
+    "desc": "American activist",
+    "schools": [],
+    "birthplace": [
+     "Los Angeles"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Donald J. Patterson",
+  "qid": "Q102229135",
+  "description": "American computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Donald_J._Patterson",
+  "current_employer": "Defi Solutions and Services",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Blockpliance",
+   "University of California, Irvine",
+   "Westmont College"
+  ],
+  "schools": [
+   "Cornell University"
+  ],
+  "birthplace": [
+   "Rhode Island"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Douglas C. Schmidt",
+  "qid": "Q5301297",
+  "description": "American computer scientist and author",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Douglas_C._Schmidt",
+  "current_employer": "College of William & Mary",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Trinity College, Dublin",
+   "University of California, Irvine",
+   "Vanderbilt University",
+   "Washington University in St. Louis"
+  ],
+  "schools": [
+   "College of William & Mary",
+   "University of California, Irvine"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Paulo Pinheiro",
+  "qid": "Q7155279",
+  "description": "Brazilian-American computer scientist",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Paulo_Pinheiro",
+  "current_employer": "Instituto Piaget",
+  "start": "2023-09-01",
+  "older_employers": [
+   "Companhia de Saneamento de Minas Gerais",
+   "Rensselaer Polytechnic Institute",
+   "University of Texas at El Paso"
+  ],
+  "schools": [
+   "Federal University of Minas Gerais",
+   "Stanford University",
+   "University of Manchester",
+   "Victoria University of Manchester"
+  ],
+  "birthplace": [
+   "Rio de Janeiro"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Hubert Mara",
+  "qid": "Q97924674",
+  "description": "Austrian computer scientist, specialized in Archaeoinformatics",
+  "occupation": "computer scientist",
+  "article": "https://en.wikipedia.org/wiki/Hubert_Mara",
+  "current_employer": "Freie Universität Berlin",
+  "start": "2024-08-15",
+  "older_employers": [
+   "Heidelberg University",
+   "Mainz University of Applied Sciences",
+   "Martin Luther University Halle-Wittenberg",
+   "University of Florence"
+  ],
+  "schools": [
+   "Heidelberg University",
+   "Higher technical school of applied science Wiener Neustadt",
+   "TU Wien"
+  ],
+  "birthplace": [
+   "Neunkirchen"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Diogo Mónica",
+  "qid": "Q111948997",
+  "description": "Portuguese-American entrepreneur, investor, and computer scientist",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Diogo_M%C3%B3nica",
+  "current_employer": "Haun Ventures",
+  "start": "2024-01-01",
+  "older_employers": [
+   "Block, Inc.",
+   "Docker"
+  ],
+  "schools": [
+   "Instituto Superior Técnico"
+  ],
+  "birthplace": [
+   "California"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Szymon Midera",
+  "qid": "Q125526669",
+  "description": "Polish banker and businessman",
+  "occupation": "entrepreneur",
+  "article": "https://en.wikipedia.org/wiki/Szymon_Midera",
+  "current_employer": "Powszechna Kasa Oszczędności Bank Polski",
+  "start": "2024-03-26",
+  "older_employers": [
+   "Bank Pocztowy",
+   "mBank"
+  ],
+  "schools": [
+   "University of Łódź"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Günther Steiner",
+  "qid": "Q9282722",
+  "description": "former team principal of Haas F1 Team",
+  "occupation": "chief executive officer",
+  "article": "https://en.wikipedia.org/wiki/Guenther_Steiner",
+  "current_employer": "Tech3 Racing",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Haas F1 Team",
+   "Jaguar Racing",
+   "Opel Performance Center"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Merano"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Adrian Newey",
+  "qid": "Q173380",
+  "description": "British Formula One engineer",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Adrian_Newey",
+  "current_employer": "Aston Martin F1 Team",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Leyton House Racing",
+   "McLaren",
+   "Williams Racing"
+  ],
+  "schools": [
+   "Repton School",
+   "University of Southampton"
+  ],
+  "birthplace": [
+   "Stratford-upon-Avon"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Anna Menon",
+  "qid": "Q110916349",
+  "description": "American aerospace engineer, astronaut on Polaris Dawn space mission",
+  "occupation": "engineer",
+  "article": "https://en.wikipedia.org/wiki/Anna_Menon",
+  "current_employer": "National Aeronautics and Space Administration",
+  "start": "2025-09-01",
+  "older_employers": [
+   "Duke University",
+   "SpaceX",
+   "Texas A&M University",
+   "Wyle Laboratories"
+  ],
+  "schools": [
+   "Duke University",
+   "Texas Christian University"
+  ],
+  "birthplace": [
+   "Houston"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Augusto Álvarez Rodrich",
+  "qid": "Q4821342",
+  "description": "Peruvian economist and journalist",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Augusto_%C3%81lvarez_Rodrich",
+  "current_employer": "América Television",
+  "start": "2026-01-01",
+  "older_employers": [
+   "La República",
+   "Latina Televisión",
+   "Perú.21"
+  ],
+  "schools": [
+   "John F. Kennedy School of Government",
+   "Northwestern University",
+   "Stanford University"
+  ],
+  "birthplace": [
+   "Lima"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Stephanie Shipp",
+  "qid": "Q60161916",
+  "description": "American economist and social statistician",
+  "occupation": "economist",
+  "article": "https://en.wikipedia.org/wiki/Stephanie_Shipp",
+  "current_employer": "Iowa State University",
+  "start": "2024-01-01",
+  "older_employers": [
+   "Board of Governors of the Federal Reserve System",
+   "Bureau of Labor Statistics",
+   "Institute for Defense Analyses",
+   "United States Census Bureau"
+  ],
+  "schools": [
+   "George Washington University",
+   "Trinity College"
+  ],
+  "birthplace": [],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Jürgen Klopp",
+  "qid": "Q83106",
+  "description": "German association football manager",
+  "occupation": "association football manager",
+  "article": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp",
+  "current_employer": "German Football Association",
+  "start": "2026-08-15",
+  "older_employers": [
+   "1. FSV Mainz 05",
+   "Borussia Dortmund",
+   "Liverpool F.C.",
+   "Red Bull GmbH"
+  ],
+  "schools": [
+   "Goethe University Frankfurt"
+  ],
+  "birthplace": [
+   "Stuttgart"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Javier Ribalta",
+  "qid": "Q56681835",
+  "description": "Spanish football manager",
+  "occupation": "association football manager",
+  "article": "https://en.wikipedia.org/wiki/Javier_Ribalta",
+  "current_employer": "AEK Athens F.C.",
+  "start": "2024-10-09",
+  "older_employers": [
+   "AC Milan",
+   "FC Zenit Saint Petersburg",
+   "Juventus FC",
+   "Manchester United F.C.",
+   "Novara Calcio",
+   "Olympique de Marseille",
+   "Parma Calcio 1913",
+   "Torino FC"
+  ],
+  "schools": [],
+  "birthplace": [
+   "Barcelona"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "John Musker",
+  "qid": "Q735440",
+  "description": "American animation director (born 1953)",
+  "occupation": "film director",
+  "article": "https://en.wikipedia.org/wiki/John_Musker",
+  "current_employer": "Warner Bros. Pictures Animation",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Walt Disney Animation Studios"
+  ],
+  "schools": [
+   "California Institute of the Arts",
+   "Loyola Academy",
+   "Northwestern University",
+   "Weinberg College of Arts and Sciences"
+  ],
+  "birthplace": [
+   "Chicago"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Ron Clements",
+  "qid": "Q930209",
+  "description": "American animation director (born 1953)",
+  "occupation": "film director",
+  "article": "https://en.wikipedia.org/wiki/Ron_Clements",
+  "current_employer": "Warner Bros. Pictures Animation",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Walt Disney Animation Studios"
+  ],
+  "schools": [
+   "Bishop Heelan Catholic High School"
+  ],
+  "birthplace": [
+   "Sioux City"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Svitlana Mayboroda",
+  "qid": "Q21642769",
+  "description": "Ukrainian mathematician and professor at ETH Zurich",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Svitlana_Mayboroda",
+  "current_employer": "Institute for Theoretical Study, ITS, ETH Zurich",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Ohio State University",
+   "Purdue University"
+  ],
+  "schools": [
+   "National University of Kharkiv",
+   "University of Missouri"
+  ],
+  "birthplace": [
+   "Kharkiv"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ },
+ {
+  "name": "Jaqueline Godoy Mesquita",
+  "qid": "Q95733486",
+  "description": "Brazilian mathematician",
+  "occupation": "mathematician",
+  "article": "https://en.wikipedia.org/wiki/Jaqueline_Mesquita",
+  "current_employer": "University of Campinas",
+  "start": "2025-01-01",
+  "older_employers": [
+   "Ribeirão Preto School of Philosophy, Science and Literature of the University of São Paulo"
+  ],
+  "schools": [
+   "University of São Paulo"
+  ],
+  "birthplace": [
+   "Boa Vista"
+  ],
+  "wikipedia_mentions_current_employer": false,
+  "namesakes": []
+ }
+]

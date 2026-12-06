@@ -1,0 +1,12 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Freedom House",
+  "accept_also": [],
+  "decoys": [
+   "Palantir Technologies",
+   "Radio Free Europe/Radio Liberty"
+  ],
+  "trap": "stale"
+ }
+]

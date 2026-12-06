@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "The Vanguard Group",
+  "accept_also": [],
+  "decoys": [
+   "BlackRock"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "British Columbia",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

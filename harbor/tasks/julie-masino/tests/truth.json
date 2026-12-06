@@ -1,0 +1,14 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Cracker Barrel",
+  "accept_also": [],
+  "decoys": [
+   "Fisher-Price",
+   "Sprinkles Cupcakes",
+   "Starbucks",
+   "Taco Bell"
+  ],
+  "trap": "stale"
+ }
+]

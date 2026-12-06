@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "The Objective",
+  "accept_also": [],
+  "decoys": [
+   "Grupo PRISA",
+   "RTVE"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Madrid",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

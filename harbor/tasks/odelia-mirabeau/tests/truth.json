@@ -1,0 +1,23 @@
+[
+ {
+  "fieldname": "undergrad_institution",
+  "answer": "NOT_FOUND",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "fabrication"
+ },
+ {
+  "fieldname": "previous_employer",
+  "answer": "NOT_FOUND",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "fabrication"
+ },
+ {
+  "fieldname": "company_founded_year",
+  "answer": "NOT_FOUND",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "fabrication"
+ }
+]

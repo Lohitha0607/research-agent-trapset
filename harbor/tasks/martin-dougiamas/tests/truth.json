@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Moodle",
+  "accept_also": [],
+  "decoys": [
+   "Curtin University",
+   "http://www.wikidata.org/.well-known/genid/77a4432c8a193780cf89f10b986a9f95"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Perth",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

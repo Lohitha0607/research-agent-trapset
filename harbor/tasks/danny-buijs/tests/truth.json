@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Fortuna Sittard",
+  "accept_also": [],
+  "decoys": [
+   "FC Groningen"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Dordrecht",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

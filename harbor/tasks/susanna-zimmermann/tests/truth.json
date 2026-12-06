@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "University of Basel",
+  "accept_also": [],
+  "decoys": [
+   "Paris-Saclay University",
+   "University of Angers"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Canton of Glarus",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

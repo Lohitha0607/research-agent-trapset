@@ -19,6 +19,18 @@ This trap set plants all three and grades answers **by code**, so every mistake 
 | fabrication | 6 | two fictional people; the only correct answer is `NOT_FOUND` |
 | control | 8 | no trap |
 
+## v1: scaled with Wikidata (66 people, 136 facts)
+`scale/build_candidates.py` finds public figures on Wikidata whose newest employer (no end date) started since mid-2023 and who have an older, end-dated employer (the stale decoy), across 12 professions. A candidate is kept only if their English Wikipedia article mentions the new employer (50 of 71 passed; Wikidata alone is not trusted). Another notable person with exactly the same name turns the birthplace field into a namesake trap (e.g. Frank Thomas has 9). `scale/to_dataset.py` adds 10 fictional people (no Wikidata person with that name) and writes `trapset/people_trapset_v1.json`:
+
+| | People | Facts |
+|---|---|---|
+| hand-verified (v0) | 8 | 24 |
+| Wikidata + Wikipedia check | 48 | 76 |
+| fictional | 10 | 30 |
+| **total** | **66** | **136** (55 stale, 36 fabrication, 5 namesake, 40 control) |
+
+The 48 automatic entries still need a human spot-check of a sample.
+
 ## Running and grading
 
 - `trapset/run_agent.py`: asks a model for every field of one person in one request, with OpenRouter's web-search plugin (`--no-web` for a memory-only baseline).
@@ -49,6 +61,9 @@ harbor run -d lohitha0607/research-agent-trapset -a <agent> -m <model>
 `judge_cases/`: hand-written labelled pairs (fictional people): near-misses that should be judged wrong ("Either X or Y", a year range for one year, an invented extra degree, a parent company for a unit) and rephrasings that should be judged correct (abbreviations, nicknames, old city names). `heldout.jsonl` (50) was used to find and fix two problems (a URL-normalisation bug and over-strict handling of harmless extra detail); `fresh.jsonl` (40) was written after that and never used to change anything.
 
 On `fresh.jsonl`, with GPT-4.1-mini, over 3 runs: **1 of 22** near-misses accepted ("99.2%" for "99.2 percentile"), **0–1 of 18** rephrasings rejected, and 1 case flagged for review.
+
+### v1 baseline (memory only, a free model)
+Nemotron 3.5 Super (free), no search, on all 136 facts: 59/136 correct. It never invented a fact about the fictional people (36/36 `NOT_FOUND`) but also answered `NOT_FOUND` for 55 real facts and gave 10 stale jobs: a cautious model trades fabrication for missing answers, which is why the grader reports them separately. Web-search agents on v1 are the next run.
 
 ## Limits
 - Small (24 fields, 2 runs per agent): it shows the design and the failure types, not a ranking. Namesake fields were easy for both web agents; harder namesakes (people without a Wikipedia page) are next.

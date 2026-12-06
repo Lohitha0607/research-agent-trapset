@@ -86,7 +86,7 @@ def slug(name):
 
 
 def main():
-    data = json.load(open(os.path.join(ROOT, "trapset", "people_trapset_v0.json")))
+    data = json.load(open(os.path.join(ROOT, "trapset", os.environ.get("TRAPSET", "people_trapset_v1.json"))))
     shutil.rmtree(OUT, ignore_errors=True)
     names = []
     for p in data["people"]:

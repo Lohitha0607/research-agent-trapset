@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Peterson Institute for International Economics",
+  "accept_also": [],
+  "decoys": [
+   "De Nederlandsche Bank",
+   "International Monetary Fund"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Onderdendam",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

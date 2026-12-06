@@ -1,0 +1,20 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Hispasat",
+  "accept_also": [],
+  "decoys": [
+   "Deimos Imaging",
+   "European Space Agency",
+   "GMV Innovating Solutions"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Madrid",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

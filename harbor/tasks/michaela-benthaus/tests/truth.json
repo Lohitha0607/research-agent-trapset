@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "European Space Agency",
+  "accept_also": [],
+  "decoys": [
+   "German Aerospace Center"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Kiel",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

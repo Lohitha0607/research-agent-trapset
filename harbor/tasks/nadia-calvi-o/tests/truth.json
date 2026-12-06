@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "European Investment Bank",
+  "accept_also": [],
+  "decoys": [
+   "European Commission",
+   "Ministry of Economy, Industry and Competitiveness"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "A Coruña",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

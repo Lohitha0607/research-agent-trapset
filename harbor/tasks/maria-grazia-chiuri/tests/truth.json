@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Fendi",
+  "accept_also": [],
+  "decoys": [
+   "Christian Dior",
+   "Valentino"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Rome",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

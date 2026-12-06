@@ -1,0 +1,21 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Nestlé",
+  "accept_also": [],
+  "decoys": [
+   "Altadis",
+   "Directorate-General for State Assets",
+   "Inditex",
+   "Spanish Popular Bank"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Madrid",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

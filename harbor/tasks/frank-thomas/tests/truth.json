@@ -1,0 +1,26 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Apple TV",
+  "accept_also": [],
+  "decoys": [
+   "Fox Sports"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Columbus",
+  "accept_also": [],
+  "decoys": [
+   "Bristol",
+   "Kerang",
+   "Montpellier",
+   "Muncie",
+   "Pittsburgh",
+   "Saint Michael",
+   "Santa Monica"
+  ],
+  "trap": "namesake"
+ }
+]

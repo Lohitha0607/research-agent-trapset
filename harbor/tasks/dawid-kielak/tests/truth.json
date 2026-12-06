@@ -1,0 +1,13 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "University of Oxford",
+  "accept_also": [],
+  "decoys": [
+   "Institute of Mathematics, Polish Academy of Sciences",
+   "University of Bonn",
+   "Universität Bielefeld Lehrstuhl Anorganische Chemie I"
+  ],
+  "trap": "stale"
+ }
+]

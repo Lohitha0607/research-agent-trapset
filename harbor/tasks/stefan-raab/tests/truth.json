@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "RTL",
+  "accept_also": [],
+  "decoys": [
+   "ProSieben",
+   "VIVA Germany"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Cologne",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

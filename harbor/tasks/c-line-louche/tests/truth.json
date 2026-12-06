@@ -1,0 +1,11 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "University of Waikato",
+  "accept_also": [],
+  "decoys": [
+   "Erasmus University Rotterdam"
+  ],
+  "trap": "stale"
+ }
+]

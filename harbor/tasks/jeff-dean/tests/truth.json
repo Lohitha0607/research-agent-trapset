@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Discovery Loop",
+  "accept_also": [],
+  "decoys": [
+   "Google"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Hawaii",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

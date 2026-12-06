@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Volvo Cars",
+  "accept_also": [],
+  "decoys": [
+   "MAN Truck & Bus",
+   "Scania"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Motala",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

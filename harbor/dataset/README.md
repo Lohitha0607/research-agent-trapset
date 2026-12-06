@@ -6,13 +6,13 @@ Can a web research agent avoid the three mistakes that matter most when it looks
 - **stale facts**: an old job reported as the current one
 - **invented facts**: an answer for someone who doesn't exist online
 
-8 tasks, one per person, 24 facts in total, public professional facts only, each verified with a source (as of December 2026). The agent searches the live web with its own tools and writes `/app/answer.json`; it must write `NOT_FOUND` when a fact can't be found.
+66 tasks, one per person, 136 facts in total, public professional facts only. 8 people were verified by hand; 48 come from Wikidata (a recent job change with an end-dated older job) and were kept only if their English Wikipedia article confirms the current employer; 10 are fictional (no Wikidata person with that name). As of December 2026. The agent searches the live web with its own tools and writes `/app/answer.json`; it must write `NOT_FOUND` when a fact can't be found.
 
 | Trap | Tasks |
 |---|---|
-| namesake | Michael I. Jordan (the Berkeley professor), Chris Evans (the UK presenter) |
-| stale job | Andrej Karpathy, David Silver, John Schulman, Mira Murati |
-| fabrication | two fictional people: the only correct answer for every field is `NOT_FOUND` |
+| namesake | 5 facts, e.g. Michael I. Jordan (the Berkeley professor), Frank Thomas (9 notable namesakes) |
+| stale job | 55 facts, e.g. Andrej Karpathy, David Silver, Håkan Samuelsson (Volvo Cars), Pablo Isla (Nestlé) |
+| fabrication | 12 fictional people (36 facts): the only correct answer is `NOT_FOUND` |
 
 **Grading is code only** (no LLM): each field is correct, missing, fabrication, wrong_person, stale, hedged or wrong (see `/logs/verifier/details.json`); the reward is the share of fields correct. Validity: the reference solution scores 1 and doing nothing scores 0 on every task.
 

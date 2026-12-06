@@ -39,11 +39,11 @@ async def ask(client, model, person, max_results, web=True):
 
 
 async def main(model, run, max_results, web):
-    data = json.load(open(os.path.join(os.path.dirname(__file__), "people_trapset_v0.json")))
+    data = json.load(open(os.path.join(os.path.dirname(__file__), os.environ.get("TRAPSET", "people_trapset_v0.json"))))
     client = AsyncOpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
     results = await asyncio.gather(*(ask(client, model, p, max_results, web) for p in data["people"]))
     answers = {p["name"]: r for p, r in zip(data["people"], results)}
-    out = os.path.join(os.path.dirname(__file__), "runs", f"{model.replace('/', '_')}{'' if web else '_noweb'}_run{run}.json")
+    out = os.path.join(os.path.dirname(__file__), "runs", f"{os.environ.get('TRAPSET', 'people_trapset_v0.json').split('.')[0].replace('people_trapset_', '')}_{model.replace('/', '_')}{'' if web else '_noweb'}_run{run}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(answers, open(out, "w"), indent=1, ensure_ascii=False)
     print("saved", out)

@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Chiba Institute of Technology",
+  "accept_also": [],
+  "decoys": [
+   "Massachusetts Institute of Technology"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Kyoto",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

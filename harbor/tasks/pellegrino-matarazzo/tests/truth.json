@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Real Sociedad",
+  "accept_also": [],
+  "decoys": [
+   "TSG 1899 Hoffenheim",
+   "VfB Stuttgart"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Wayne",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

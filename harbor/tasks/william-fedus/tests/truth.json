@@ -1,0 +1,12 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Periodic Labs",
+  "accept_also": [],
+  "decoys": [
+   "Google Brain",
+   "OpenAI"
+  ],
+  "trap": "stale"
+ }
+]

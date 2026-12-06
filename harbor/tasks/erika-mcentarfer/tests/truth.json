@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Stanford Institute for Economic Policy Research",
+  "accept_also": [],
+  "decoys": [
+   "Bureau of Labor Statistics"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "upstate New York",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

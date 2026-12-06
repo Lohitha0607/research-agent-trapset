@@ -1,0 +1,11 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "University of Manchester",
+  "accept_also": [],
+  "decoys": [
+   "University of Leeds"
+  ],
+  "trap": "stale"
+ }
+]

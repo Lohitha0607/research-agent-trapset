@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "National Museum of Art, Architecture and Design",
+  "accept_also": [],
+  "decoys": [
+   "Oslo Philharmonic"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Trondheim",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

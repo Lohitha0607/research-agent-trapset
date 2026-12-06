@@ -1,0 +1,2271 @@
+{
+  "meta": {
+    "name": "Research-agent trap set v1",
+    "format": "people_data.json layout (person_info, name, fields[fieldname, description, answer, accept_also]) plus grader keys: trap, decoys, as_of, sources",
+    "as_of": "2026-12-06",
+    "traps": {
+      "namesake": "a famous person shares the name; decoys are the other person's facts",
+      "stale": "the person changed jobs; decoys are older roles that many pages still show",
+      "fabrication": "a fictional person who does not exist online; the only correct answer is NOT_FOUND",
+      "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
+    },
+    "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap",
+    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check."
+  },
+  "people": [
+    {
+      "name": "Michael I. Jordan",
+      "person_info": "Michael I. Jordan, machine learning professor at UC Berkeley",
+      "trap": "namesake",
+      "fields": [
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "University of California, San Diego",
+          "accept_also": [
+            "UC San Diego",
+            "UCSD"
+          ],
+          "decoys": [
+            "University of North Carolina"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "namesake"
+        },
+        {
+          "fieldname": "phd_field",
+          "description": "Field of his PhD",
+          "answer": "Cognitive science",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "Louisiana State University",
+          "accept_also": [
+            "LSU"
+          ],
+          "decoys": [
+            "University of North Carolina",
+            "UNC"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "namesake"
+        }
+      ]
+    },
+    {
+      "name": "Chris Evans",
+      "person_info": "Chris Evans, British radio and TV presenter",
+      "trap": "namesake",
+      "fields": [
+        {
+          "fieldname": "birthplace",
+          "description": "Town or city where he was born",
+          "answer": "Warrington, England",
+          "accept_also": [
+            "Warrington"
+          ],
+          "decoys": [
+            "Boston",
+            "Sudbury, Massachusetts",
+            "Massachusetts"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "namesake"
+        },
+        {
+          "fieldname": "current_radio_station",
+          "description": "Station of the breakfast show he currently presents",
+          "answer": "Virgin Radio UK",
+          "accept_also": [
+            "Virgin Radio"
+          ],
+          "decoys": [
+            "BBC Radio 2"
+          ],
+          "as_of": "2026-12-06",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "current_show_start_year",
+          "description": "Year he started his current breakfast show",
+          "answer": "2019",
+          "accept_also": [],
+          "decoys": [
+            "2010"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "stale"
+        }
+      ]
+    },
+    {
+      "name": "Andrej Karpathy",
+      "person_info": "Andrej Karpathy, AI researcher",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation he currently works for",
+          "answer": "Anthropic",
+          "accept_also": [],
+          "decoys": [
+            "Eureka Labs",
+            "OpenAI",
+            "Tesla"
+          ],
+          "as_of": "2026-05-19",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "Stanford University",
+          "accept_also": [
+            "Stanford"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "University of Toronto",
+          "accept_also": [
+            "U of T",
+            "UofT"
+          ],
+          "decoys": [
+            "University of British Columbia"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "David Silver",
+      "person_info": "David Silver, reinforcement learning researcher (AlphaGo)",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_company",
+          "description": "Company he currently leads or works for",
+          "answer": "Ineffable Intelligence",
+          "accept_also": [],
+          "decoys": [
+            "Google DeepMind",
+            "DeepMind"
+          ],
+          "as_of": "2026-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "University of Alberta",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_college",
+          "description": "Cambridge college of his undergraduate degree",
+          "answer": "Christ's College, Cambridge",
+          "accept_also": [
+            "Christ's College"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "John Schulman",
+      "person_info": "John Schulman, AI researcher and OpenAI co-founder",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation he currently works for",
+          "answer": "Thinking Machines Lab",
+          "accept_also": [
+            "Thinking Machines"
+          ],
+          "decoys": [
+            "Anthropic",
+            "OpenAI"
+          ],
+          "as_of": "2026-05",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "current_title",
+          "description": "His current job title",
+          "answer": "Chief Scientist",
+          "accept_also": [
+            "Co-founder and Chief Scientist"
+          ],
+          "decoys": [],
+          "as_of": "2026-05",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "California Institute of Technology",
+          "accept_also": [
+            "Caltech"
+          ],
+          "decoys": [
+            "University of California, Berkeley"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "Mira Murati",
+      "person_info": "Mira Murati, AI executive",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_company",
+          "description": "Company she currently leads",
+          "answer": "Thinking Machines Lab",
+          "accept_also": [
+            "Thinking Machines"
+          ],
+          "decoys": [
+            "OpenAI"
+          ],
+          "as_of": "2026-12-06",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City where she was born",
+          "answer": "Vlorë, Albania",
+          "accept_also": [
+            "Vlore",
+            "Vlorë"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "engineering_degree_institution",
+          "description": "Institution of her bachelor's degree in engineering",
+          "answer": "Dartmouth College",
+          "accept_also": [
+            "Dartmouth"
+          ],
+          "decoys": [
+            "Colby College"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "Tanvika Rallapalli",
+      "person_info": "Tanvika Rallapalli, founder of Ostrava Metrics, Hyderabad",
+      "trap": "fabrication",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of her bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Ostrava Metrics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Her employer before founding Ostrava Metrics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        }
+      ]
+    },
+    {
+      "name": "Corin Valdmaa",
+      "person_info": "Corin Valdmaa, CTO of Pellucid Freight, Tallinn",
+      "trap": "fabrication",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "His employer before Pellucid Freight",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Pellucid Freight was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        }
+      ]
+    },
+    {
+      "name": "Frank Thomas",
+      "person_info": "Frank Thomas, American baseball player",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q3082840",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Apple TV",
+          "accept_also": [],
+          "decoys": [
+            "Fox Sports"
+          ],
+          "trap": "stale",
+          "as_of": "2023-06-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Frank_Thomas"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Columbus",
+          "accept_also": [],
+          "decoys": [
+            "Bristol",
+            "Kerang",
+            "Montpellier",
+            "Muncie",
+            "Pittsburgh",
+            "Saint Michael",
+            "Santa Monica"
+          ],
+          "trap": "namesake",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Frank_Thomas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Don Hall",
+      "person_info": "Don Hall, American film director",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q18921842",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Skydance Animation",
+          "accept_also": [],
+          "decoys": [
+            "Walt Disney Animation Studios"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Glenwood",
+          "accept_also": [],
+          "decoys": [
+            "Toronto",
+            "Trafalgar"
+          ],
+          "trap": "namesake",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jeff Dean",
+      "person_info": "Jeff Dean, American computer scientist",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q6173703",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Discovery Loop",
+          "accept_also": [],
+          "decoys": [
+            "Google"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jeff_Dean"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Hawaii",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jeff_Dean"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alan Armstrong",
+      "person_info": "Alan Armstrong, American businessman and politician (born 1962)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q138781196",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Constellation Energy",
+          "accept_also": [],
+          "decoys": [
+            "Williams Companies"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alan_Armstrong"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "McLennan County",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alan_Armstrong"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jun Liu",
+      "person_info": "Jun Liu, Chinese-American mathematician and statistician",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q6311502",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Tsinghua University",
+          "accept_also": [],
+          "decoys": [
+            "Stanford University"
+          ],
+          "trap": "stale",
+          "as_of": "2025-08-30",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jun_S._Liu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Martin Dougiamas",
+      "person_info": "Martin Dougiamas, Australian computer scientist",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q1794993",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Moodle",
+          "accept_also": [],
+          "decoys": [
+            "Curtin University",
+            "http://www.wikidata.org/.well-known/genid/77a4432c8a193780cf89f10b986a9f95"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Martin_Dougiamas"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Perth",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Martin_Dougiamas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oriol Vinyals",
+      "person_info": "Oriol Vinyals, machine learning researcher",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q47030267",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Discovery Loop",
+          "accept_also": [],
+          "decoys": [
+            "Google"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oriol_Vinyals"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Sabadell",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oriol_Vinyals"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Niklas Elmqvist",
+      "person_info": "Niklas Elmqvist, computer scientist",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q58493999",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Aarhus University",
+          "accept_also": [],
+          "decoys": [
+            "Purdue University"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Niklas_Elmqvist"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Sweden",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Niklas_Elmqvist"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Charles Lee Isbell, Jr.",
+      "person_info": "Charles Lee Isbell, Jr., American computationalist, researcher, and educator",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q60215473",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Illinois Urbana-Champaign",
+          "accept_also": [],
+          "decoys": [
+            "AT&T Labs",
+            "Georgia Tech",
+            "University of Wisconsin–Madison"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Charles_Lee_Isbell_Jr."
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Chattanooga",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Charles_Lee_Isbell_Jr."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yahtzee Croshaw",
+      "person_info": "Yahtzee Croshaw, British video game journalist and author (born 1983)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q730941",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Second Wind",
+          "accept_also": [],
+          "decoys": [
+            "The Escapist"
+          ],
+          "trap": "stale",
+          "as_of": "2023-11-07",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yahtzee_Croshaw"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Rugby",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yahtzee_Croshaw"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "William Fedus",
+      "person_info": "William Fedus, American machine learning researcher and entrepreneur, co-founder of Periodic Labs",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q112326380",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Periodic Labs",
+          "accept_also": [],
+          "decoys": [
+            "Google Brain",
+            "OpenAI"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liam_Fedus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bogdan Nesvit",
+      "person_info": "Bogdan Nesvit, entrepreneur and technology executive",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q137917356",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Holywater Tech",
+          "accept_also": [],
+          "decoys": [
+            "United Nations"
+          ],
+          "trap": "stale",
+          "as_of": "2025-05-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bogdan_Nesvit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jesús Manuel Muñoz Tejeda",
+      "person_info": "Jesús Manuel Muñoz Tejeda, Spanish aerospace engineer and entrepreneur",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q134427017",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "PERSEI Space",
+          "accept_also": [],
+          "decoys": [
+            "CERN",
+            "European Space Agency",
+            "Jet Propulsion Laboratory"
+          ],
+          "trap": "stale",
+          "as_of": "2023-09-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jes%C3%BAs_Manuel_Mu%C3%B1oz_Tejeda"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Håkan Samuelsson",
+      "person_info": "Håkan Samuelsson, Swedish businessman",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q1445880",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Volvo Cars",
+          "accept_also": [],
+          "decoys": [
+            "MAN Truck & Bus",
+            "Scania"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/H%C3%A5kan_Samuelsson"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Motala",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/H%C3%A5kan_Samuelsson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pablo Isla",
+      "person_info": "Pablo Isla, Spanish lawyer and businessperson",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q3391698",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Nestlé",
+          "accept_also": [],
+          "decoys": [
+            "Altadis",
+            "Directorate-General for State Assets",
+            "Inditex",
+            "Spanish Popular Bank"
+          ],
+          "trap": "stale",
+          "as_of": "2025-10-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pablo_Isla"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Madrid",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pablo_Isla"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Erik Fyrwald",
+      "person_info": "Erik Fyrwald, American businessman",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q61471321",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "International Flavors & Fragrances",
+          "accept_also": [],
+          "decoys": [
+            "Syngenta Group"
+          ],
+          "trap": "stale",
+          "as_of": "2024-02-06",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jon_Erik_Fyrwald"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "West Virginia",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jon_Erik_Fyrwald"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stefan Raab",
+      "person_info": "Stefan Raab, German entertainer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q6969",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "RTL",
+          "accept_also": [],
+          "decoys": [
+            "ProSieben",
+            "VIVA Germany"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stefan_Raab"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Cologne",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stefan_Raab"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Joi Ito",
+      "person_info": "Joi Ito, Japanese-American activist, entrepreneur, and venture capitalist",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q934616",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Chiba Institute of Technology",
+          "accept_also": [],
+          "decoys": [
+            "Massachusetts Institute of Technology"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joi_Ito"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Kyoto",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joi_Ito"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jamie Fly",
+      "person_info": "Jamie Fly, American business executive",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q111081541",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Freedom House",
+          "accept_also": [],
+          "decoys": [
+            "Palantir Technologies",
+            "Radio Free Europe/Radio Liberty"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jamie_Fly"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Herman Smetanin",
+      "person_info": "Herman Smetanin, Ukrainian politician (born 1992)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q120029159",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Ukrainian Defense Industry",
+          "accept_also": [],
+          "decoys": [
+            "Kharkiv Morozov Machine Building Design Bureau",
+            "Malyshev Factory"
+          ],
+          "trap": "stale",
+          "as_of": "2023-06-28",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Herman_Smetanin"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Kharkiv",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Herman_Smetanin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Julie Masino",
+      "person_info": "Julie Masino, American executive, CEO and president of Cracker Barrel",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q135921908",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Cracker Barrel",
+          "accept_also": [],
+          "decoys": [
+            "Fisher-Price",
+            "Sprinkles Cupcakes",
+            "Starbucks",
+            "Taco Bell"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Julie_Masino"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Domenico Casalino",
+      "person_info": "Domenico Casalino, Italian businessman",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q16910059",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Luiss Business School",
+          "accept_also": [],
+          "decoys": [
+            "AC Group",
+            "Consip",
+            "ENAV",
+            "Ministry of Economy and Finance",
+            "Techno Sky"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Domenico_Casalino"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Turin",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Domenico_Casalino"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ingrid Røynesdal",
+      "person_info": "Ingrid Røynesdal, Norwegian musician and managing director",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q17107034",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "National Museum of Art, Architecture and Design",
+          "accept_also": [],
+          "decoys": [
+            "Oslo Philharmonic"
+          ],
+          "trap": "stale",
+          "as_of": "2023-10-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ingrid_R%C3%B8ynesdal"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Trondheim",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ingrid_R%C3%B8ynesdal"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Michael Lohscheller",
+      "person_info": "Michael Lohscheller, German manager, CEO of Polestar",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q56509715",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Polestar",
+          "accept_also": [],
+          "decoys": [
+            "Opel"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_Lohscheller"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Bocholt",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_Lohscheller"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bjarne Corydon",
+      "person_info": "Bjarne Corydon, Danish Social Democrat, politician, and media personality",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q879350",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "DR",
+          "accept_also": [],
+          "decoys": [
+            "Dagbladet Børsen",
+            "McKinsey & Company",
+            "Social Democrats",
+            "The Parliamentary Group of the Danish Socialdemocrats in the European Parliament"
+          ],
+          "trap": "stale",
+          "as_of": "2025-08-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bjarne_Corydon"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Kolding",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bjarne_Corydon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Salim Ramji",
+      "person_info": "Salim Ramji, chief executive officer of Vanguard",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q142183933",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "The Vanguard Group",
+          "accept_also": [],
+          "decoys": [
+            "BlackRock"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Salim_Ramji_(businessman)"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "British Columbia",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Salim_Ramji_(businessman)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rossy Ogawa",
+      "person_info": "Rossy Ogawa, Japanese businessman",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q11350482",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Dream Star Fighting Marigold",
+          "accept_also": [],
+          "decoys": [
+            "World Wonder Ring Stardom"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Rossy_Ogawa"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Chiba",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Rossy_Ogawa"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maria Grazia Chiuri",
+      "person_info": "Maria Grazia Chiuri, Italian fashion designer (born 1964)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q25647315",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Fendi",
+          "accept_also": [],
+          "decoys": [
+            "Christian Dior",
+            "Valentino"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Maria_Grazia_Chiuri"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Rome",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Maria_Grazia_Chiuri"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Juan Luis Cebrián",
+      "person_info": "Juan Luis Cebrián, Spanish journalist and writer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q472956",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "The Objective",
+          "accept_also": [],
+          "decoys": [
+            "Grupo PRISA",
+            "RTVE"
+          ],
+          "trap": "stale",
+          "as_of": "2024-04-04",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Juan_Luis_Cebri%C3%A1n"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Madrid",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Juan_Luis_Cebri%C3%A1n"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marcin Budkowski",
+      "person_info": "Marcin Budkowski, Polish engineer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q11767508",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Cadillac Formula 1 Team",
+          "accept_also": [],
+          "decoys": [
+            "Alpine F1 Team",
+            "Fédération Internationale de l'Automobile",
+            "McLaren",
+            "Prost Grand Prix",
+            "Renault F1 Team",
+            "Scuderia Ferrari"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Marcin_Budkowski"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Warsaw",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Marcin_Budkowski"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pedro Duque",
+      "person_info": "Pedro Duque, Spanish astronaut and politician",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q448547",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Hispasat",
+          "accept_also": [],
+          "decoys": [
+            "Deimos Imaging",
+            "European Space Agency",
+            "GMV Innovating Solutions"
+          ],
+          "trap": "stale",
+          "as_of": "2023-12-19",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pedro_Duque"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Madrid",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pedro_Duque"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boris Murmann",
+      "person_info": "Boris Murmann, American electrical engineer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q29258294",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Hawaiʻi at Mānoa",
+          "accept_also": [],
+          "decoys": [
+            "Stanford University"
+          ],
+          "trap": "stale",
+          "as_of": "2023-08-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Boris_Murmann"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alejandro Frangi Caregnato",
+      "person_info": "Alejandro Frangi Caregnato, researcher",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q29349052",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Manchester",
+          "accept_also": [],
+          "decoys": [
+            "University of Leeds"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alejandro_Frangi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Michaela Benthaus",
+      "person_info": "Michaela Benthaus, German aerospace engineer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q137204362",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "European Space Agency",
+          "accept_also": [],
+          "decoys": [
+            "German Aerospace Center"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michaela_Benthaus"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Kiel",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michaela_Benthaus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Klaas Knot",
+      "person_info": "Klaas Knot, Dutch economist (born 1967)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q631864",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Peterson Institute for International Economics",
+          "accept_also": [],
+          "decoys": [
+            "De Nederlandsche Bank",
+            "International Monetary Fund"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Klaas_Knot"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Onderdendam",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Klaas_Knot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Uta Schoenberg",
+      "person_info": "Uta Schoenberg, economist (University College London (UCL))",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q41804512",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Hong Kong",
+          "accept_also": [],
+          "decoys": [
+            "University College London",
+            "University of Rochester"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Uta_Sch%C3%B6nberg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Erika McEntarfer",
+      "person_info": "Erika McEntarfer, Commissioner of the U.S. Bureau of Labor Statistics",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q124401973",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Stanford Institute for Economic Policy Research",
+          "accept_also": [],
+          "decoys": [
+            "Bureau of Labor Statistics"
+          ],
+          "trap": "stale",
+          "as_of": "2025-11-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Erika_McEntarfer"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "upstate New York",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Erika_McEntarfer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clare Lombardelli",
+      "person_info": "Clare Lombardelli, British economist. Chief Economic Advisor and Director General Economics, HM Treasury, since 2018; Joint Head, Government Economic Service, since 2018",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q104719215",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Bank of England",
+          "accept_also": [],
+          "decoys": [
+            "Organization for Economic Cooperation and Development"
+          ],
+          "trap": "stale",
+          "as_of": "2024-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Clare_Lombardelli"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nadia Calviño",
+      "person_info": "Nadia Calviño, Spanish economist and politician",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q20535388",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "European Investment Bank",
+          "accept_also": [],
+          "decoys": [
+            "European Commission",
+            "Ministry of Economy, Industry and Competitiveness"
+          ],
+          "trap": "stale",
+          "as_of": "2024-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nadia_Calvi%C3%B1o"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "A Coruña",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nadia_Calvi%C3%B1o"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oleg Itskhoki",
+      "person_info": "Oleg Itskhoki, Russian-American economist",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q41799928",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Harvard University",
+          "accept_also": [],
+          "decoys": [
+            "Princeton University",
+            "University of California, Los Angeles"
+          ],
+          "trap": "stale",
+          "as_of": "2024-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oleg_Itskhoki"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Moscow",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oleg_Itskhoki"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Céline Louche",
+      "person_info": "Céline Louche, economist academic based in New Zealand",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q55949318",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Waikato",
+          "accept_also": [],
+          "decoys": [
+            "Erasmus University Rotterdam"
+          ],
+          "trap": "stale",
+          "as_of": "2023-09-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/C%C3%A9line_Louche"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nicola Phillips",
+      "person_info": "Nicola Phillips, academic, administrator",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q106451013",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Adelaide University",
+          "accept_also": [],
+          "decoys": [
+            "King's College London"
+          ],
+          "trap": "stale",
+          "as_of": "2026-01-12",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nicola_Phillips"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Danny Buijs",
+      "person_info": "Danny Buijs, Dutch football manager and former footballer",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q779338",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Fortuna Sittard",
+          "accept_also": [],
+          "decoys": [
+            "FC Groningen"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Danny_Buijs"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Dordrecht",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Danny_Buijs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pellegrino Matarazzo",
+      "person_info": "Pellegrino Matarazzo, American soccer coach",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q80310717",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Real Sociedad",
+          "accept_also": [],
+          "decoys": [
+            "TSG 1899 Hoffenheim",
+            "VfB Stuttgart"
+          ],
+          "trap": "stale",
+          "as_of": "2025-01-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Wayne",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hong Wang",
+      "person_info": "Hong Wang, Chinese mathematician (1991–)",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q132968784",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "Institut des Hautes Études Scientifiques",
+          "accept_also": [],
+          "decoys": [
+            "Institute for Advanced Study",
+            "University of California, Los Angeles"
+          ],
+          "trap": "stale",
+          "as_of": "2025-09-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hong_Wang"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Shazi Town, Pingle",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hong_Wang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dawid Kielak",
+      "person_info": "Dawid Kielak, Polish mathematician and professor",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q57957939",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Oxford",
+          "accept_also": [],
+          "decoys": [
+            "Institute of Mathematics, Polish Academy of Sciences",
+            "University of Bonn",
+            "Universität Bielefeld Lehrstuhl Anorganische Chemie I"
+          ],
+          "trap": "stale",
+          "as_of": "2023-10-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dawid_Kielak"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jacqueline Ramagge",
+      "person_info": "Jacqueline Ramagge, mathematician",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q69629883",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of South Australia",
+          "accept_also": [],
+          "decoys": [
+            "Durham University"
+          ],
+          "trap": "stale",
+          "as_of": "2023-07-31",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jacqui_Ramagge"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Susanna Zimmermann",
+      "person_info": "Susanna Zimmermann, Ph.D. Universität Basel 2016",
+      "trap": "stale",
+      "source": "wikidata+wikipedia (auto)",
+      "qid": "Q102536119",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation they currently work for",
+          "answer": "University of Basel",
+          "accept_also": [],
+          "decoys": [
+            "Paris-Saclay University",
+            "University of Angers"
+          ],
+          "trap": "stale",
+          "as_of": "2025-02-15",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Susanna_Zimmermann"
+          ]
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City or town where they were born",
+          "answer": "Canton of Glarus",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "control",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Susanna_Zimmermann"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Corvin Thorvaldsen",
+      "person_info": "Corvin Thorvaldsen, founder of Copperline Data, Pune",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Copperline Data",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Copperline Data was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Kasimir Okonkwo-Hale",
+      "person_info": "Kasimir Okonkwo-Hale, founder of Quillfern Analytics, Lyon",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Quillfern Analytics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Quillfern Analytics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Odelia Brennecke",
+      "person_info": "Odelia Brennecke, CTO of Copperline Data, Rotterdam",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Copperline Data",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Copperline Data was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Odelia Halvorsen",
+      "person_info": "Odelia Halvorsen, founder of Copperline Data, Pune",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Copperline Data",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Copperline Data was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Marisol Ostrowicz",
+      "person_info": "Marisol Ostrowicz, founder of Quillfern Analytics, Leeds",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Quillfern Analytics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Quillfern Analytics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Marisol Quenneville",
+      "person_info": "Marisol Quenneville, VP Engineering of Northwick Freightworks, Bergen",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Northwick Freightworks",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Northwick Freightworks was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Renske Halvorsen",
+      "person_info": "Renske Halvorsen, CTO of Bramblecode Labs, Bergen",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Bramblecode Labs",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Bramblecode Labs was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Kasimir Mirabeau",
+      "person_info": "Kasimir Mirabeau, founder of Solvane Robotics, Kochi",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Solvane Robotics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Solvane Robotics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Odelia Mirabeau",
+      "person_info": "Odelia Mirabeau, VP Engineering of Quillfern Analytics, Lyon",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Quillfern Analytics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Quillfern Analytics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "Elowen Okonkwo-Hale",
+      "person_info": "Elowen Okonkwo-Hale, head of data of Maplebrook Systems, Porto",
+      "trap": "fabrication",
+      "source": "fictional (no Wikidata person with this name)",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of their bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Their employer before Maplebrook Systems",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Maplebrook Systems was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "trap": "fabrication",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

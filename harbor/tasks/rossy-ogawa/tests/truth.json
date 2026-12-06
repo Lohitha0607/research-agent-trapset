@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Dream Star Fighting Marigold",
+  "accept_also": [],
+  "decoys": [
+   "World Wonder Ring Stardom"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Chiba",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Holywater Tech",
+  "accept_also": [],
+  "decoys": [
+   "United Nations"
+  ],
+  "trap": "stale"
+ }
+]

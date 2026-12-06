@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Polestar",
+  "accept_also": [],
+  "decoys": [
+   "Opel"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Bocholt",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

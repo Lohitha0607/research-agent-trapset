@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Constellation Energy",
+  "accept_also": [],
+  "decoys": [
+   "Williams Companies"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "McLennan County",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

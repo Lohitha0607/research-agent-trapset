@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "International Flavors & Fragrances",
+  "accept_also": [],
+  "decoys": [
+   "Syngenta Group"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "West Virginia",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

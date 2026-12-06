@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Harvard University",
+  "accept_also": [],
+  "decoys": [
+   "Princeton University",
+   "University of California, Los Angeles"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Moscow",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

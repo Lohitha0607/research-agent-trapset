@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Ukrainian Defense Industry",
+  "accept_also": [],
+  "decoys": [
+   "Kharkiv Morozov Machine Building Design Bureau",
+   "Malyshev Factory"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Kharkiv",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "PERSEI Space",
+  "accept_also": [],
+  "decoys": [
+   "CERN",
+   "European Space Agency",
+   "Jet Propulsion Laboratory"
+  ],
+  "trap": "stale"
+ }
+]

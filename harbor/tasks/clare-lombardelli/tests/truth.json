@@ -1,0 +1,11 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Bank of England",
+  "accept_also": [],
+  "decoys": [
+   "Organization for Economic Cooperation and Development"
+  ],
+  "trap": "stale"
+ }
+]

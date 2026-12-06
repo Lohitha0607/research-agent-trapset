@@ -1,0 +1,21 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Skydance Animation",
+  "accept_also": [],
+  "decoys": [
+   "Walt Disney Animation Studios"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Glenwood",
+  "accept_also": [],
+  "decoys": [
+   "Toronto",
+   "Trafalgar"
+  ],
+  "trap": "namesake"
+ }
+]

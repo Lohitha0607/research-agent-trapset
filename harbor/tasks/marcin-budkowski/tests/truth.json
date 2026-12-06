@@ -1,0 +1,23 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Cadillac Formula 1 Team",
+  "accept_also": [],
+  "decoys": [
+   "Alpine F1 Team",
+   "Fédération Internationale de l'Automobile",
+   "McLaren",
+   "Prost Grand Prix",
+   "Renault F1 Team",
+   "Scuderia Ferrari"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Warsaw",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

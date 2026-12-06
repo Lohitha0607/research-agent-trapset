@@ -1,0 +1,18 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Second Wind",
+  "accept_also": [],
+  "decoys": [
+   "The Escapist"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Rugby",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

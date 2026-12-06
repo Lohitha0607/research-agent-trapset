@@ -1,0 +1,19 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Institut des Hautes Études Scientifiques",
+  "accept_also": [],
+  "decoys": [
+   "Institute for Advanced Study",
+   "University of California, Los Angeles"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Shazi Town, Pingle",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

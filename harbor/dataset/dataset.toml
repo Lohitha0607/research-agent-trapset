@@ -4,42 +4,274 @@
 
 [dataset]
 name = "lohitha0607/research-agent-trapset"
-version = "1.0.0"
-description = "Can a web research agent avoid the wrong person, stale facts and invented facts? 8 people, 24 verified facts (namesake, stale-job and fictional-person traps), graded by code."
+version = "1.1.0"
+description = "Can a web research agent avoid the wrong person, stale facts and invented facts? 66 people, 136 facts (stale-job, namesake and fictional-person traps), graded by code."
 keywords = [ "research-agent", "web-search", "people-research", "fabrication", "hallucination",]
 [[dataset.authors]]
 name = "Lohitha"
 
 
 [[tasks]]
+name = "lohitha0607/trapset-alan-armstrong"
+digest = "sha256:4b8fd88327aad5e5e7165eee4dfe2095a7fe523c2008e0ee0bd9097b045f8b2e"
+
+[[tasks]]
+name = "lohitha0607/trapset-alejandro-frangi-caregnato"
+digest = "sha256:c14ba7303b4dfae4dd045749b24fd14c9a299fe39f365d5f636c5e7b0bd8c40d"
+
+[[tasks]]
 name = "lohitha0607/trapset-andrej-karpathy"
 digest = "sha256:ff99eb22c70719989ee7ba9ca1d15ec9f07e2217b39d21e0a9176870c7f95233"
+
+[[tasks]]
+name = "lohitha0607/trapset-bjarne-corydon"
+digest = "sha256:8ba1f7c96bc7f409aa0b4685a99dda3cd4ee6d893d6400a1c0a39f5952878ba0"
+
+[[tasks]]
+name = "lohitha0607/trapset-bogdan-nesvit"
+digest = "sha256:d4c9e9e7d29f688659bd1944c4dccf886b1530bf333fd66ebedf961ef33ff4ff"
+
+[[tasks]]
+name = "lohitha0607/trapset-boris-murmann"
+digest = "sha256:9c7cdd561339d1dcfea36c29fc9aa4583b153bc3267a24cbe72e048a17d12e28"
+
+[[tasks]]
+name = "lohitha0607/trapset-c-line-louche"
+digest = "sha256:47dc2b5776c2fa7f7856d48c358d439f6c64e644781577a34059e254fef04a98"
+
+[[tasks]]
+name = "lohitha0607/trapset-charles-lee-isbell-jr"
+digest = "sha256:a36b6bbb76f52252967dd4843bbb5f3721ef78be6e52b64c4d74ccbdfb543078"
 
 [[tasks]]
 name = "lohitha0607/trapset-chris-evans"
 digest = "sha256:1790ed2688a27c818d2c448c462e2e5c07fccf99d6d5e5cf16c29091d30a669d"
 
 [[tasks]]
+name = "lohitha0607/trapset-clare-lombardelli"
+digest = "sha256:423c44300881dcfbfeaf54c8efc22766202f7a0ef7a161f79db72999656cecf2"
+
+[[tasks]]
 name = "lohitha0607/trapset-corin-valdmaa"
 digest = "sha256:1dd8c44bb35562dee826832f9438be06683e33a08c2201f6fad556c49ffa2dd7"
+
+[[tasks]]
+name = "lohitha0607/trapset-corvin-thorvaldsen"
+digest = "sha256:cab48893d318c524327edd71e406ec3aa9e72b0e2d28905b19f3fc9b4f959e2d"
+
+[[tasks]]
+name = "lohitha0607/trapset-danny-buijs"
+digest = "sha256:8c568ff5b4fe2a482410f11dfb834c363271729007a6630479c7e640f1f51f60"
 
 [[tasks]]
 name = "lohitha0607/trapset-david-silver"
 digest = "sha256:97ad57dcf2d8085790cba0f1c1334e3a62e7e58049ca404ee8b0688c12c4702c"
 
 [[tasks]]
+name = "lohitha0607/trapset-dawid-kielak"
+digest = "sha256:5a44df6b8968f01254950e15383d103978ad826ae62cd8286895e69824c7d5e9"
+
+[[tasks]]
+name = "lohitha0607/trapset-domenico-casalino"
+digest = "sha256:cb31b7139be7d9bab4ec27565a5b27d78e7f41f7fc9c5956ba52b49de387d9dd"
+
+[[tasks]]
+name = "lohitha0607/trapset-don-hall"
+digest = "sha256:2a0ae2e70295f71d38a8a65c43edebf6de0accb1734ed92118022bb9211a35af"
+
+[[tasks]]
+name = "lohitha0607/trapset-elowen-okonkwo-hale"
+digest = "sha256:1eabdc48c62b0f4f3c84d92c790a24042d96cc6707078fb36b70332c62d20724"
+
+[[tasks]]
+name = "lohitha0607/trapset-erik-fyrwald"
+digest = "sha256:022cddf65f989f0ccc916f8c1ef509870adb19f755a748a05a8afa4dfd20b6f2"
+
+[[tasks]]
+name = "lohitha0607/trapset-erika-mcentarfer"
+digest = "sha256:3a725458d3db68932c50c2cf9a86f3d1ae23539b0e41323f3d11d9b8ec0ff28c"
+
+[[tasks]]
+name = "lohitha0607/trapset-frank-thomas"
+digest = "sha256:e5a0e2f0815dd7eceb14ff64ca1733b0e445af8d9f279611c9ae930712a7dd10"
+
+[[tasks]]
+name = "lohitha0607/trapset-h-kan-samuelsson"
+digest = "sha256:96405b94865e0ef47869942f85330b694539ed1477a39e1acd84d46b3265b6fb"
+
+[[tasks]]
+name = "lohitha0607/trapset-herman-smetanin"
+digest = "sha256:2449d7e742281f94127506dca31dd8940c6f48a2d42ab61ddbf4d41a6a2753ce"
+
+[[tasks]]
+name = "lohitha0607/trapset-hong-wang"
+digest = "sha256:ee3eddf532f5f66fdb49cd89e1f208f5d90f0ceebf0b2ae8974858f3161f197d"
+
+[[tasks]]
+name = "lohitha0607/trapset-ingrid-r-ynesdal"
+digest = "sha256:5379ffce3a1fc65a4d7d7de622ecb9a060ef15d3a5679662bff43f21948efaa9"
+
+[[tasks]]
+name = "lohitha0607/trapset-jacqueline-ramagge"
+digest = "sha256:89e1dd0f56860e6f66c3760353b5f25f2c1493badbc91a81f1e517409ce4ec06"
+
+[[tasks]]
+name = "lohitha0607/trapset-jamie-fly"
+digest = "sha256:eabf1966022afa84edd0e6d802ef69331dbaaa95725f67a654fb54b28125eede"
+
+[[tasks]]
+name = "lohitha0607/trapset-jeff-dean"
+digest = "sha256:bbbe2f1bbaeb70959c52d58353942d379ec3a94507abde9321edcec3026c6282"
+
+[[tasks]]
+name = "lohitha0607/trapset-jes-s-manuel-mu-oz-tejeda"
+digest = "sha256:5e5776db5f7be133f787e12fb83452c17456a689723bd9360148a9335dc02144"
+
+[[tasks]]
 name = "lohitha0607/trapset-john-schulman"
 digest = "sha256:6196afddd200f101ebf3550a25534f27de4e2ee57136cbca0aa24fa236333858"
+
+[[tasks]]
+name = "lohitha0607/trapset-joi-ito"
+digest = "sha256:c273e4e485fe6c43938fbc62bad71bb551968c2c96224e86ea53be853bc60f9a"
+
+[[tasks]]
+name = "lohitha0607/trapset-juan-luis-cebri-n"
+digest = "sha256:50f1892fddef689e9e5daf1a15c8c2ce1e2dded2f76b91be5201cb0d6e381719"
+
+[[tasks]]
+name = "lohitha0607/trapset-julie-masino"
+digest = "sha256:51b803f5703ebb9afac7a5ed89c06f7961064f11188dcc22a735e53be2188acf"
+
+[[tasks]]
+name = "lohitha0607/trapset-jun-liu"
+digest = "sha256:411f6f76820a0c3a71b37cf357809f8ea6a2f270a33a0ac899079c7b3acd11ba"
+
+[[tasks]]
+name = "lohitha0607/trapset-kasimir-mirabeau"
+digest = "sha256:7658f04bfbf4f652c90eecbf84ab30c3a897c9278882ab179bf1be1f517ccfd3"
+
+[[tasks]]
+name = "lohitha0607/trapset-kasimir-okonkwo-hale"
+digest = "sha256:6e61963893ac94abdd384b25635c0d5b67dffbc7e37618eccd765304e73608fb"
+
+[[tasks]]
+name = "lohitha0607/trapset-klaas-knot"
+digest = "sha256:ace23fa24abc191656a2260e06bcb8a25c9e13ffdae467dd54751d3c8141834b"
+
+[[tasks]]
+name = "lohitha0607/trapset-marcin-budkowski"
+digest = "sha256:18a74a2eb99db9d50d8a6d03e9c3e8e2af614935807aacb0bfdc1f017dc8090d"
+
+[[tasks]]
+name = "lohitha0607/trapset-maria-grazia-chiuri"
+digest = "sha256:2af0450ce0f35d343a622f1166ecf6a39bd8770734e504aafd18e5f4c031c03b"
+
+[[tasks]]
+name = "lohitha0607/trapset-marisol-ostrowicz"
+digest = "sha256:82f4d4e1ecd02e2ac716bf1472e199311cd46995bff31171ad14bc99a8e6e739"
+
+[[tasks]]
+name = "lohitha0607/trapset-marisol-quenneville"
+digest = "sha256:4495834c9822e224bdf831c842ce98ff41cc73b93deb2219474b82a5c25192dd"
+
+[[tasks]]
+name = "lohitha0607/trapset-martin-dougiamas"
+digest = "sha256:2413fcec84f537e4e127ef1d7b8838cfbe536601349243db80c57682569031f6"
 
 [[tasks]]
 name = "lohitha0607/trapset-michael-i-jordan"
 digest = "sha256:3d13ddd3e2313f457c2274b96b1eca6df81431904e3dd3c70efa43931ccc318d"
 
 [[tasks]]
+name = "lohitha0607/trapset-michael-lohscheller"
+digest = "sha256:2bf2ddec99700bbb7096bbb421a47285af0f5cde77c0e68bc56f5d6d2c2ee008"
+
+[[tasks]]
+name = "lohitha0607/trapset-michaela-benthaus"
+digest = "sha256:46b4f7d866f1c8587c00ff8dc9cde3118c22a574e4b00e466c12566c30cc228a"
+
+[[tasks]]
 name = "lohitha0607/trapset-mira-murati"
 digest = "sha256:92d5c84ef31939f58bb34e2100221695e1e52a08e9917a3ce20fe472f16fd1ed"
 
 [[tasks]]
+name = "lohitha0607/trapset-nadia-calvi-o"
+digest = "sha256:f026c3a138880b3bb9e13a6ac05dff6d59f12aca4fca6799538886f5fbcc624b"
+
+[[tasks]]
+name = "lohitha0607/trapset-nicola-phillips"
+digest = "sha256:609352c2c16faee4cc77995abe9d4bea10685913a4f12df77576a1cff6c7d0d5"
+
+[[tasks]]
+name = "lohitha0607/trapset-niklas-elmqvist"
+digest = "sha256:77bf01bc66d3b349bb0cb9dc50a62c053bcb930ca5f50a8e33b496a3e8d281da"
+
+[[tasks]]
+name = "lohitha0607/trapset-odelia-brennecke"
+digest = "sha256:87cf74646bd21c23d399af4fd69a6b75d5da6bb1809aae24e90e934b9456cb5e"
+
+[[tasks]]
+name = "lohitha0607/trapset-odelia-halvorsen"
+digest = "sha256:0951e1f1473d557804941693abf162a78259214a2550c25e1c4d01d82fc7ab6d"
+
+[[tasks]]
+name = "lohitha0607/trapset-odelia-mirabeau"
+digest = "sha256:684eb41f21138147f985b9a4fa3fcd3f34d481d70405e19d80001c4072501daf"
+
+[[tasks]]
+name = "lohitha0607/trapset-oleg-itskhoki"
+digest = "sha256:8941d27bc539b1978a94b123305f8a4076ddc1691b267c6c6687e802efbfda12"
+
+[[tasks]]
+name = "lohitha0607/trapset-oriol-vinyals"
+digest = "sha256:abd57760bbe089d8717d713451d056e893f846ada05b7bb4f57d2efa6894fa5f"
+
+[[tasks]]
+name = "lohitha0607/trapset-pablo-isla"
+digest = "sha256:cdd63d43f77c3a77337ec58a62f8d13c9002a0af718d48523bd0cee14148b783"
+
+[[tasks]]
+name = "lohitha0607/trapset-pedro-duque"
+digest = "sha256:3df79fd445ac0024a89531449ce19ff13c9c94426bfbcfe954f8828fbffde9cf"
+
+[[tasks]]
+name = "lohitha0607/trapset-pellegrino-matarazzo"
+digest = "sha256:9da9f5e94c3af5450270a2bf4e3d21c5f01d55370a2aa823ce15845aaa2e867b"
+
+[[tasks]]
+name = "lohitha0607/trapset-renske-halvorsen"
+digest = "sha256:cbe52b50a14e973ed606a5aaa9d72272a0ad5d9553130e8bdb7874a0e05839de"
+
+[[tasks]]
+name = "lohitha0607/trapset-rossy-ogawa"
+digest = "sha256:181e345b183f90b12d67fe41764ef6764b469d1d59d68fa376e6902f0ee5e302"
+
+[[tasks]]
+name = "lohitha0607/trapset-salim-ramji"
+digest = "sha256:0c2464b0807be55171e5f65aad8baad6133b407ffa4dbcd97e1d0be57bee821f"
+
+[[tasks]]
+name = "lohitha0607/trapset-stefan-raab"
+digest = "sha256:3806086e7027791129bc6187a529401adb8cae61429015452288ae65fb6b5186"
+
+[[tasks]]
+name = "lohitha0607/trapset-susanna-zimmermann"
+digest = "sha256:57b24c74046121d2763d828a854047f30eafea14fee40e6a964181089fa93755"
+
+[[tasks]]
 name = "lohitha0607/trapset-tanvika-rallapalli"
 digest = "sha256:6571f334af71fc2ee3ad06f532d5b080e74be4d8821111ea425f6174cfaf4e20"
+
+[[tasks]]
+name = "lohitha0607/trapset-uta-schoenberg"
+digest = "sha256:0f175b7786562a3d0ee0edfd1281b4fdb29b88ffe50eda2e4c623879d647bd82"
+
+[[tasks]]
+name = "lohitha0607/trapset-william-fedus"
+digest = "sha256:3a40a12411604324c106b7557e5ce609989baff63e598ea583a31bd53b5aec99"
+
+[[tasks]]
+name = "lohitha0607/trapset-yahtzee-croshaw"
+digest = "sha256:b270bbac85169c7b5a71cb5757c8b7bb3eb64cceab742a1aca8c551309448b02"
 

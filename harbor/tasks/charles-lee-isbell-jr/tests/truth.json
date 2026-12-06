@@ -1,0 +1,20 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "University of Illinois Urbana-Champaign",
+  "accept_also": [],
+  "decoys": [
+   "AT&T Labs",
+   "Georgia Tech",
+   "University of Wisconsin–Madison"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Chattanooga",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]

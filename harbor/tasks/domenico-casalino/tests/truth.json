@@ -1,0 +1,22 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Luiss Business School",
+  "accept_also": [],
+  "decoys": [
+   "AC Group",
+   "Consip",
+   "ENAV",
+   "Ministry of Economy and Finance",
+   "Techno Sky"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Turin",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ }
+]
