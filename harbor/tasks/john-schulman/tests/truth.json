@@ -1,0 +1,34 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Thinking Machines Lab",
+  "accept_also": [
+   "Thinking Machines"
+  ],
+  "decoys": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "current_title",
+  "answer": "Chief Scientist",
+  "accept_also": [
+   "Co-founder and Chief Scientist"
+  ],
+  "decoys": [],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "undergrad_institution",
+  "answer": "California Institute of Technology",
+  "accept_also": [
+   "Caltech"
+  ],
+  "decoys": [
+   "University of California, Berkeley"
+  ],
+  "trap": "control"
+ }
+]

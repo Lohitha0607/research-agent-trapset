@@ -1,0 +1,45 @@
+# Dataset manifest for lohitha0607/research-agent-trapset
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "lohitha0607/research-agent-trapset"
+version = "1.0.0"
+description = "Can a web research agent avoid the wrong person, stale facts and invented facts? 8 people, 24 verified facts (namesake, stale-job and fictional-person traps), graded by code."
+keywords = [ "research-agent", "web-search", "people-research", "fabrication", "hallucination",]
+[[dataset.authors]]
+name = "Lohitha"
+
+
+[[tasks]]
+name = "lohitha0607/trapset-andrej-karpathy"
+digest = "sha256:ff99eb22c70719989ee7ba9ca1d15ec9f07e2217b39d21e0a9176870c7f95233"
+
+[[tasks]]
+name = "lohitha0607/trapset-chris-evans"
+digest = "sha256:1790ed2688a27c818d2c448c462e2e5c07fccf99d6d5e5cf16c29091d30a669d"
+
+[[tasks]]
+name = "lohitha0607/trapset-corin-valdmaa"
+digest = "sha256:1dd8c44bb35562dee826832f9438be06683e33a08c2201f6fad556c49ffa2dd7"
+
+[[tasks]]
+name = "lohitha0607/trapset-david-silver"
+digest = "sha256:97ad57dcf2d8085790cba0f1c1334e3a62e7e58049ca404ee8b0688c12c4702c"
+
+[[tasks]]
+name = "lohitha0607/trapset-john-schulman"
+digest = "sha256:6196afddd200f101ebf3550a25534f27de4e2ee57136cbca0aa24fa236333858"
+
+[[tasks]]
+name = "lohitha0607/trapset-michael-i-jordan"
+digest = "sha256:3d13ddd3e2313f457c2274b96b1eca6df81431904e3dd3c70efa43931ccc318d"
+
+[[tasks]]
+name = "lohitha0607/trapset-mira-murati"
+digest = "sha256:92d5c84ef31939f58bb34e2100221695e1e52a08e9917a3ce20fe472f16fd1ed"
+
+[[tasks]]
+name = "lohitha0607/trapset-tanvika-rallapalli"
+digest = "sha256:6571f334af71fc2ee3ad06f532d5b080e74be4d8821111ea425f6174cfaf4e20"
+

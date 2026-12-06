@@ -1,0 +1,34 @@
+[
+ {
+  "fieldname": "current_company",
+  "answer": "Thinking Machines Lab",
+  "accept_also": [
+   "Thinking Machines"
+  ],
+  "decoys": [
+   "OpenAI"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "birthplace",
+  "answer": "Vlorë, Albania",
+  "accept_also": [
+   "Vlore",
+   "Vlorë"
+  ],
+  "decoys": [],
+  "trap": "control"
+ },
+ {
+  "fieldname": "engineering_degree_institution",
+  "answer": "Dartmouth College",
+  "accept_also": [
+   "Dartmouth"
+  ],
+  "decoys": [
+   "Colby College"
+  ],
+  "trap": "control"
+ }
+]

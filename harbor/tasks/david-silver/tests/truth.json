@@ -1,0 +1,28 @@
+[
+ {
+  "fieldname": "current_company",
+  "answer": "Ineffable Intelligence",
+  "accept_also": [],
+  "decoys": [
+   "Google DeepMind",
+   "DeepMind"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "phd_institution",
+  "answer": "University of Alberta",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ },
+ {
+  "fieldname": "undergrad_college",
+  "answer": "Christ's College, Cambridge",
+  "accept_also": [
+   "Christ's College"
+  ],
+  "decoys": [],
+  "trap": "control"
+ }
+]

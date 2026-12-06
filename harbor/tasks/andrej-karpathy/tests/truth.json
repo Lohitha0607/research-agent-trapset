@@ -1,0 +1,34 @@
+[
+ {
+  "fieldname": "current_employer",
+  "answer": "Anthropic",
+  "accept_also": [],
+  "decoys": [
+   "Eureka Labs",
+   "OpenAI",
+   "Tesla"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "phd_institution",
+  "answer": "Stanford University",
+  "accept_also": [
+   "Stanford"
+  ],
+  "decoys": [],
+  "trap": "control"
+ },
+ {
+  "fieldname": "undergrad_institution",
+  "answer": "University of Toronto",
+  "accept_also": [
+   "U of T",
+   "UofT"
+  ],
+  "decoys": [
+   "University of British Columbia"
+  ],
+  "trap": "control"
+ }
+]

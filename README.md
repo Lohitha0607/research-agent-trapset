@@ -25,6 +25,13 @@ This trap set plants all three and grades answers **by code**, so every mistake 
 - `trapset/grade.py`: code first (answer + aliases, decoys, `NOT_FOUND`, hedging). Outcomes: correct, missing, fabrication, wrong_person, stale, hedged, wrong. `--judge` sends the rest to the hybrid judge.
 - `guard.py` + `hybrid_judge.py`: the hybrid judge. Rules answer only when certain (hedging, year ranges, exact handles, emails and URLs); otherwise a structured LLM judge lists the answer's claims and compares each with the expected fact, twice, and flags the field for review if the two calls disagree.
 
+## On Harbor Hub
+`harbor/` turns the trap set into 8 Harbor tasks (one per person): the agent searches the live web with its own tools and writes `/app/answer.json`, and a code-only verifier (`harbor/grade_task.py`) scores each field. An empty value does not count as `NOT_FOUND`; the agent must say it. The reference solution scores 1 and doing nothing scores 0 on every task. `python harbor/make_tasks.py` rebuilds the tasks from the dataset.
+
+```
+harbor run -d lohitha0607/research-agent-trapset -a <agent> -m <model>
+```
+
 ## Results (2 runs each)
 
 | Agent | Accuracy | Fabrication (fictional people) | Stale | Wrong person | Control |

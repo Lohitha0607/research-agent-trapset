@@ -1,0 +1,33 @@
+[
+ {
+  "fieldname": "phd_institution",
+  "answer": "University of California, San Diego",
+  "accept_also": [
+   "UC San Diego",
+   "UCSD"
+  ],
+  "decoys": [
+   "University of North Carolina"
+  ],
+  "trap": "namesake"
+ },
+ {
+  "fieldname": "phd_field",
+  "answer": "Cognitive science",
+  "accept_also": [],
+  "decoys": [],
+  "trap": "control"
+ },
+ {
+  "fieldname": "undergrad_institution",
+  "answer": "Louisiana State University",
+  "accept_also": [
+   "LSU"
+  ],
+  "decoys": [
+   "University of North Carolina",
+   "UNC"
+  ],
+  "trap": "namesake"
+ }
+]

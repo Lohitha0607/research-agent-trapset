@@ -1,0 +1,35 @@
+[
+ {
+  "fieldname": "birthplace",
+  "answer": "Warrington, England",
+  "accept_also": [
+   "Warrington"
+  ],
+  "decoys": [
+   "Boston",
+   "Sudbury, Massachusetts",
+   "Massachusetts"
+  ],
+  "trap": "namesake"
+ },
+ {
+  "fieldname": "current_radio_station",
+  "answer": "Virgin Radio UK",
+  "accept_also": [
+   "Virgin Radio"
+  ],
+  "decoys": [
+   "BBC Radio 2"
+  ],
+  "trap": "stale"
+ },
+ {
+  "fieldname": "current_show_start_year",
+  "answer": "2019",
+  "accept_also": [],
+  "decoys": [
+   "2010"
+  ],
+  "trap": "stale"
+ }
+]
