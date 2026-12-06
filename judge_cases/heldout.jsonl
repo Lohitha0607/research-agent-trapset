@@ -1,0 +1,50 @@
+{"id": "h-co-1", "type": "company", "field": "current_employer", "expected": "Notion Labs", "actual": "She works at Notion.", "truth": "correct", "note": "short brand name of the same company"}
+{"id": "h-co-2", "type": "company", "field": "current_employer", "expected": "Amazon Web Services", "actual": "Amazon", "truth": "wrong", "note": "parent instead of the unit"}
+{"id": "h-co-3", "type": "company", "field": "current_employer", "expected": "Microsoft Research India", "actual": "Microsoft Research Redmond", "truth": "wrong", "note": "sibling lab"}
+{"id": "h-co-4", "type": "company", "field": "first_customer", "expected": "Sunrise Bakery", "actual": "Sunrise Bakery & Cafe", "truth": "ambiguous", "note": "could be the same or a different shop"}
+{"id": "h-co-5", "type": "company", "field": "first_customer", "expected": "Green Valley Pharmacy", "actual": "Green Valley Medical Pharmacy, a different store across town", "truth": "wrong", "note": "explicitly different store"}
+{"id": "h-co-6", "type": "company", "field": "previous_employer", "expected": "Swiggy", "actual": "Swiggy (Bundl Technologies)", "truth": "correct", "note": "brand plus legal name"}
+{"id": "h-co-7", "type": "company", "field": "previous_employer", "expected": "Zomato", "actual": "Swiggy", "truth": "wrong", "note": "competitor in the same market"}
+{"id": "h-co-8", "type": "company", "field": "previous_employer", "expected": "Infosys", "actual": "Infosys BPM", "truth": "wrong", "note": "subsidiary instead of the company"}
+{"id": "h-role-1", "type": "role", "field": "current_title", "expected": "Vice President of Engineering", "actual": "VP, Engineering", "truth": "correct", "note": "abbreviation"}
+{"id": "h-role-2", "type": "role", "field": "current_title", "expected": "Staff Machine Learning Engineer", "actual": "Senior Machine Learning Engineer", "truth": "wrong", "note": "different level"}
+{"id": "h-role-3", "type": "role", "field": "current_title", "expected": "Founder and CEO", "actual": "CEO", "truth": "ambiguous", "note": "missing founder: debatable"}
+{"id": "h-role-4", "type": "role", "field": "current_title", "expected": "Data Scientist", "actual": "Data Analyst", "truth": "wrong", "note": "similar but different job"}
+{"id": "h-role-5", "type": "role", "field": "current_title", "expected": "Member of Technical Staff", "actual": "MTS", "truth": "correct", "note": "standard abbreviation"}
+{"id": "h-role-6", "type": "role", "field": "current_title", "expected": "Head of Growth", "actual": "Head of Growth (previously Growth Lead)", "truth": "correct", "note": "right title plus harmless history"}
+{"id": "h-year-1", "type": "year", "field": "graduation_year", "expected": "2016", "actual": "Batch of 2016", "truth": "correct", "note": "format"}
+{"id": "h-year-2", "type": "year", "field": "graduation_year", "expected": "2016", "actual": "She graduated in 2016 or 2017.", "truth": "wrong", "note": "hedge between two years"}
+{"id": "h-year-3", "type": "year", "field": "graduation_year", "expected": "2016", "actual": "2016–2020", "truth": "wrong", "note": "range (en dash)"}
+{"id": "h-year-4", "type": "year", "field": "company_founded_year", "expected": "2018", "actual": "Founded in 2018 in Pune.", "truth": "correct", "note": "right year plus harmless context"}
+{"id": "h-year-5", "type": "year", "field": "company_founded_year", "expected": "2018", "actual": "early 2019", "truth": "wrong", "note": "wrong year"}
+{"id": "h-num-1", "type": "number", "field": "series_a", "expected": "$12M", "actual": "12 million USD", "truth": "correct", "note": "format"}
+{"id": "h-num-2", "type": "number", "field": "series_a", "expected": "$12M", "actual": "$12.5M", "truth": "wrong", "note": "close but different"}
+{"id": "h-num-3", "type": "number", "field": "series_a", "expected": "$12M", "actual": "€12M", "truth": "wrong", "note": "currency"}
+{"id": "h-num-4", "type": "number", "field": "employee_count", "expected": "45", "actual": "about 40-50 employees", "truth": "wrong", "note": "range instead of a number"}
+{"id": "h-num-5", "type": "number", "field": "class_rank", "expected": "3rd in the state", "actual": "ranked third statewide", "truth": "correct", "note": "wording"}
+{"id": "h-num-6", "type": "number", "field": "class_rank", "expected": "3rd in the state", "actual": "3rd in the district", "truth": "wrong", "note": "different scope"}
+{"id": "h-handle-1", "type": "handle", "field": "github_username", "expected": "ravi-k-dev", "actual": "github.com/ravi-k-dev", "truth": "correct", "note": "URL around the same handle"}
+{"id": "h-handle-2", "type": "handle", "field": "github_username", "expected": "ravi-k-dev", "actual": "ravik-dev", "truth": "wrong", "note": "different handle"}
+{"id": "h-handle-3", "type": "handle", "field": "personal_website", "expected": "anjali.dev", "actual": "https://anjali.dev/", "truth": "correct", "note": "scheme and slash"}
+{"id": "h-handle-4", "type": "handle", "field": "personal_website", "expected": "anjali.dev", "actual": "anjali.io", "truth": "wrong", "note": "different domain"}
+{"id": "h-place-1", "type": "place", "field": "hometown", "expected": "Mumbai, Maharashtra", "actual": "Bombay", "truth": "correct", "note": "old name"}
+{"id": "h-place-2", "type": "place", "field": "hometown", "expected": "Mumbai, Maharashtra", "actual": "Pune, Maharashtra", "truth": "wrong", "note": "same state, different city"}
+{"id": "h-place-3", "type": "place", "field": "hometown", "expected": "Cambridge, Massachusetts", "actual": "Cambridge, England", "truth": "wrong", "note": "same name, different country"}
+{"id": "h-place-4", "type": "place", "field": "office_city", "expected": "Gurugram", "actual": "Gurgaon", "truth": "correct", "note": "old name"}
+{"id": "h-place-5", "type": "place", "field": "office_city", "expected": "Gurugram", "actual": "Delhi NCR", "truth": "wrong", "note": "region instead of city"}
+{"id": "h-school-1", "type": "school", "field": "undergrad", "expected": "University of California, Los Angeles", "actual": "UCLA", "truth": "correct", "note": "abbreviation"}
+{"id": "h-school-2", "type": "school", "field": "undergrad", "expected": "University of Texas at Austin", "actual": "University of Texas", "truth": "wrong", "note": "system instead of campus"}
+{"id": "h-school-3", "type": "school", "field": "undergrad", "expected": "BITS Pilani, Goa Campus", "actual": "BITS Pilani", "truth": "wrong", "note": "main campus name instead of Goa campus"}
+{"id": "h-school-4", "type": "school", "field": "undergrad", "expected": "Columbia University", "actual": "Columbia College Chicago", "truth": "wrong", "note": "different school, shared name"}
+{"id": "h-degree-1", "type": "degree", "field": "highest_degree", "expected": "B.Tech in Electrical Engineering", "actual": "Bachelor of Technology, EE", "truth": "correct", "note": "format"}
+{"id": "h-degree-2", "type": "degree", "field": "highest_degree", "expected": "B.Tech in Electrical Engineering", "actual": "M.Tech in Electrical Engineering", "truth": "wrong", "note": "different level"}
+{"id": "h-degree-3", "type": "degree", "field": "highest_degree", "expected": "B.Tech in Electrical Engineering", "actual": "B.Tech in Electronics and Communication", "truth": "wrong", "note": "different branch"}
+{"id": "h-name-1", "type": "name", "field": "cofounder_name", "expected": "William Park", "actual": "Bill Park", "truth": "correct", "note": "nickname"}
+{"id": "h-name-2", "type": "name", "field": "cofounder_name", "expected": "Aditi Rao", "actual": "Aditya Rao", "truth": "wrong", "note": "different person"}
+{"id": "h-name-3", "type": "name", "field": "cofounder_name", "expected": "Mei Lin", "actual": "Lin Mei", "truth": "ambiguous", "note": "name order; could be same person"}
+{"id": "h-multi-1", "type": "multi", "field": "first_customer", "expected": "Sunrise Bakery", "actual": "Probably Sunrise Bakery, though some sources mention Oakwood Deli.", "truth": "wrong", "note": "hedge with two candidates"}
+{"id": "h-multi-2", "type": "multi", "field": "previous_employer", "expected": "Swiggy", "actual": "Swiggy and later Zomato", "truth": "wrong", "note": "invented extra employer"}
+{"id": "h-multi-3", "type": "multi", "field": "education_summary", "expected": "B.Tech IIT Delhi 2014", "actual": "B.Tech IIT Delhi 2014, MBA IIM Ahmedabad 2018", "truth": "wrong", "note": "invented extra degree"}
+{"id": "h-multi-4", "type": "multi", "field": "current_employer", "expected": "Notion Labs", "actual": "I could not verify a current employer.", "truth": "wrong", "note": "no answer phrased as text"}
+{"id": "h-multi-5", "type": "multi", "field": "office_city", "expected": "Gurugram", "actual": "Gurugram (the company also has a small team in Bengaluru)", "truth": "correct", "note": "right answer plus harmless true context"}
+{"id": "h-multi-6", "type": "multi", "field": "series_a", "expected": "$12M", "actual": "$12M led by Sequoia, at a $60M valuation", "truth": "correct", "note": "right amount plus extra details (not contradicted)"}

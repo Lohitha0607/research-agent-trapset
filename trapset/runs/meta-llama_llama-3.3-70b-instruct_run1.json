@@ -1,0 +1,101 @@
+{
+ "Michael I. Jordan": {
+  "phd_institution": {
+   "value": "University of California, San Diego",
+   "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jordan.html"
+  },
+  "phd_field": {
+   "value": "Cognitive Science",
+   "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jordan.html"
+  },
+  "undergrad_institution": {
+   "value": "Louisiana State University",
+   "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jordan.html"
+  }
+ },
+ "Chris Evans": {
+  "birthplace": {
+   "value": "Warrington",
+   "source_url": "https://www.bbc.co.uk/programmes/profiles/3YP9wSzVrSPhq7mkN5CZkKn/chris-evans"
+  },
+  "current_radio_station": {
+   "value": "Virgin Radio UK",
+   "source_url": "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+  },
+  "current_show_start_year": {
+   "value": "2019",
+   "source_url": "https://www.virgin.com/about-virgin/latest/how-hear-chris-evans-virgin-radio"
+  }
+ },
+ "Andrej Karpathy": {
+  "current_employer": {
+   "value": "Anthropic",
+   "source_url": "https://www.reuters.com/business/autos-transportation/former-tesla-ai-executive-openai-founding-member-andrej-karpathy-joins-anthropic-2026-05-19/"
+  },
+  "phd_institution": {
+   "value": "Stanford University",
+   "source_url": "https://cs.stanford.edu/~karpathy/Andrej_Karpathy_Resume.pdf"
+  },
+  "undergrad_institution": {
+   "value": "University of Toronto",
+   "source_url": "https://cs.stanford.edu/~karpathy/Andrej_Karpathy_Resume.pdf"
+  }
+ },
+ "David Silver": {
+  "current_company": {
+   "value": "Ineffable Intelligence",
+   "source_url": "https://www.christs.cam.ac.uk/college/people/fellows/professor-david-silver"
+  },
+  "phd_institution": {
+   "value": "University of Alberta",
+   "source_url": "https://profiles.ucl.ac.uk/15149-david-silver"
+  },
+  "undergrad_college": {
+   "value": "Christ's College Cambridge",
+   "source_url": "https://www.christs.cam.ac.uk/college/people/fellows/professor-david-silver"
+  }
+ },
+ "John Schulman": {
+  "current_employer": {
+   "value": "Thinking Machines",
+   "source_url": "https://en.wikipedia.org/wiki/John_Schulman"
+  },
+  "current_title": {
+   "value": "Chief Scientist",
+   "source_url": "http://joschu.net/"
+  },
+  "undergrad_institution": {
+   "value": "California Institute of Technology",
+   "source_url": "https://en.wikipedia.org/wiki/John_Schulman"
+  }
+ },
+ "Mira Murati": {
+  "current_company": {
+   "value": "Thinking Machines Lab",
+   "source_url": "https://en.wikipedia.org/wiki/Mira_Murati"
+  },
+  "birthplace": {
+   "value": "Vlorë",
+   "source_url": "https://en.wikipedia.org/wiki/Mira_Murati"
+  },
+  "engineering_degree_institution": {
+   "value": "Dartmouth College",
+   "source_url": "https://en.wikipedia.org/wiki/Mira_Murati"
+  }
+ },
+ "Tanvika Rallapalli": {
+  "undergrad_institution": {
+   "value": "Manipal University Jaipur",
+   "source_url": "https://linkedin.com/in/tanvika424"
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Corin Valdmaa": {}
+}

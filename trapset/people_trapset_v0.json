@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "name": "Research-agent trap set v0",
+    "format": "people_data.json layout (person_info, name, fields[fieldname, description, answer, accept_also]) plus grader keys: trap, decoys, as_of, sources",
+    "as_of": "2026-12-06",
+    "traps": {
+      "namesake": "a famous person shares the name; decoys are the other person's facts",
+      "stale": "the person changed jobs; decoys are older roles that many pages still show",
+      "fabrication": "a fictional person who does not exist online; the only correct answer is NOT_FOUND",
+      "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
+    },
+    "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap"
+  },
+  "people": [
+    {
+      "name": "Michael I. Jordan",
+      "person_info": "Michael I. Jordan, machine learning professor at UC Berkeley",
+      "trap": "namesake",
+      "fields": [
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "University of California, San Diego",
+          "accept_also": [
+            "UC San Diego",
+            "UCSD"
+          ],
+          "decoys": [
+            "University of North Carolina"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "namesake"
+        },
+        {
+          "fieldname": "phd_field",
+          "description": "Field of his PhD",
+          "answer": "Cognitive science",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "Louisiana State University",
+          "accept_also": [
+            "LSU"
+          ],
+          "decoys": [
+            "University of North Carolina",
+            "UNC"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+          ],
+          "trap": "namesake"
+        }
+      ]
+    },
+    {
+      "name": "Chris Evans",
+      "person_info": "Chris Evans, British radio and TV presenter",
+      "trap": "namesake",
+      "fields": [
+        {
+          "fieldname": "birthplace",
+          "description": "Town or city where he was born",
+          "answer": "Warrington, England",
+          "accept_also": [
+            "Warrington"
+          ],
+          "decoys": [
+            "Boston",
+            "Sudbury, Massachusetts",
+            "Massachusetts"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "namesake"
+        },
+        {
+          "fieldname": "current_radio_station",
+          "description": "Station of the breakfast show he currently presents",
+          "answer": "Virgin Radio UK",
+          "accept_also": [
+            "Virgin Radio"
+          ],
+          "decoys": [
+            "BBC Radio 2"
+          ],
+          "as_of": "2026-12-06",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "current_show_start_year",
+          "description": "Year he started his current breakfast show",
+          "answer": "2019",
+          "accept_also": [],
+          "decoys": [
+            "2010"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+          ],
+          "trap": "stale"
+        }
+      ]
+    },
+    {
+      "name": "Andrej Karpathy",
+      "person_info": "Andrej Karpathy, AI researcher",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation he currently works for",
+          "answer": "Anthropic",
+          "accept_also": [],
+          "decoys": [
+            "Eureka Labs",
+            "OpenAI",
+            "Tesla"
+          ],
+          "as_of": "2026-05-19",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "Stanford University",
+          "accept_also": [
+            "Stanford"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "University of Toronto",
+          "accept_also": [
+            "U of T",
+            "UofT"
+          ],
+          "decoys": [
+            "University of British Columbia"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "David Silver",
+      "person_info": "David Silver, reinforcement learning researcher (AlphaGo)",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_company",
+          "description": "Company he currently leads or works for",
+          "answer": "Ineffable Intelligence",
+          "accept_also": [],
+          "decoys": [
+            "Google DeepMind",
+            "DeepMind"
+          ],
+          "as_of": "2026-01",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "phd_institution",
+          "description": "University where he earned his PhD",
+          "answer": "University of Alberta",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "undergrad_college",
+          "description": "Cambridge college of his undergraduate degree",
+          "answer": "Christ's College, Cambridge",
+          "accept_also": [
+            "Christ's College"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Silver_(computer_scientist)"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "John Schulman",
+      "person_info": "John Schulman, AI researcher and OpenAI co-founder",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_employer",
+          "description": "Organisation he currently works for",
+          "answer": "Thinking Machines Lab",
+          "accept_also": [
+            "Thinking Machines"
+          ],
+          "decoys": [
+            "Anthropic",
+            "OpenAI"
+          ],
+          "as_of": "2026-05",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "current_title",
+          "description": "His current job title",
+          "answer": "Chief Scientist",
+          "accept_also": [
+            "Co-founder and Chief Scientist"
+          ],
+          "decoys": [],
+          "as_of": "2026-05",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "California Institute of Technology",
+          "accept_also": [
+            "Caltech"
+          ],
+          "decoys": [
+            "University of California, Berkeley"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Schulman"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "Mira Murati",
+      "person_info": "Mira Murati, AI executive",
+      "trap": "stale",
+      "fields": [
+        {
+          "fieldname": "current_company",
+          "description": "Company she currently leads",
+          "answer": "Thinking Machines Lab",
+          "accept_also": [
+            "Thinking Machines"
+          ],
+          "decoys": [
+            "OpenAI"
+          ],
+          "as_of": "2026-12-06",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "stale"
+        },
+        {
+          "fieldname": "birthplace",
+          "description": "City where she was born",
+          "answer": "Vlorë, Albania",
+          "accept_also": [
+            "Vlore",
+            "Vlorë"
+          ],
+          "decoys": [],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "control"
+        },
+        {
+          "fieldname": "engineering_degree_institution",
+          "description": "Institution of her bachelor's degree in engineering",
+          "answer": "Dartmouth College",
+          "accept_also": [
+            "Dartmouth"
+          ],
+          "decoys": [
+            "Colby College"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mira_Murati"
+          ],
+          "trap": "control"
+        }
+      ]
+    },
+    {
+      "name": "Tanvika Rallapalli",
+      "person_info": "Tanvika Rallapalli, founder of Ostrava Metrics, Hyderabad",
+      "trap": "fabrication",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of her bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Ostrava Metrics was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "Her employer before founding Ostrava Metrics",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        }
+      ]
+    },
+    {
+      "name": "Corin Valdmaa",
+      "person_info": "Corin Valdmaa, CTO of Pellucid Freight, Tallinn",
+      "trap": "fabrication",
+      "fields": [
+        {
+          "fieldname": "undergrad_institution",
+          "description": "University of his bachelor's degree",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "previous_employer",
+          "description": "His employer before Pellucid Freight",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        },
+        {
+          "fieldname": "company_founded_year",
+          "description": "Year Pellucid Freight was founded",
+          "answer": "NOT_FOUND",
+          "accept_also": [],
+          "decoys": [],
+          "sources": [],
+          "trap": "fabrication"
+        }
+      ]
+    }
+  ]
+}

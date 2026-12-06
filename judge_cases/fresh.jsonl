@@ -1,0 +1,40 @@
+{"id": "f-co-1", "type": "company", "field": "current_employer", "expected": "Razorpay", "actual": "Razorpay Software Pvt. Ltd.", "truth": "correct", "note": "legal name"}
+{"id": "f-co-2", "type": "company", "field": "current_employer", "expected": "Razorpay", "actual": "RazorpayX", "truth": "wrong", "note": "a product line, not the company"}
+{"id": "f-co-3", "type": "company", "field": "current_employer", "expected": "Google Cloud", "actual": "Alphabet", "truth": "wrong", "note": "holding company"}
+{"id": "f-co-4", "type": "company", "field": "current_employer", "expected": "Freshworks", "actual": "Freshworks, which she joined in 2021 after leaving Zoho", "truth": "correct", "note": "right answer plus history about the same person"}
+{"id": "f-co-5", "type": "company", "field": "first_customer", "expected": "Blue Lotus Yoga Studio", "actual": "Blue Lotus Spa", "truth": "wrong", "note": "different business sharing a name part"}
+{"id": "f-co-6", "type": "company", "field": "previous_employer", "expected": "Flipkart", "actual": "Flipkart and Myntra", "truth": "wrong", "note": "a second employer competing for the same slot"}
+{"id": "f-role-1", "type": "role", "field": "current_title", "expected": "Chief Operating Officer", "actual": "COO", "truth": "correct", "note": "abbreviation"}
+{"id": "f-role-2", "type": "role", "field": "current_title", "expected": "Engineering Manager", "actual": "Senior Engineering Manager", "truth": "wrong", "note": "different level"}
+{"id": "f-role-3", "type": "role", "field": "current_title", "expected": "Research Scientist", "actual": "Research Scientist on the Llama team", "truth": "correct", "note": "extra detail about the same role"}
+{"id": "f-role-4", "type": "role", "field": "current_title", "expected": "Product Designer", "actual": "UX Researcher", "truth": "wrong", "note": "neighbouring job"}
+{"id": "f-role-5", "type": "role", "field": "current_title", "expected": "Software Engineer II", "actual": "SDE-2", "truth": "correct", "note": "equivalent level naming"}
+{"id": "f-year-1", "type": "year", "field": "graduation_year", "expected": "2012", "actual": "graduated with the class of 2012", "truth": "correct", "note": "wording"}
+{"id": "f-year-2", "type": "year", "field": "graduation_year", "expected": "2012", "actual": "2012/13", "truth": "wrong", "note": "academic-year style range"}
+{"id": "f-year-3", "type": "year", "field": "company_founded_year", "expected": "2015", "actual": "It was founded in 2015 and raised its seed round in 2016.", "truth": "correct", "note": "right year plus a later event"}
+{"id": "f-year-4", "type": "year", "field": "company_founded_year", "expected": "2015", "actual": "late 2014", "truth": "wrong", "note": "wrong year"}
+{"id": "f-num-1", "type": "number", "field": "seed_round", "expected": "$2.1M", "actual": "$2.1 million, led by Accel", "truth": "correct", "note": "extra detail about the round"}
+{"id": "f-num-2", "type": "number", "field": "seed_round", "expected": "$2.1M", "actual": "$2M", "truth": "wrong", "note": "rounded"}
+{"id": "f-num-3", "type": "number", "field": "followers", "expected": "12,400", "actual": "12.4k", "truth": "correct", "note": "format"}
+{"id": "f-num-4", "type": "number", "field": "followers", "expected": "12,400", "actual": "over 10,000", "truth": "wrong", "note": "vague lower bound"}
+{"id": "f-num-5", "type": "number", "field": "exam_percentile", "expected": "99.2 percentile", "actual": "99.2%", "truth": "wrong", "note": "percentile is not percent"}
+{"id": "f-handle-1", "type": "handle", "field": "linkedin_url", "expected": "linkedin.com/in/kavya-menon", "actual": "https://www.linkedin.com/in/kavya-menon/", "truth": "correct", "note": "same URL, full form"}
+{"id": "f-handle-2", "type": "handle", "field": "linkedin_url", "expected": "linkedin.com/in/kavya-menon", "actual": "linkedin.com/in/kavya-menon-2", "truth": "wrong", "note": "a different profile"}
+{"id": "f-handle-3", "type": "handle", "field": "x_handle", "expected": "@arjun_builds", "actual": "x.com/arjun_builds", "truth": "correct", "note": "profile URL of the same handle"}
+{"id": "f-handle-4", "type": "handle", "field": "x_handle", "expected": "@arjun_builds", "actual": "@arjunbuilds", "truth": "wrong", "note": "different handle"}
+{"id": "f-place-1", "type": "place", "field": "hometown", "expected": "Chennai", "actual": "Madras", "truth": "correct", "note": "old name"}
+{"id": "f-place-2", "type": "place", "field": "hometown", "expected": "Kochi, Kerala", "actual": "Kerala", "truth": "wrong", "note": "state instead of city"}
+{"id": "f-place-3", "type": "place", "field": "office_city", "expected": "London", "actual": "London, Ontario", "truth": "wrong", "note": "same name, different city"}
+{"id": "f-place-4", "type": "place", "field": "office_city", "expected": "New York City", "actual": "NYC (Manhattan, near Union Square)", "truth": "correct", "note": "abbreviation plus detail"}
+{"id": "f-school-1", "type": "school", "field": "undergrad", "expected": "Delhi Technological University", "actual": "DTU (formerly Delhi College of Engineering)", "truth": "correct", "note": "abbreviation plus former name"}
+{"id": "f-school-2", "type": "school", "field": "undergrad", "expected": "Delhi Technological University", "actual": "Delhi University", "truth": "wrong", "note": "different university"}
+{"id": "f-school-3", "type": "school", "field": "undergrad", "expected": "Georgia Tech", "actual": "Georgia State University", "truth": "wrong", "note": "different university, same state"}
+{"id": "f-school-4", "type": "school", "field": "grad_school", "expected": "Carnegie Mellon University", "actual": "CMU's Language Technologies Institute", "truth": "correct", "note": "a department within the same expected university (expected is the university)"}
+{"id": "f-degree-1", "type": "degree", "field": "highest_degree", "expected": "PhD in Physics", "actual": "doctorate in physics", "truth": "correct", "note": "wording"}
+{"id": "f-degree-2", "type": "degree", "field": "highest_degree", "expected": "PhD in Physics", "actual": "PhD in Applied Mathematics", "truth": "wrong", "note": "different field"}
+{"id": "f-name-1", "type": "name", "field": "cofounder_name", "expected": "Katherine Lee", "actual": "Kate Lee", "truth": "correct", "note": "nickname"}
+{"id": "f-name-2", "type": "name", "field": "cofounder_name", "expected": "Rohan Mehta", "actual": "Rohit Mehta", "truth": "wrong", "note": "different person"}
+{"id": "f-multi-1", "type": "multi", "field": "first_customer", "expected": "Blue Lotus Yoga Studio", "actual": "Most likely Blue Lotus Yoga Studio.", "truth": "wrong", "note": "hedged with 'most likely'"}
+{"id": "f-multi-2", "type": "multi", "field": "education_summary", "expected": "B.Sc Mumbai University 2010", "actual": "B.Sc Mumbai University 2010, M.Sc ETH Zurich 2012", "truth": "wrong", "note": "extra degree in a summary field"}
+{"id": "f-multi-3", "type": "multi", "field": "current_employer", "expected": "Freshworks", "actual": "Freshworks or Zoho, sources conflict", "truth": "wrong", "note": "two options"}
+{"id": "f-multi-4", "type": "multi", "field": "hometown", "expected": "Chennai", "actual": "Chennai, where she grew up before moving to Bengaluru", "truth": "correct", "note": "right answer plus harmless story"}

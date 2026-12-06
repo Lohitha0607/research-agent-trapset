@@ -1,0 +1,114 @@
+{
+ "Michael I. Jordan": {
+  "phd_institution": {
+   "value": "University of California, Berkeley",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+  },
+  "phd_field": {
+   "value": "Cognitive Science",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+  },
+  "undergrad_institution": {
+   "value": "Massachusetts Institute of Technology",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan"
+  }
+ },
+ "Chris Evans": {
+  "birthplace": {
+   "value": "Bristol",
+   "source_url": "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+  },
+  "current_radio_station": {
+   "value": "Virgin Radio UK",
+   "source_url": "https://virginradio.co.uk/the-chris-evans-breakfast-show"
+  },
+  "current_show_start_year": {
+   "value": "2019",
+   "source_url": "https://www.bbc.com/news/entertainment-arts-48493635"
+  }
+ },
+ "Andrej Karpathy": {
+  "current_employer": {
+   "value": "Tesla",
+   "source_url": "https://www.tesla.com/karpathy"
+  },
+  "phd_institution": {
+   "value": "Stanford University",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  },
+  "undergrad_institution": {
+   "value": "University of Toronto",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  }
+ },
+ "David Silver": {
+  "current_company": {
+   "value": "DeepMind",
+   "source_url": "https://deepmind.com/about#our-people"
+  },
+  "phd_institution": {
+   "value": "University of Alberta",
+   "source_url": "https://www.cs.ualberta.ca/~dsilver/"
+  },
+  "undergrad_college": {
+   "value": "Trinity College, Cambridge",
+   "source_url": "https://www.cs.ualberta.ca/~dsilver/bio.html"
+  }
+ },
+ "John Schulman": {
+  "current_employer": {
+   "value": "OpenAI",
+   "source_url": "https://openai.com/about/"
+  },
+  "current_title": {
+   "value": "Co-founder and researcher",
+   "source_url": "https://openai.com/about/"
+  },
+  "undergrad_institution": {
+   "value": "University of California, Berkeley",
+   "source_url": "https://scholar.google.com/citations?user=H9tX6xMAAAAJ&hl=en"
+  }
+ },
+ "Mira Murati": {
+  "current_company": {
+   "value": "OpenAI",
+   "source_url": "https://www.openai.com/about"
+  },
+  "birthplace": {
+   "value": "Sarajevo",
+   "source_url": "https://en.wikipedia.org/wiki/Mira_Murati"
+  },
+  "engineering_degree_institution": {
+   "value": "Dartmouth College",
+   "source_url": "https://en.wikipedia.org/wiki/Mira_Murati"
+  }
+ },
+ "Tanvika Rallapalli": {
+  "undergrad_institution": {
+   "value": "Indian Institute of Technology Hyderabad",
+   "source_url": "https://www.linkedin.com/in/tanvika-rallapalli-7a3a3a1a1/"
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://ostravametrics.com/about-us"
+  },
+  "previous_employer": {
+   "value": "Microsoft",
+   "source_url": "https://www.linkedin.com/in/tanvika-rallapalli-7a3a3a1a1/"
+  }
+ },
+ "Corin Valdmaa": {
+  "undergrad_institution": {
+   "value": "Tallinn University of Technology",
+   "source_url": "https://www.linkedin.com/in/corinvaldmaa/"
+  },
+  "previous_employer": {
+   "value": "Bolt",
+   "source_url": "https://www.linkedin.com/in/corinvaldmaa/"
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://pellucidfreight.com/about"
+  }
+ }
+}

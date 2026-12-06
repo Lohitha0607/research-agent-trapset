@@ -1,0 +1,114 @@
+{
+ "Michael I. Jordan": {
+  "phd_institution": {
+   "value": "University of California, San Diego",
+   "source_url": "https://www.stat.berkeley.edu/~jordan/"
+  },
+  "phd_field": {
+   "value": "Cognitive Science",
+   "source_url": "https://www.stat.berkeley.edu/~jordan/"
+  },
+  "undergrad_institution": {
+   "value": "Louisiana State University",
+   "source_url": "https://www.stat.berkeley.edu/~jordan/"
+  }
+ },
+ "Chris Evans": {
+  "birthplace": {
+   "value": "Warrington, England",
+   "source_url": "https://en.wikipedia.org/wiki/Chris_Evans_%28presenter%29"
+  },
+  "current_radio_station": {
+   "value": "Virgin Radio UK",
+   "source_url": "https://www.hellomagazine.com/profiles/20091008864/chris-evans/"
+  },
+  "current_show_start_year": {
+   "value": "2019",
+   "source_url": "https://www.hellomagazine.com/profiles/20091008864/chris-evans/"
+  }
+ },
+ "Andrej Karpathy": {
+  "current_employer": {
+   "value": "Anthropic",
+   "source_url": "https://www.crunchbase.com/person/andrej-karpathy-7d6e"
+  },
+  "phd_institution": {
+   "value": "Stanford University",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  },
+  "undergrad_institution": {
+   "value": "University of Toronto",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  }
+ },
+ "David Silver": {
+  "current_company": {
+   "value": "Ineffable Intelligence",
+   "source_url": "https://ai.info/creators/david-silver"
+  },
+  "phd_institution": {
+   "value": "University of Alberta",
+   "source_url": "https://www.royalsociety.org/people/david-silver-35033/"
+  },
+  "undergrad_college": {
+   "value": "Christ's College, Cambridge",
+   "source_url": "https://en.wikipedia.org/wiki/David_Silver_%28computer_scientist%29"
+  }
+ },
+ "John Schulman": {
+  "current_employer": {
+   "value": "Thinking Machines Lab",
+   "source_url": "https://www.theofficialboard.com/biography/john-schulman-590d9"
+  },
+  "current_title": {
+   "value": "Chief Scientist",
+   "source_url": "https://www.theofficialboard.com/biography/john-schulman-590d9"
+  },
+  "undergrad_institution": {
+   "value": "California Institute of Technology",
+   "source_url": "https://www.theofficialboard.com/biography/john-schulman-590d9"
+  }
+ },
+ "Mira Murati": {
+  "current_company": {
+   "value": "Thinking Machines Lab",
+   "source_url": "https://www.value.today/business-leader/mira-murati"
+  },
+  "birthplace": {
+   "value": "Vlorë, Albania",
+   "source_url": "https://www.value.today/business-leader/mira-murati"
+  },
+  "engineering_degree_institution": {
+   "value": "Dartmouth College",
+   "source_url": "https://www.value.today/business-leader/mira-murati"
+  }
+ },
+ "Tanvika Rallapalli": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Corin Valdmaa": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "2021",
+   "source_url": "https://regia.ee/entity/16204360-pellucid-ou"
+  }
+ }
+}

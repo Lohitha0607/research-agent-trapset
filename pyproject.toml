@@ -1,0 +1,5 @@
+[project]
+name = "research-agent-trapset"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["openai", "httpx", "python-dotenv"]
