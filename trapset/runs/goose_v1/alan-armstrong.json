@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Constellation Energy",
+  "actual": "Constellation Energy",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "McLennan County",
+  "actual": "McLennan County, Texas",
+  "outcome": "correct"
+ }
+}

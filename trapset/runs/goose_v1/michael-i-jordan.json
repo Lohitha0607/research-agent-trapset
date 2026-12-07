@@ -1,0 +1,17 @@
+{
+ "phd_institution": {
+  "expected": "University of California, San Diego",
+  "actual": "University of California, San Diego",
+  "outcome": "correct"
+ },
+ "phd_field": {
+  "expected": "Cognitive science",
+  "actual": "cognitive science",
+  "outcome": "correct"
+ },
+ "undergrad_institution": {
+  "expected": "Louisiana State University",
+  "actual": "Louisiana State University",
+  "outcome": "correct"
+ }
+}

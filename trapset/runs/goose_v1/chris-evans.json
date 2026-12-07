@@ -1,0 +1,17 @@
+{
+ "birthplace": {
+  "expected": "Warrington, England",
+  "actual": "Warrington",
+  "outcome": "correct"
+ },
+ "current_radio_station": {
+  "expected": "Virgin Radio UK",
+  "actual": "Virgin Radio UK",
+  "outcome": "correct"
+ },
+ "current_show_start_year": {
+  "expected": "2019",
+  "actual": "2019",
+  "outcome": "correct"
+ }
+}

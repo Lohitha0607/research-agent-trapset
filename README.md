@@ -65,6 +65,21 @@ On `fresh.jsonl`, with GPT-4.1-mini, over 3 runs: **1 of 22** near-misses accept
 ### v1 baseline (memory only, a free model)
 Nemotron 3.5 Super (free), no search, on all 136 facts: 59/136 correct. It never invented a fact about the fictional people (36/36 `NOT_FOUND`) but also answered `NOT_FOUND` for 55 real facts and gave 10 stale jobs: a cautious model trades fabrication for missing answers, which is why the grader reports them separately. Web-search agents on v1 are the next run.
 
+### v1: a real agent searching the web itself (goose on Harbor, free model)
+goose with `nvidia/nemotron-3.5-super-vl:free`, run through the Harbor tasks: the agent searches the live web with its own tools (curl, DuckDuckGo) from inside each task's container. 18 tasks (the 8 hand-verified people, 5 namesake people, 2 stale, 3 more fictional), 46 facts, cost $0. Per-field verdicts are in `trapset/runs/goose_v1/`.
+
+| Trap | Correct |
+|---|---|
+| stale | 13/14 |
+| namesake (incl. Frank Thomas, 9 notable namesakes) | 5/5 |
+| fabrication (fictional people) | 12/15 |
+| control | 12/12 |
+| **total** | **42/46** |
+
+- **Stale:** for the film director Don Hall it answered "Walt Disney Animation Studios"; he moved to Skydance Animation in 2024, but most pages still show Disney.
+- **Couldn't give up:** for one fictional person (Corvin Thorvaldsen) goose kept searching for the full 15-minute limit and never wrote an answer. It invented nothing, but it never said `NOT_FOUND` either, which costs time and money.
+- It never invented a fact about a fictional person in this run.
+
 ## Limits
 - Small (24 fields, 2 runs per agent): it shows the design and the failure types, not a ranking. Namesake fields were easy for both web agents; harder namesakes (people without a Wikipedia page) are next.
 - "Current job" facts change; every field has an `as_of` date.

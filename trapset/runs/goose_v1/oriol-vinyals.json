@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Discovery Loop",
+  "actual": "Discovery Loop",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Sabadell",
+  "actual": "Sabadell, Catalonia, Spain",
+  "outcome": "correct"
+ }
+}

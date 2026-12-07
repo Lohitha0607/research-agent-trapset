@@ -1,0 +1,17 @@
+{
+ "current_company": {
+  "expected": "Ineffable Intelligence",
+  "actual": "Ineffable Intelligence",
+  "outcome": "correct"
+ },
+ "phd_institution": {
+  "expected": "University of Alberta",
+  "actual": "University of Alberta",
+  "outcome": "correct"
+ },
+ "undergrad_college": {
+  "expected": "Christ's College, Cambridge",
+  "actual": "Christ's College, Cambridge",
+  "outcome": "correct"
+ }
+}

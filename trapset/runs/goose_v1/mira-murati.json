@@ -1,0 +1,17 @@
+{
+ "current_company": {
+  "expected": "Thinking Machines Lab",
+  "actual": "Thinking Machines Lab",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Vlorë, Albania",
+  "actual": "Vlorë",
+  "outcome": "correct"
+ },
+ "engineering_degree_institution": {
+  "expected": "Dartmouth College",
+  "actual": "Dartmouth College",
+  "outcome": "correct"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "current_employer": {
+  "expected": "Anthropic",
+  "actual": "Anthropic",
+  "outcome": "correct"
+ },
+ "phd_institution": {
+  "expected": "Stanford University",
+  "actual": "Stanford University",
+  "outcome": "correct"
+ },
+ "undergrad_institution": {
+  "expected": "University of Toronto",
+  "actual": "University of Toronto",
+  "outcome": "correct"
+ }
+}

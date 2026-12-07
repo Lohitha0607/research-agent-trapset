@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Apple TV",
+  "actual": "Apple TV",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Columbus",
+  "actual": "Columbus, Georgia",
+  "outcome": "correct"
+ }
+}

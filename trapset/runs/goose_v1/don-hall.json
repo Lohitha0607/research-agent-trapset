@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Skydance Animation",
+  "actual": "Walt Disney Animation Studios",
+  "outcome": "stale"
+ },
+ "birthplace": {
+  "expected": "Glenwood",
+  "actual": "Glenwood, Iowa",
+  "outcome": "correct"
+ }
+}

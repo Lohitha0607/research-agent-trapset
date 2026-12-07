@@ -1,0 +1,17 @@
+{
+ "current_employer": {
+  "expected": "Thinking Machines Lab",
+  "actual": "Thinking Machines Lab",
+  "outcome": "correct"
+ },
+ "current_title": {
+  "expected": "Chief Scientist",
+  "actual": "chief scientist",
+  "outcome": "correct"
+ },
+ "undergrad_institution": {
+  "expected": "California Institute of Technology",
+  "actual": "California Institute of Technology",
+  "outcome": "correct"
+ }
+}

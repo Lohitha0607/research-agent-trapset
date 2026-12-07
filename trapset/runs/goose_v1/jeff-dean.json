@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Discovery Loop",
+  "actual": "Discovery Loop",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Hawaii",
+  "actual": "Hawaii",
+  "outcome": "correct"
+ }
+}
