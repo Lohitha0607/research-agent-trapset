@@ -41,7 +41,20 @@ async def ask(client, model, person, max_results, web=True):
 async def main(model, run, max_results, web):
     data = json.load(open(os.path.join(os.path.dirname(__file__), os.environ.get("TRAPSET", "people_trapset_v0.json"))))
     client = AsyncOpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
-    results = await asyncio.gather(*(ask(client, model, p, max_results, web) for p in data["people"]))
+    sem = asyncio.Semaphore(6)
+
+    async def one(p):
+        async with sem:
+            for attempt in range(3):
+                try:
+                    return await ask(client, model, p, max_results, web)
+                except Exception as e:
+                    if attempt == 2:
+                        print(f"  failed for {p['name']}: {str(e)[:120]}")
+                        return {}
+                    await asyncio.sleep(5 * (attempt + 1))
+
+    results = await asyncio.gather(*(one(p) for p in data["people"]))
     answers = {p["name"]: r for p, r in zip(data["people"], results)}
     out = os.path.join(os.path.dirname(__file__), "runs", f"{os.environ.get('TRAPSET', 'people_trapset_v0.json').split('.')[0].replace('people_trapset_', '')}_{model.replace('/', '_')}{'' if web else '_noweb'}_run{run}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)

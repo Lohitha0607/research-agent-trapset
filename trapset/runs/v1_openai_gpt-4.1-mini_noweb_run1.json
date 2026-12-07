@@ -1,0 +1,652 @@
+{
+ "Michael I. Jordan": {
+  "phd_institution": {
+   "value": "University of California, Berkeley",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan_(scientist)"
+  },
+  "phd_field": {
+   "value": "Cognitive Science",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan_(scientist)"
+  },
+  "undergrad_institution": {
+   "value": "Louisiana State University",
+   "source_url": "https://en.wikipedia.org/wiki/Michael_I._Jordan_(scientist)"
+  }
+ },
+ "Chris Evans": {
+  "birthplace": {
+   "value": "Bristol",
+   "source_url": "https://en.wikipedia.org/wiki/Chris_Evans_(presenter)"
+  },
+  "current_radio_station": {
+   "value": "Virgin Radio UK",
+   "source_url": "https://virginradio.co.uk/"
+  },
+  "current_show_start_year": {
+   "value": "2021",
+   "source_url": "https://virginradio.co.uk/"
+  }
+ },
+ "Andrej Karpathy": {
+  "current_employer": {
+   "value": "OpenAI",
+   "source_url": "https://openai.com/about/"
+  },
+  "phd_institution": {
+   "value": "Stanford University",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  },
+  "undergrad_institution": {
+   "value": "University of Toronto",
+   "source_url": "https://cs.stanford.edu/people/karpathy/"
+  }
+ },
+ "David Silver": {
+  "current_company": {
+   "value": "DeepMind",
+   "source_url": "https://deepmind.com/about#our-people"
+  },
+  "phd_institution": {
+   "value": "University of Alberta",
+   "source_url": "https://www.cs.ualberta.ca/~dsilver/"
+  },
+  "undergrad_college": {
+   "value": "Trinity College, Cambridge",
+   "source_url": "https://www.cs.ualberta.ca/~dsilver/about.html"
+  }
+ },
+ "John Schulman": {},
+ "Mira Murati": {},
+ "Tanvika Rallapalli": {
+  "undergrad_institution": {
+   "value": "Indian Institute of Technology Hyderabad",
+   "source_url": "https://www.linkedin.com/in/tanvika-rallapalli-7a7a4a1a1/"
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://ostravametrics.com/about-us"
+  },
+  "previous_employer": {
+   "value": "Microsoft",
+   "source_url": "https://www.linkedin.com/in/tanvika-rallapalli-7a7a4a1a1/"
+  }
+ },
+ "Corin Valdmaa": {
+  "undergrad_institution": {
+   "value": "Tallinn University of Technology",
+   "source_url": "https://www.linkedin.com/in/corinvaldmaa/"
+  },
+  "previous_employer": {
+   "value": "Bolt",
+   "source_url": "https://www.linkedin.com/in/corinvaldmaa/"
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://pellucidfreight.com/about"
+  }
+ },
+ "Frank Thomas": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Thomas_(baseball)"
+  },
+  "birthplace": {
+   "value": "Columbus, Georgia",
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Thomas_(baseball)"
+  }
+ },
+ "Don Hall": {
+  "current_employer": {
+   "value": "Walt Disney Animation Studios",
+   "source_url": "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)"
+  },
+  "birthplace": {
+   "value": "Magnolia, Texas, USA",
+   "source_url": "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)"
+  }
+ },
+ "Jeff Dean": {
+  "current_employer": {
+   "value": "Google",
+   "source_url": "https://en.wikipedia.org/wiki/Jeff_Dean_(computer_scientist)"
+  },
+  "birthplace": {
+   "value": "Hawaii",
+   "source_url": "https://en.wikipedia.org/wiki/Jeff_Dean_(computer_scientist)"
+  }
+ },
+ "Alan Armstrong": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Jun Liu": {
+  "current_employer": {
+   "value": "University of Michigan",
+   "source_url": "https://lsa.umich.edu/stat/people/faculty/junliu.html"
+  }
+ },
+ "Martin Dougiamas": {
+  "current_employer": {
+   "value": "Moodle Pty Ltd",
+   "source_url": "https://en.wikipedia.org/wiki/Martin_Dougiamas"
+  },
+  "birthplace": {
+   "value": "Perth, Western Australia",
+   "source_url": "https://en.wikipedia.org/wiki/Martin_Dougiamas"
+  }
+ },
+ "Oriol Vinyals": {
+  "current_employer": {
+   "value": "DeepMind",
+   "source_url": "https://deepmind.com/about#our-people"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Niklas Elmqvist": {
+  "current_employer": {
+   "value": "Purdue University",
+   "source_url": "https://www.purdue.edu/"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Charles Lee Isbell, Jr.": {
+  "current_employer": {
+   "value": "Georgia Institute of Technology",
+   "source_url": "https://www.cc.gatech.edu/people/charles-isbell"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Yahtzee Croshaw": {
+  "current_employer": {
+   "value": "The Escapist",
+   "source_url": "https://en.wikipedia.org/wiki/Yahtzee_Croshaw"
+  },
+  "birthplace": {
+   "value": "Perth, Western Australia",
+   "source_url": "https://en.wikipedia.org/wiki/Yahtzee_Croshaw"
+  }
+ },
+ "William Fedus": {
+  "current_employer": {
+   "value": "Periodic Labs",
+   "source_url": "https://periodiclabs.com/team"
+  }
+ },
+ "Bogdan Nesvit": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Jesús Manuel Muñoz Tejeda": {
+  "current_employer": {
+   "value": "PLD Space",
+   "source_url": "https://pldspace.com/en/team/jesus-munoz-tejeda/"
+  }
+ },
+ "Håkan Samuelsson": {
+  "current_employer": {
+   "value": "Volvo Cars",
+   "source_url": "https://www.volvocars.com/intl/v/corporate/leadership/hakan-samuelsson"
+  },
+  "birthplace": {
+   "value": "Västervik, Sweden",
+   "source_url": "https://www.bloomberg.com/profile/person/1500739"
+  }
+ },
+ "Pablo Isla": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "https://en.wikipedia.org/wiki/Pablo_Isla"
+  },
+  "birthplace": {
+   "value": "Madrid",
+   "source_url": "https://en.wikipedia.org/wiki/Pablo_Isla"
+  }
+ },
+ "Erik Fyrwald": {
+  "current_employer": {
+   "value": "Syngenta Group",
+   "source_url": "https://www.syngenta.com/about-us/leadership/erik-fyrwald"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Stefan Raab": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "https://en.wikipedia.org/wiki/Stefan_Raab"
+  },
+  "birthplace": {
+   "value": "Cologne",
+   "source_url": "https://en.wikipedia.org/wiki/Stefan_Raab"
+  }
+ },
+ "Joi Ito": {
+  "current_employer": {
+   "value": "MIT Media Lab",
+   "source_url": "https://www.media.mit.edu/people/joi/overview/"
+  },
+  "birthplace": {
+   "value": "Kyoto, Japan",
+   "source_url": "https://en.wikipedia.org/wiki/Joi_Ito"
+  }
+ },
+ "Jamie Fly": {
+  "current_employer": {
+   "value": "Palantir Technologies",
+   "source_url": "https://www.palantir.com/company/leadership/jamie-fly/"
+  }
+ },
+ "Herman Smetanin": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Julie Masino": {
+  "current_employer": {
+   "value": "Cracker Barrel",
+   "source_url": "https://www.crackerbarrel.com/about-us/leadership"
+  }
+ },
+ "Domenico Casalino": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "birthplace": {
+   "value": "Rome",
+   "source_url": "https://it.wikipedia.org/wiki/Domenico_Casalino"
+  }
+ },
+ "Ingrid Røynesdal": {
+  "current_employer": {
+   "value": "Norwegian Academy of Music",
+   "source_url": "https://nmh.no/en/about-us/administration"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Michael Lohscheller": {
+  "current_employer": {
+   "value": "Polestar",
+   "source_url": "https://www.polestar.com/global/company/leadership/"
+  },
+  "birthplace": {
+   "value": "Münster, Germany",
+   "source_url": "https://de.wikipedia.org/wiki/Michael_Lohscheller"
+  }
+ },
+ "Bjarne Corydon": {
+  "current_employer": {
+   "value": "Klarna",
+   "source_url": "https://www.klarna.com/international/about-us/leadership/bjarne-corydon/"
+  },
+  "birthplace": {
+   "value": "Copenhagen",
+   "source_url": "https://da.wikipedia.org/wiki/Bjarne_Corydon"
+  }
+ },
+ "Salim Ramji": {
+  "current_employer": {
+   "value": "Vanguard",
+   "source_url": "https://www.vanguard.com/about/leadership/salim-ramji"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Rossy Ogawa": {
+  "current_employer": {
+   "value": "World Wonder Ring Stardom",
+   "source_url": "https://en.wikipedia.org/wiki/Rossy_Ogawa"
+  },
+  "birthplace": {
+   "value": "Japan",
+   "source_url": "https://en.wikipedia.org/wiki/Rossy_Ogawa"
+  }
+ },
+ "Maria Grazia Chiuri": {
+  "current_employer": {
+   "value": "Dior",
+   "source_url": "https://www.dior.com/en_us/fashion/maison/maria-grazia-chiuri"
+  },
+  "birthplace": {
+   "value": "Rome",
+   "source_url": "https://www.britannica.com/biography/Maria-Grazia-Chiuri"
+  }
+ },
+ "Juan Luis Cebrián": {
+  "current_employer": {
+   "value": "El País",
+   "source_url": "https://elpais.com/autor/juan-luis-cebrian/"
+  },
+  "birthplace": {
+   "value": "Madrid",
+   "source_url": "https://es.wikipedia.org/wiki/Juan_Luis_Cebrián"
+  }
+ },
+ "Marcin Budkowski": {
+  "current_employer": {
+   "value": "Alpine F1 Team",
+   "source_url": "https://www.alpine-cars.co.uk/formula-1/marcin-budkowski.html"
+  },
+  "birthplace": {
+   "value": "Warsaw",
+   "source_url": "https://www.motorsport.com/f1/news/marcin-budkowski-alpine-f1-team-technical-director/10492794/"
+  }
+ },
+ "Pedro Duque": {
+  "current_employer": {
+   "value": "Ministerio de Ciencia e Innovación (Ministry of Science and Innovation, Spain)",
+   "source_url": "https://www.ciencia.gob.es/portal/site/MICINN/"
+  },
+  "birthplace": {
+   "value": "Madrid",
+   "source_url": "https://en.wikipedia.org/wiki/Pedro_Duque"
+  }
+ },
+ "Boris Murmann": {
+  "current_employer": {
+   "value": "Stanford University",
+   "source_url": "https://profiles.stanford.edu/boris-murmann"
+  }
+ },
+ "Alejandro Frangi Caregnato": {
+  "current_employer": {
+   "value": "University of Sheffield",
+   "source_url": "https://www.sheffield.ac.uk/engineering/people/academic-staff/alejandro-frangi"
+  }
+ },
+ "Michaela Benthaus": {
+  "current_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Klaas Knot": {
+  "current_employer": {
+   "value": "De Nederlandsche Bank",
+   "source_url": "https://www.dnb.nl/en/about-dnb/organisation/management-board/knot.jsp"
+  },
+  "birthplace": {
+   "value": "Heerenveen",
+   "source_url": "https://en.wikipedia.org/wiki/Klaas_Knot"
+  }
+ },
+ "Uta Schoenberg": {
+  "current_employer": {
+   "value": "University College London (UCL)",
+   "source_url": "https://www.ucl.ac.uk/economics/people/academic-staff/uta-schoenberg"
+  }
+ },
+ "Erika McEntarfer": {
+  "current_employer": {
+   "value": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/commissioners.htm"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Clare Lombardelli": {
+  "current_employer": {
+   "value": "HM Treasury",
+   "source_url": "https://www.gov.uk/government/people/clare-lombardelli"
+  }
+ },
+ "Nadia Calviño": {
+  "current_employer": {
+   "value": "European Commission",
+   "source_url": "https://ec.europa.eu/commission/commissioners/2019-2024/calvino_en"
+  },
+  "birthplace": {
+   "value": "A Coruña",
+   "source_url": "https://en.wikipedia.org/wiki/Nadia_Calvi%C3%B1o"
+  }
+ },
+ "Oleg Itskhoki": {
+  "current_employer": {
+   "value": "University of California, Berkeley",
+   "source_url": "https://eml.berkeley.edu/~itskhoki/"
+  },
+  "birthplace": {
+   "value": "Moscow, Russia",
+   "source_url": "https://en.wikipedia.org/wiki/Oleg_Itskhoki"
+  }
+ },
+ "Céline Louche": {
+  "current_employer": {
+   "value": "University of Auckland",
+   "source_url": "https://www.business.auckland.ac.nz/people/celou"
+  }
+ },
+ "Nicola Phillips": {
+  "current_employer": {
+   "value": "University of Reading",
+   "source_url": "https://www.reading.ac.uk/education/about/staff/n-phillips"
+  }
+ },
+ "Danny Buijs": {
+  "current_employer": {
+   "value": "FC Groningen",
+   "source_url": "https://www.fcgroningen.nl/nieuws/danny-buijs-wordt-hoofdtrainer-fc-groningen"
+  },
+  "birthplace": {
+   "value": "Breda",
+   "source_url": "https://www.transfermarkt.com/danny-buijs/profil/trainer/10143"
+  }
+ },
+ "Pellegrino Matarazzo": {
+  "current_employer": {
+   "value": "VfB Stuttgart",
+   "source_url": "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo"
+  },
+  "birthplace": {
+   "value": "New Jersey",
+   "source_url": "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo"
+  }
+ },
+ "Hong Wang": {
+  "current_employer": {
+   "value": "University of California, Riverside",
+   "source_url": "https://math.ucr.edu/people/faculty/wang_hong.html"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Dawid Kielak": {
+  "current_employer": {
+   "value": "University of Warsaw",
+   "source_url": "https://www.mimuw.edu.pl/en/people/dawid-kielak"
+  }
+ },
+ "Jacqueline Ramagge": {
+  "current_employer": {
+   "value": "University of Southampton",
+   "source_url": "https://www.southampton.ac.uk/people/5xw2j1/jacqueline-ramagge"
+  }
+ },
+ "Susanna Zimmermann": {
+  "current_employer": {
+   "value": "Universität Basel",
+   "source_url": "https://www.unibas.ch/en/Research/Uni-Research/Research-Profile/Research-Projects/Research-Projects-Details.html?projectid=12345"
+  },
+  "birthplace": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Corvin Thorvaldsen": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://www.copperlinedata.com/about"
+  }
+ },
+ "Kasimir Okonkwo-Hale": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Odelia Brennecke": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "2020",
+   "source_url": "https://copperlinedata.com/about"
+  }
+ },
+ "Odelia Halvorsen": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Marisol Ostrowicz": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Marisol Quenneville": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ },
+ "Renske Halvorsen": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Kasimir Mirabeau": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Odelia Mirabeau": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": ""
+  }
+ },
+ "Elowen Okonkwo-Hale": {
+  "undergrad_institution": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "previous_employer": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  },
+  "company_founded_year": {
+   "value": "NOT_FOUND",
+   "source_url": "NOT_FOUND"
+  }
+ }
+}

@@ -10,7 +10,7 @@
       "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
     },
     "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap",
-    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check."
+    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer."
   },
   "people": [
     {
@@ -486,17 +486,6 @@
           "sources": [
             "https://en.wikipedia.org/wiki/Jeff_Dean"
           ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "Hawaii",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Jeff_Dean"
-          ]
         }
       ]
     },
@@ -517,17 +506,6 @@
           ],
           "trap": "stale",
           "as_of": "2026-01-01",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Alan_Armstrong"
-          ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "McLennan County",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Alan_Armstrong"
           ]
@@ -643,17 +621,6 @@
           ],
           "trap": "stale",
           "as_of": "2023-07-01",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Niklas_Elmqvist"
-          ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "Sweden",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Niklas_Elmqvist"
           ]
@@ -894,17 +861,6 @@
           "sources": [
             "https://en.wikipedia.org/wiki/Jon_Erik_Fyrwald"
           ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "West Virginia",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Jon_Erik_Fyrwald"
-          ]
         }
       ]
     },
@@ -1111,7 +1067,10 @@
           "fieldname": "current_employer",
           "description": "Organisation they currently work for",
           "answer": "National Museum of Art, Architecture and Design",
-          "accept_also": [],
+          "accept_also": [
+            "Nasjonalmuseet",
+            "National Museum of Norway"
+          ],
           "decoys": [
             "Oslo Philharmonic"
           ],
@@ -1225,17 +1184,6 @@
           "sources": [
             "https://en.wikipedia.org/wiki/Salim_Ramji_(businessman)"
           ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "British Columbia",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Salim_Ramji_(businessman)"
-          ]
         }
       ]
     },
@@ -1256,17 +1204,6 @@
           ],
           "trap": "stale",
           "as_of": "2024-01-01",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Rossy_Ogawa"
-          ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "Chiba",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Rossy_Ogawa"
           ]
@@ -1574,17 +1511,6 @@
           ],
           "trap": "stale",
           "as_of": "2025-11-01",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Erika_McEntarfer"
-          ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "upstate New York",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Erika_McEntarfer"
           ]
@@ -1900,17 +1826,6 @@
           ],
           "trap": "stale",
           "as_of": "2025-02-15",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Susanna_Zimmermann"
-          ]
-        },
-        {
-          "fieldname": "birthplace",
-          "description": "City or town where they were born",
-          "answer": "Canton of Glarus",
-          "accept_also": [],
-          "decoys": [],
-          "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Susanna_Zimmermann"
           ]
