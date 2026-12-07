@@ -10,7 +10,7 @@
       "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
     },
     "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap",
-    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer."
+    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer. Second review (7 Dec, goose run): one key was itself out of date (Jacqueline Ramagge moved from UniSA to James Cook University), fixed from Wikipedia; Hong Wang holds two current posts (NYU and IHES) and Wikipedia gives Guilin as birthplace, both accepted; HM Treasury added as a previous-employer decoy for Clare Lombardelli."
   },
   "people": [
     {
@@ -1530,13 +1530,15 @@
           "answer": "Bank of England",
           "accept_also": [],
           "decoys": [
+            "HM Treasury",
             "Organization for Economic Cooperation and Development"
           ],
           "trap": "stale",
           "as_of": "2024-07-01",
           "sources": [
             "https://en.wikipedia.org/wiki/Clare_Lombardelli"
-          ]
+          ],
+          "note": "HM Treasury added as a decoy: a previous employer per Wikipedia."
         }
       ]
     },
@@ -1736,7 +1738,11 @@
           "fieldname": "current_employer",
           "description": "Organisation they currently work for",
           "answer": "Institut des Hautes Études Scientifiques",
-          "accept_also": [],
+          "accept_also": [
+            "Courant Institute",
+            "NYU",
+            "New York University"
+          ],
           "decoys": [
             "Institute for Advanced Study",
             "University of California, Los Angeles"
@@ -1745,18 +1751,22 @@
           "as_of": "2025-09-01",
           "sources": [
             "https://en.wikipedia.org/wiki/Hong_Wang"
-          ]
+          ],
+          "note": "Wikipedia: full professor at NYU since Sep 2025 while also appointed at IHES; both are current."
         },
         {
           "fieldname": "birthplace",
           "description": "City or town where they were born",
           "answer": "Shazi Town, Pingle",
-          "accept_also": [],
+          "accept_also": [
+            "Guilin"
+          ],
           "decoys": [],
           "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Hong_Wang"
-          ]
+          ],
+          "note": "Wikipedia says born in Guilin; Wikidata says Shazi Town, Pingle (inside Guilin). Both accepted."
         }
       ]
     },
@@ -1795,16 +1805,18 @@
         {
           "fieldname": "current_employer",
           "description": "Organisation they currently work for",
-          "answer": "University of South Australia",
+          "answer": "James Cook University",
           "accept_also": [],
           "decoys": [
-            "Durham University"
+            "Durham University",
+            "University of South Australia"
           ],
           "trap": "stale",
           "as_of": "2023-07-31",
           "sources": [
             "https://en.wikipedia.org/wiki/Jacqui_Ramagge"
-          ]
+          ],
+          "note": "Key corrected 7 Dec: Wikipedia says she is now Deputy Vice Chancellor at James Cook University; UniSA (Wikidata) is her previous job."
         }
       ]
     },
