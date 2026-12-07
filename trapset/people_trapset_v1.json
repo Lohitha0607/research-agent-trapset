@@ -10,7 +10,7 @@
       "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
     },
     "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap",
-    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer. Second review (7 Dec, goose run): one key was itself out of date (Jacqueline Ramagge moved from UniSA to James Cook University), fixed from Wikipedia; Hong Wang holds two current posts (NYU and IHES) and Wikipedia gives Guilin as birthplace, both accepted; HM Treasury added as a previous-employer decoy for Clare Lombardelli."
+    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer. Second review (7 Dec, goose run): one key was itself out of date (Jacqueline Ramagge moved from UniSA to James Cook University), fixed from Wikipedia; Hong Wang holds two current posts (NYU and IHES) and Wikipedia gives Guilin as birthplace, both accepted; HM Treasury added as a previous-employer decoy for Clare Lombardelli. Third fix (7 Dec): Don Hall returned to Disney in November 2026 (Wikipedia), so the Skydance key was out of date; corrected."
   },
   "people": [
     {
@@ -439,16 +439,21 @@
         {
           "fieldname": "current_employer",
           "description": "Organisation they currently work for",
-          "answer": "Skydance Animation",
-          "accept_also": [],
+          "answer": "Walt Disney Animation Studios",
+          "accept_also": [
+            "Disney",
+            "Walt Disney Animation",
+            "The Walt Disney Company"
+          ],
           "decoys": [
-            "Walt Disney Animation Studios"
+            "Skydance Animation"
           ],
           "trap": "stale",
-          "as_of": "2024-01-01",
+          "as_of": "2026-11",
           "sources": [
             "https://en.wikipedia.org/wiki/Don_Hall_(filmmaker)"
-          ]
+          ],
+          "note": "Key corrected 7 Dec: Wikipedia says he quit Skydance in November 2026 and returned to Disney. The old key (Skydance, from Wikidata) went stale within weeks."
         },
         {
           "fieldname": "birthplace",

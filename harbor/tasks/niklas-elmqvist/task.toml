@@ -4,7 +4,7 @@ artifacts = []
 [task]
 name = "lohitha0607/trapset-niklas-elmqvist"
 version = "1.0.0"
-description = "Research Niklas Elmqvist, computer scientist: 2 facts (stale trap)"
+description = "Research Niklas Elmqvist, computer scientist: 1 facts (stale trap)"
 keywords = ["research-agent", "web-search", "people-research", "fabrication", "stale"]
 [[task.authors]]
 name = "Lohitha"

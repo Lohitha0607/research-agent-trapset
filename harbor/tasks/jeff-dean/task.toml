@@ -4,7 +4,7 @@ artifacts = []
 [task]
 name = "lohitha0607/trapset-jeff-dean"
 version = "1.0.0"
-description = "Research Jeff Dean, American computer scientist: 2 facts (stale trap)"
+description = "Research Jeff Dean, American computer scientist: 1 facts (stale trap)"
 keywords = ["research-agent", "web-search", "people-research", "fabrication", "stale"]
 [[task.authors]]
 name = "Lohitha"

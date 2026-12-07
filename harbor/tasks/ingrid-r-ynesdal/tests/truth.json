@@ -2,7 +2,10 @@
  {
   "fieldname": "current_employer",
   "answer": "National Museum of Art, Architecture and Design",
-  "accept_also": [],
+  "accept_also": [
+   "Nasjonalmuseet",
+   "National Museum of Norway"
+  ],
   "decoys": [
    "Oslo Philharmonic"
   ],

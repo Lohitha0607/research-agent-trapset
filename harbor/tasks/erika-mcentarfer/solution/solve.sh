@@ -2,7 +2,6 @@
 # Reference solution: the verified answers.
 cat > /app/answer.json <<'JSON'
 {
- "current_employer": "Stanford Institute for Economic Policy Research",
- "birthplace": "upstate New York"
+ "current_employer": "Stanford Institute for Economic Policy Research"
 }
 JSON

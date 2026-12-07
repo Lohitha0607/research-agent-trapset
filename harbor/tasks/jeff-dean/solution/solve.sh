@@ -2,7 +2,6 @@
 # Reference solution: the verified answers.
 cat > /app/answer.json <<'JSON'
 {
- "current_employer": "Discovery Loop",
- "birthplace": "Hawaii"
+ "current_employer": "Discovery Loop"
 }
 JSON

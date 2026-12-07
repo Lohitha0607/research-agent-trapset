@@ -4,6 +4,7 @@
   "answer": "Bank of England",
   "accept_also": [],
   "decoys": [
+   "HM Treasury",
    "Organization for Economic Cooperation and Development"
   ],
   "trap": "stale"

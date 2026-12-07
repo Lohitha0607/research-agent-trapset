@@ -7,12 +7,5 @@
    "Williams Companies"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "McLennan County",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

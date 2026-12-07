@@ -2,7 +2,11 @@
  {
   "fieldname": "current_employer",
   "answer": "Institut des Hautes Études Scientifiques",
-  "accept_also": [],
+  "accept_also": [
+   "Courant Institute",
+   "NYU",
+   "New York University"
+  ],
   "decoys": [
    "Institute for Advanced Study",
    "University of California, Los Angeles"
@@ -12,7 +16,9 @@
  {
   "fieldname": "birthplace",
   "answer": "Shazi Town, Pingle",
-  "accept_also": [],
+  "accept_also": [
+   "Guilin"
+  ],
   "decoys": [],
   "trap": "control"
  }

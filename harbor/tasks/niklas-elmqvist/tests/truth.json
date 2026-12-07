@@ -7,12 +7,5 @@
    "Purdue University"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "Sweden",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

@@ -4,7 +4,7 @@ artifacts = []
 [task]
 name = "lohitha0607/trapset-susanna-zimmermann"
 version = "1.0.0"
-description = "Research Susanna Zimmermann, Ph.D. Universität Basel 2016: 2 facts (stale trap)"
+description = "Research Susanna Zimmermann, Ph.D. Universität Basel 2016: 1 facts (stale trap)"
 keywords = ["research-agent", "web-search", "people-research", "fabrication", "stale"]
 [[task.authors]]
 name = "Lohitha"

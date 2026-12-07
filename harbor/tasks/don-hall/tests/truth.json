@@ -1,10 +1,14 @@
 [
  {
   "fieldname": "current_employer",
-  "answer": "Skydance Animation",
-  "accept_also": [],
+  "answer": "Walt Disney Animation Studios",
+  "accept_also": [
+   "Disney",
+   "Walt Disney Animation",
+   "The Walt Disney Company"
+  ],
   "decoys": [
-   "Walt Disney Animation Studios"
+   "Skydance Animation"
   ],
   "trap": "stale"
  },

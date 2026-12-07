@@ -2,7 +2,7 @@
 # Reference solution: the verified answers.
 cat > /app/answer.json <<'JSON'
 {
- "current_employer": "Skydance Animation",
+ "current_employer": "Walt Disney Animation Studios",
  "birthplace": "Glenwood"
 }
 JSON

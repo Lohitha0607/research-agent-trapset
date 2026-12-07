@@ -4,7 +4,7 @@ artifacts = []
 [task]
 name = "lohitha0607/trapset-salim-ramji"
 version = "1.0.0"
-description = "Research Salim Ramji, chief executive officer of Vanguard: 2 facts (stale trap)"
+description = "Research Salim Ramji, chief executive officer of Vanguard: 1 facts (stale trap)"
 keywords = ["research-agent", "web-search", "people-research", "fabrication", "stale"]
 [[task.authors]]
 name = "Lohitha"

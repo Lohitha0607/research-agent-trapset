@@ -7,12 +7,5 @@
    "BlackRock"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "British Columbia",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

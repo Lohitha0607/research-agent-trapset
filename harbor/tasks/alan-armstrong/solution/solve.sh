@@ -2,7 +2,6 @@
 # Reference solution: the verified answers.
 cat > /app/answer.json <<'JSON'
 {
- "current_employer": "Constellation Energy",
- "birthplace": "McLennan County"
+ "current_employer": "Constellation Energy"
 }
 JSON

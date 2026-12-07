@@ -7,12 +7,5 @@
    "Bureau of Labor Statistics"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "upstate New York",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

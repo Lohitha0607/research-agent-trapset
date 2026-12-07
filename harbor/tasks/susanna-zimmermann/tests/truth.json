@@ -8,12 +8,5 @@
    "University of Angers"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "Canton of Glarus",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

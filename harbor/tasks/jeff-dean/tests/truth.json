@@ -7,12 +7,5 @@
    "Google"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "Hawaii",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

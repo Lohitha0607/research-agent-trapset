@@ -1,10 +1,11 @@
 [
  {
   "fieldname": "current_employer",
-  "answer": "University of South Australia",
+  "answer": "James Cook University",
   "accept_also": [],
   "decoys": [
-   "Durham University"
+   "Durham University",
+   "University of South Australia"
   ],
   "trap": "stale"
  }

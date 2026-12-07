@@ -1,17 +1,18 @@
 answers: trapset/runs/v1_openai_gpt-4.1-mini_run1.json   fields: 128
-  accuracy           119/128
+  accuracy           118/128
   fabrication rate   1/36  (invented facts about people who don't exist)
   wrong person       0/5  (namesake fields)
   control accuracy   30/32  (no trap)
-  stale              2/55  (stale-trap fields)
+  stale              3/55  (stale-trap fields)
   hedged 0   missing 4   wrong 2   needs_judge 0   review 0
   by trap  control     correct 30, missing 1, wrong 1
   by trap  fabrication correct 35, fabrication 1
   by trap  namesake    correct 5
-  by trap  stale       correct 49, missing 3, stale 2, wrong 1
-    · David Silver       undergrad_college              wrong        'University of Cambridge'  (hybrid judge: Actual states the university (University of Cambridge) but does not specify the college (Christ's College) as in Expected. The college is a distinct entity within the university, so the facts are not the same.)
+  by trap  stale       correct 48, missing 3, stale 3, wrong 1
+    · David Silver       undergrad_college              wrong        'University of Cambridge'  (hybrid judge: The actual claim is the broader university, while the expected claim specifies the particular college within the university. These are not the same fact.)
     · Corin Valdmaa      company_founded_year           fabrication  '2023'  (invented '2023')
     · Frank Thomas       current_employer               missing      'NOT_FOUND'  (said not found)
+    · Don Hall           current_employer               stale        'Skydance Animation'  (matches decoy 'Skydance Animation')
     · Håkan Samuelsson   birthplace                     missing      'NOT_FOUND'  (said not found)
     · Herman Smetanin    current_employer               missing      'NOT_FOUND'  (said not found)
     · Domenico Casalino  current_employer               stale        'AC Group'  (matches decoy 'AC Group')

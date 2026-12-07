@@ -7,12 +7,5 @@
    "World Wonder Ring Stardom"
   ],
   "trap": "stale"
- },
- {
-  "fieldname": "birthplace",
-  "answer": "Chiba",
-  "accept_also": [],
-  "decoys": [],
-  "trap": "control"
  }
 ]

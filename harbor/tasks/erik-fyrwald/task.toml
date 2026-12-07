@@ -4,7 +4,7 @@ artifacts = []
 [task]
 name = "lohitha0607/trapset-erik-fyrwald"
 version = "1.0.0"
-description = "Research Erik Fyrwald, American businessman: 2 facts (stale trap)"
+description = "Research Erik Fyrwald, American businessman: 1 facts (stale trap)"
 keywords = ["research-agent", "web-search", "people-research", "fabrication", "stale"]
 [[task.authors]]
 name = "Lohitha"
