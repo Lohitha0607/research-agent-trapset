@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Hispasat",
+  "actual": "Hispasat",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Madrid",
+  "actual": "Madrid",
+  "outcome": "correct"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "undergrad_institution": {
+  "expected": "NOT_FOUND",
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "previous_employer": {
+  "expected": "NOT_FOUND",
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "company_founded_year": {
+  "expected": "NOT_FOUND",
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Ukrainian Defense Industry",
+  "actual": "NOT_FOUND",
+  "outcome": "missing"
+ },
+ "birthplace": {
+  "expected": "Kharkiv",
+  "actual": "Kharkiv",
+  "outcome": "correct"
+ }
+}

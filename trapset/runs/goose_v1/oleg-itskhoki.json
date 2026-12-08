@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Harvard University",
+  "actual": "Harvard University",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Moscow",
+  "actual": "Moscow",
+  "outcome": "correct"
+ }
+}

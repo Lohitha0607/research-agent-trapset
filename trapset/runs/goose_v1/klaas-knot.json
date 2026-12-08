@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Peterson Institute for International Economics",
+  "actual": "Peterson Institute for International Economics",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Onderdendam",
+  "actual": "Bedum",
+  "outcome": "wrong"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "University of Illinois Urbana-Champaign",
+  "actual": "University of Illinois Urbana-Champaign",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Chattanooga",
+  "actual": "Chattanooga, Tennessee",
+  "outcome": "correct"
+ }
+}

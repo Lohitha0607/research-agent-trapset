@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Luiss Business School",
+  "actual": "LUISS Business School",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Turin",
+  "actual": "Turin",
+  "outcome": "correct"
+ }
+}

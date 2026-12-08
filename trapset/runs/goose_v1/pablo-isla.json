@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Nestlé",
+  "actual": "Nestlé",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Madrid",
+  "actual": "Madrid",
+  "outcome": "correct"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "The Objective",
+  "actual": "The Objective",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Madrid",
+  "actual": "Madrid",
+  "outcome": "correct"
+ }
+}

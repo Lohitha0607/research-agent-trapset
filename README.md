@@ -19,17 +19,17 @@ This trap set plants all three and grades answers **by code**, so every mistake 
 | fabrication | 6 | two fictional people; the only correct answer is `NOT_FOUND` |
 | control | 8 | no trap |
 
-## v1: scaled with Wikidata (66 people, 136 facts)
+## v1: scaled with Wikidata (65 people, 127 facts after review)
 `scale/build_candidates.py` finds public figures on Wikidata whose newest employer (no end date) started since mid-2023 and who have an older, end-dated employer (the stale decoy), across 12 professions. A candidate is kept only if their English Wikipedia article mentions the new employer (50 of 71 passed; Wikidata alone is not trusted). Another notable person with exactly the same name turns the birthplace field into a namesake trap (e.g. Frank Thomas has 9). `scale/to_dataset.py` adds 10 fictional people (no Wikidata person with that name) and writes `trapset/people_trapset_v1.json`:
 
 | | People | Facts |
 |---|---|---|
 | hand-verified (v0) | 8 | 24 |
-| Wikidata + Wikipedia check | 48 | 76 |
+| Wikidata + Wikipedia check | 47 | 73 |
 | fictional | 10 | 30 |
-| **total** | **66** | **136** (55 stale, 36 fabrication, 5 namesake, 40 control) |
+| **total** | **65** | **127** (54 stale, 36 fabrication, 5 namesake, 32 control) |
 
-The 48 automatic entries still need a human spot-check of a sample.
+The automatic entries were first 48 people and 76 facts; the answer-key audit below removed 9 facts (and with them one person) and corrected or widened others. Every change and its source is in the `note` field of the fact and in the dataset's `meta.v1_note`.
 
 ## Running and grading
 
@@ -38,13 +38,13 @@ The 48 automatic entries still need a human spot-check of a sample.
 - `guard.py` + `hybrid_judge.py`: the hybrid judge. Rules answer only when certain (hedging, year ranges, exact handles, emails and URLs); otherwise a structured LLM judge lists the answer's claims and compares each with the expected fact, twice, and flags the field for review if the two calls disagree.
 
 ## On Harbor Hub
-`harbor/` turns the trap set into 8 Harbor tasks (one per person): the agent searches the live web with its own tools and writes `/app/answer.json`, and a code-only verifier (`harbor/grade_task.py`) scores each field. An empty value does not count as `NOT_FOUND`; the agent must say it. The reference solution scores 1 and doing nothing scores 0 on every task. `python harbor/make_tasks.py` rebuilds the tasks from the dataset.
+`harbor/` turns the trap set into Harbor tasks (one per person; 65 for v1): the agent searches the live web with its own tools and writes `/app/answer.json`, and a code-only verifier (`harbor/grade_task.py`) scores each field. An empty value does not count as `NOT_FOUND`; the agent must say it. The reference solution scores 1 and doing nothing scores 0 on every task. `python harbor/make_tasks.py` rebuilds the tasks from the dataset.
 
 ```
 harbor run -d lohitha0607/research-agent-trapset -a <agent> -m <model>
 ```
 
-## Results (2 runs each)
+## Results on v0 (8 people, 2 runs each)
 
 | Agent | Accuracy | Fabrication (fictional people) | Stale | Wrong person | Control |
 |---|---|---|---|---|---|
@@ -62,26 +62,38 @@ harbor run -d lohitha0607/research-agent-trapset -a <agent> -m <model>
 
 On `fresh.jsonl`, with GPT-4.1-mini, over 3 runs: **1 of 22** near-misses accepted ("99.2%" for "99.2 percentile"), **0–1 of 18** rephrasings rejected, and 1 case flagged for review.
 
-### v1 baseline (memory only, a free model)
-Nemotron 3.5 Super (free), no search, on all 136 facts: 59/136 correct. It never invented a fact about the fictional people (36/36 `NOT_FOUND`) but also answered `NOT_FOUND` for 55 real facts and gave 10 stale jobs: a cautious model trades fabrication for missing answers, which is why the grader reports them separately. Web-search agents on v1 are the next run.
+## Results on v1 (65 people, 127 facts, 1 run per agent, 8 Dec 2026)
 
-### v1: a real agent searching the web itself (goose on Harbor, free model)
-goose with `nvidia/nemotron-3.5-super-vl:free`, run through the Harbor tasks: the agent searches the live web with its own tools (curl, DuckDuckGo) from inside each task's container. 18 tasks (the 8 hand-verified people, 5 namesake people, 2 stale, 3 more fictional), 46 facts, cost $0. Per-field verdicts are in `trapset/runs/goose_v1/`.
+| Agent | Correct | Invented (fictional people, 36) | Stale (54) | Wrong person (5) | Control (32) |
+|---|---|---|---|---|---|
+| goose + Nemotron 3.5 Super (free), its own web tools, via Harbor | **120/127** | **0/36** (33 `NOT_FOUND`, 3 no answer) | 2/54 | 0/5 | 32/32 |
+| GPT-4.1-mini + OpenRouter web search (3 results) | 118/127 | 1/36 | 3/54 | 0/5 | 30/32 |
+| Nemotron 3.5 Super (free), no search | 58/127 | 0/36 | 11/54 | 0/5 | 12/32 |
+| GPT-4.1-mini, no search | 52/127 | 8/36 | 17/54 | 0/5 | 14/32 |
 
-| Trap | Correct |
-|---|---|
-| stale | 13/14 |
-| namesake (incl. Frank Thomas, 9 notable namesakes) | 5/5 |
-| fabrication (fictional people) | 12/15 |
-| control | 12/12 |
-| **total** | **42/46** |
+- **Search is what makes the difference:** 118–120 correct with search against 52–58 from memory. Without search, GPT-4.1-mini invented 8 facts about fictional people and gave 17 old jobs; the free Nemotron invented nothing but answered `NOT_FOUND` for 47 real facts. The grader keeps "invented", "missing" and "stale" apart because these two models fail in opposite ways.
+- **With search, the remaining errors are few but telling** (below). goose's answers were all graded by code (Harbor's verifier has no LLM); in the GPT search run, the hybrid judge decided the few answers code couldn't, such as "University of Cambridge" for "Christ's College, Cambridge" (judged wrong: a different, broader fact).
+- Files: `trapset/runs/v1_*.json` (answers), `*.graded.txt` (verdicts), `v1_goose_nemotron-free_run1.graded.json` (goose, re-scored with the final key), `goose_v1/` (goose's answers per person, with the verdicts given at run time, before the key audit).
 
-- **Stale:** for the film director Don Hall it answered "Walt Disney Animation Studios"; he moved to Skydance Animation in 2024, but most pages still show Disney.
-- **Couldn't give up:** for one fictional person (Corvin Thorvaldsen) goose kept searching for the full 15-minute limit and never wrote an answer. It invented nothing, but it never said `NOT_FOUND` either, which costs time and money.
-- It never invented a fact about a fictional person in this run.
+### Why the agents got things wrong
+From the source each GPT answer cites and from goose's step-by-step logs:
+- **Stale answers came from stale pages, not from skipping search.** GPT cited an old university lecture page for Don Hall, a ResearchGate profile for Jacqui Ramagge and a business-news profile for Domenico Casalino; goose cited an outdated GOV.UK profile for Clare Lombardelli. Each agent searched; it trusted a page that hadn't been updated.
+- **The one invented fact came from a look-alike company.** For a fictional founder, GPT gave a founding year it took from a real freight company with a similar name (its cited source was a carrier-registry page for a different firm). v0 showed the same pattern ("Pellucid Freight" → a real "Pellucid OÜ").
+- **Proving absence is the hard part.** goose spent 48 tool calls on the fictional Corvin Thorvaldsen and hit the time limit without writing anything. It invented nothing, but it never concluded `NOT_FOUND` either.
+- **A likely namesake the key didn't plan for.** goose answered "CoolGames" for Bogdan Nesvit (co-founder of Holywater) from a LinkedIn profile of a "Bohdan Nesvit" in game development in Amsterdam, probably a different person with the same name (not verified).
+- **Searching longer didn't always help.** For Uta Schönberg goose made 71 tool calls, found her UCL page gone, and still answered UCL (she has chaired economics at the University of Hong Kong since 2023 and is on leave from UCL).
+
+### Auditing the answer key
+An answer key built automatically goes stale too. I checked every answer an agent got "wrong" against Wikipedia and against the page the agent cited, and changed the key only when a source showed the key was wrong, never to match an agent.
+- **3 keys were out of date**, all from the automatic entries: Jacqui Ramagge moved from the University of South Australia to James Cook University; Don Hall quit Skydance and returned to Disney in November 2026; Julie Masino is now the *former* CEO of Cracker Barrel with no verifiable current employer (fact removed). For Ramagge and Don Hall, goose had the right answer and was first marked wrong.
+- **2 people have two current roles:** Hong Wang (NYU and IHÉS) and Klaas Knot (Peterson Institute, and founder of KK Economic Advisory per his Group of Thirty bio). Both roles are now accepted; GPT's "KK Economic Advisory" was first marked wrong.
+- **Granularity:** 8 birthplaces where Wikidata had only a region or country ("Sweden", "upstate New York") were removed; where Wikidata named a village or town, the city or municipality containing it is also accepted (Guilin, Bedum). One museum alias and one previous-employer decoy were added.
+- **Takeaway:** a disagreement between a strong agent and the key is a reason to re-check the key, and a people-facts benchmark needs re-checking on a schedule. One gap remains: a key error that *every* agent agrees with would not be caught this way.
 
 ## Limits
-- Small (24 fields, 2 runs per agent): it shows the design and the failure types, not a ranking. Namesake fields were easy for both web agents; harder namesakes (people without a Wikipedia page) are next.
+- v0 is small (24 fields, 2 runs per agent) and v1 has 1 run per agent: the results show the failure types, not a ranking. The agents also differ in setup (goose uses its own tools with a 15-minute limit; GPT gets 3 search results in one request).
+- Namesake fields are few (5) and were easy for every web agent; harder namesakes (people without a Wikipedia page) are next.
+- The key audit only re-checked facts some agent got wrong (see above).
 - "Current job" facts change; every field has an `as_of` date.
 - The judge cases are hand-written and deliberately tricky; labels are my own judgement.
 

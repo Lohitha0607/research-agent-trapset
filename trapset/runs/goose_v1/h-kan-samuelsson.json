@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Volvo Cars",
+  "actual": "Volvo Cars",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Motala",
+  "actual": "Motala",
+  "outcome": "correct"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "European Space Agency",
+  "actual": "European Space Agency",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Kiel",
+  "actual": "Kiel",
+  "outcome": "correct"
+ }
+}

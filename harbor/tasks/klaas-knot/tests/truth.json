@@ -2,7 +2,9 @@
  {
   "fieldname": "current_employer",
   "answer": "Peterson Institute for International Economics",
-  "accept_also": [],
+  "accept_also": [
+   "KK Economic Advisory"
+  ],
   "decoys": [
    "De Nederlandsche Bank",
    "International Monetary Fund"
@@ -12,7 +14,9 @@
  {
   "fieldname": "birthplace",
   "answer": "Onderdendam",
-  "accept_also": [],
+  "accept_also": [
+   "Bedum"
+  ],
   "decoys": [],
   "trap": "control"
  }

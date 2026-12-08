@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Polestar",
+  "actual": "Polestar",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Bocholt",
+  "actual": "Bocholt",
+  "outcome": "correct"
+ }
+}

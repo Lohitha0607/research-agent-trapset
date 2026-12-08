@@ -6,7 +6,7 @@ Can a web research agent avoid the three mistakes that matter most when it looks
 - **stale facts**: an old job reported as the current one
 - **invented facts**: an answer for someone who doesn't exist online
 
-66 tasks, one per person, 136 facts in total, public professional facts only. 8 people were verified by hand; 48 come from Wikidata (a recent job change with an end-dated older job) and were kept only if their English Wikipedia article confirms the current employer; 10 are fictional (no Wikidata person with that name). As of December 2026. The agent searches the live web with its own tools and writes `/app/answer.json`; it must write `NOT_FOUND` when a fact can't be found.
+65 tasks, one per person, 127 facts in total, public professional facts only. 8 people were verified by hand; 47 come from Wikidata (a recent job change with an end-dated older job) and were kept only if their English Wikipedia article confirms the current employer, then audited against Wikipedia after the first agent runs (out-of-date keys fixed, region-level birthplaces removed); 10 are fictional (no Wikidata person with that name). As of December 2026. The agent searches the live web with its own tools and writes `/app/answer.json`; it must write `NOT_FOUND` when a fact can't be found.
 
 | Trap | Tasks |
 |---|---|

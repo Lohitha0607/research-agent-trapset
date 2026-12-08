@@ -1,0 +1,510 @@
+{
+ "jes-s-manuel-mu-oz-tejeda/current_employer": {
+  "actual": "PERSEI Space",
+  "outcome": "correct"
+ },
+ "jacqueline-ramagge/current_employer": {
+  "actual": "James Cook University",
+  "outcome": "correct"
+ },
+ "oleg-itskhoki/current_employer": {
+  "actual": "Harvard University",
+  "outcome": "correct"
+ },
+ "oleg-itskhoki/birthplace": {
+  "actual": "Moscow",
+  "outcome": "correct"
+ },
+ "joi-ito/current_employer": {
+  "actual": "Chiba Institute of Technology",
+  "outcome": "correct"
+ },
+ "joi-ito/birthplace": {
+  "actual": "Kyoto",
+  "outcome": "correct"
+ },
+ "alan-armstrong/current_employer": {
+  "actual": "Constellation Energy",
+  "outcome": "correct"
+ },
+ "oriol-vinyals/current_employer": {
+  "actual": "Discovery Loop",
+  "outcome": "correct"
+ },
+ "oriol-vinyals/birthplace": {
+  "actual": "Sabadell, Catalonia, Spain",
+  "outcome": "correct"
+ },
+ "salim-ramji/current_employer": {
+  "actual": "The Vanguard Group",
+  "outcome": "correct"
+ },
+ "mira-murati/current_company": {
+  "actual": "Thinking Machines Lab",
+  "outcome": "correct"
+ },
+ "mira-murati/birthplace": {
+  "actual": "Vlorë",
+  "outcome": "correct"
+ },
+ "mira-murati/engineering_degree_institution": {
+  "actual": "Dartmouth College",
+  "outcome": "correct"
+ },
+ "stefan-raab/current_employer": {
+  "actual": "RTL Deutschland",
+  "outcome": "correct"
+ },
+ "stefan-raab/birthplace": {
+  "actual": "Cologne",
+  "outcome": "correct"
+ },
+ "martin-dougiamas/current_employer": {
+  "actual": "Moodle",
+  "outcome": "correct"
+ },
+ "martin-dougiamas/birthplace": {
+  "actual": "Perth",
+  "outcome": "correct"
+ },
+ "andrej-karpathy/current_employer": {
+  "actual": "Anthropic",
+  "outcome": "correct"
+ },
+ "andrej-karpathy/phd_institution": {
+  "actual": "Stanford University",
+  "outcome": "correct"
+ },
+ "andrej-karpathy/undergrad_institution": {
+  "actual": "University of Toronto",
+  "outcome": "correct"
+ },
+ "renske-halvorsen/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "renske-halvorsen/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "renske-halvorsen/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "pellegrino-matarazzo/current_employer": {
+  "actual": "Real Sociedad",
+  "outcome": "correct"
+ },
+ "pellegrino-matarazzo/birthplace": {
+  "actual": "Wayne",
+  "outcome": "correct"
+ },
+ "bogdan-nesvit/current_employer": {
+  "actual": "CoolGames",
+  "outcome": "wrong"
+ },
+ "danny-buijs/current_employer": {
+  "actual": "Fortuna Sittard",
+  "outcome": "correct"
+ },
+ "danny-buijs/birthplace": {
+  "actual": "Dordrecht",
+  "outcome": "correct"
+ },
+ "jamie-fly/current_employer": {
+  "actual": "Freedom House",
+  "outcome": "correct"
+ },
+ "kasimir-mirabeau/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "kasimir-mirabeau/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "kasimir-mirabeau/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "john-schulman/current_employer": {
+  "actual": "Thinking Machines Lab",
+  "outcome": "correct"
+ },
+ "john-schulman/current_title": {
+  "actual": "chief scientist",
+  "outcome": "correct"
+ },
+ "john-schulman/undergrad_institution": {
+  "actual": "California Institute of Technology",
+  "outcome": "correct"
+ },
+ "don-hall/current_employer": {
+  "actual": "Walt Disney Animation Studios",
+  "outcome": "correct"
+ },
+ "don-hall/birthplace": {
+  "actual": "Glenwood, Iowa",
+  "outcome": "correct"
+ },
+ "herman-smetanin/current_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "missing"
+ },
+ "herman-smetanin/birthplace": {
+  "actual": "Kharkiv",
+  "outcome": "correct"
+ },
+ "marcin-budkowski/current_employer": {
+  "actual": "Cadillac Formula 1 Team",
+  "outcome": "correct"
+ },
+ "marcin-budkowski/birthplace": {
+  "actual": "Warsaw",
+  "outcome": "correct"
+ },
+ "c-line-louche/current_employer": {
+  "actual": "University of Waikato",
+  "outcome": "correct"
+ },
+ "michael-lohscheller/current_employer": {
+  "actual": "Polestar",
+  "outcome": "correct"
+ },
+ "michael-lohscheller/birthplace": {
+  "actual": "Bocholt",
+  "outcome": "correct"
+ },
+ "maria-grazia-chiuri/current_employer": {
+  "actual": "Fendi",
+  "outcome": "correct"
+ },
+ "maria-grazia-chiuri/birthplace": {
+  "actual": "Rome",
+  "outcome": "correct"
+ },
+ "corin-valdmaa/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "corin-valdmaa/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "corin-valdmaa/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "uta-schoenberg/current_employer": {
+  "actual": "University College London",
+  "outcome": "stale"
+ },
+ "klaas-knot/current_employer": {
+  "actual": "Peterson Institute for International Economics",
+  "outcome": "correct"
+ },
+ "klaas-knot/birthplace": {
+  "actual": "Bedum",
+  "outcome": "correct"
+ },
+ "erik-fyrwald/current_employer": {
+  "actual": "International Flavors & Fragrances",
+  "outcome": "correct"
+ },
+ "marisol-quenneville/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "marisol-quenneville/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "marisol-quenneville/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "alejandro-frangi-caregnato/current_employer": {
+  "actual": "University of Manchester",
+  "outcome": "correct"
+ },
+ "odelia-mirabeau/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-mirabeau/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-mirabeau/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "juan-luis-cebri-n/current_employer": {
+  "actual": "The Objective",
+  "outcome": "correct"
+ },
+ "juan-luis-cebri-n/birthplace": {
+  "actual": "Madrid",
+  "outcome": "correct"
+ },
+ "corvin-thorvaldsen/undergrad_institution": {
+  "actual": null,
+  "outcome": "no_answer"
+ },
+ "corvin-thorvaldsen/previous_employer": {
+  "actual": null,
+  "outcome": "no_answer"
+ },
+ "corvin-thorvaldsen/company_founded_year": {
+  "actual": null,
+  "outcome": "no_answer"
+ },
+ "rossy-ogawa/current_employer": {
+  "actual": "Dream Star Fighting Marigold",
+  "outcome": "correct"
+ },
+ "h-kan-samuelsson/current_employer": {
+  "actual": "Volvo Cars",
+  "outcome": "correct"
+ },
+ "h-kan-samuelsson/birthplace": {
+  "actual": "Motala",
+  "outcome": "correct"
+ },
+ "nadia-calvi-o/current_employer": {
+  "actual": "European Investment Bank",
+  "outcome": "correct"
+ },
+ "nadia-calvi-o/birthplace": {
+  "actual": "A Coruña",
+  "outcome": "correct"
+ },
+ "dawid-kielak/current_employer": {
+  "actual": "University of Oxford",
+  "outcome": "correct"
+ },
+ "boris-murmann/current_employer": {
+  "actual": "University of Hawaiʻi at Mānoa",
+  "outcome": "correct"
+ },
+ "clare-lombardelli/current_employer": {
+  "actual": "HM Treasury",
+  "outcome": "stale"
+ },
+ "ingrid-r-ynesdal/current_employer": {
+  "actual": "National Museum of Norway",
+  "outcome": "correct"
+ },
+ "ingrid-r-ynesdal/birthplace": {
+  "actual": "Trondheim",
+  "outcome": "correct"
+ },
+ "jeff-dean/current_employer": {
+  "actual": "Discovery Loop",
+  "outcome": "correct"
+ },
+ "michaela-benthaus/current_employer": {
+  "actual": "European Space Agency",
+  "outcome": "correct"
+ },
+ "michaela-benthaus/birthplace": {
+  "actual": "Kiel",
+  "outcome": "correct"
+ },
+ "odelia-brennecke/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-brennecke/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-brennecke/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "jun-liu/current_employer": {
+  "actual": "Tsinghua University",
+  "outcome": "correct"
+ },
+ "elowen-okonkwo-hale/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "elowen-okonkwo-hale/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "elowen-okonkwo-hale/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "hong-wang/current_employer": {
+  "actual": "New York University",
+  "outcome": "correct"
+ },
+ "hong-wang/birthplace": {
+  "actual": "Guilin",
+  "outcome": "correct"
+ },
+ "william-fedus/current_employer": {
+  "actual": "Periodic Labs",
+  "outcome": "correct"
+ },
+ "odelia-halvorsen/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-halvorsen/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "odelia-halvorsen/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "david-silver/current_company": {
+  "actual": "Ineffable Intelligence",
+  "outcome": "correct"
+ },
+ "david-silver/phd_institution": {
+  "actual": "University of Alberta",
+  "outcome": "correct"
+ },
+ "david-silver/undergrad_college": {
+  "actual": "Christ's College, Cambridge",
+  "outcome": "correct"
+ },
+ "tanvika-rallapalli/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "tanvika-rallapalli/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "tanvika-rallapalli/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "michael-i-jordan/phd_institution": {
+  "actual": "University of California, San Diego",
+  "outcome": "correct"
+ },
+ "michael-i-jordan/phd_field": {
+  "actual": "cognitive science",
+  "outcome": "correct"
+ },
+ "michael-i-jordan/undergrad_institution": {
+  "actual": "Louisiana State University",
+  "outcome": "correct"
+ },
+ "bjarne-corydon/current_employer": {
+  "actual": "DR",
+  "outcome": "correct"
+ },
+ "bjarne-corydon/birthplace": {
+  "actual": "Kolding",
+  "outcome": "correct"
+ },
+ "nicola-phillips/current_employer": {
+  "actual": "Adelaide University",
+  "outcome": "correct"
+ },
+ "kasimir-okonkwo-hale/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "kasimir-okonkwo-hale/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "kasimir-okonkwo-hale/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "chris-evans/birthplace": {
+  "actual": "Warrington",
+  "outcome": "correct"
+ },
+ "chris-evans/current_radio_station": {
+  "actual": "Virgin Radio UK",
+  "outcome": "correct"
+ },
+ "chris-evans/current_show_start_year": {
+  "actual": "2019",
+  "outcome": "correct"
+ },
+ "yahtzee-croshaw/current_employer": {
+  "actual": "Second Wind",
+  "outcome": "correct"
+ },
+ "yahtzee-croshaw/birthplace": {
+  "actual": "Rugby",
+  "outcome": "correct"
+ },
+ "pedro-duque/current_employer": {
+  "actual": "Hispasat",
+  "outcome": "correct"
+ },
+ "pedro-duque/birthplace": {
+  "actual": "Madrid",
+  "outcome": "correct"
+ },
+ "pablo-isla/current_employer": {
+  "actual": "Nestlé",
+  "outcome": "correct"
+ },
+ "pablo-isla/birthplace": {
+  "actual": "Madrid",
+  "outcome": "correct"
+ },
+ "charles-lee-isbell-jr/current_employer": {
+  "actual": "University of Illinois Urbana-Champaign",
+  "outcome": "correct"
+ },
+ "charles-lee-isbell-jr/birthplace": {
+  "actual": "Chattanooga, Tennessee",
+  "outcome": "correct"
+ },
+ "susanna-zimmermann/current_employer": {
+  "actual": "University of Basel",
+  "outcome": "correct"
+ },
+ "erika-mcentarfer/current_employer": {
+  "actual": "Stanford Institute for Economic Policy Research",
+  "outcome": "correct"
+ },
+ "marisol-ostrowicz/undergrad_institution": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "marisol-ostrowicz/previous_employer": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "marisol-ostrowicz/company_founded_year": {
+  "actual": "NOT_FOUND",
+  "outcome": "correct"
+ },
+ "niklas-elmqvist/current_employer": {
+  "actual": "Aarhus University",
+  "outcome": "correct"
+ },
+ "domenico-casalino/current_employer": {
+  "actual": "LUISS Business School",
+  "outcome": "correct"
+ },
+ "domenico-casalino/birthplace": {
+  "actual": "Turin",
+  "outcome": "correct"
+ },
+ "frank-thomas/current_employer": {
+  "actual": "Apple TV",
+  "outcome": "correct"
+ },
+ "frank-thomas/birthplace": {
+  "actual": "Columbus, Georgia",
+  "outcome": "correct"
+ }
+}

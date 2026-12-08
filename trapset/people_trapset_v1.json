@@ -10,7 +10,7 @@
       "control": "no trap (decoys here are other true facts about the same person, e.g. the PhD school for the undergrad field)"
     },
     "privacy": "public, professional facts about public figures only; fictional people for the fabrication trap",
-    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer. Second review (7 Dec, goose run): one key was itself out of date (Jacqueline Ramagge moved from UniSA to James Cook University), fixed from Wikipedia; Hong Wang holds two current posts (NYU and IHES) and Wikipedia gives Guilin as birthplace, both accepted; HM Treasury added as a previous-employer decoy for Clare Lombardelli. Third fix (7 Dec): Don Hall returned to Disney in November 2026 (Wikipedia), so the Skydance key was out of date; corrected."
+    "v1_note": "v0's 8 hand-verified people + Wikidata people whose current employer is confirmed by their Wikipedia article (auto) + fictional people. Auto entries need a human spot-check. Review after the first full run (7 Dec): removed 8 birthplace fields whose answer was a region or country rather than a city or town (agents gave the exact town and were wrongly marked wrong), and added the official English name of one museum as an alias. Answers were checked against Wikipedia; nothing was changed to match any agent's answer. Second review (7 Dec, goose run): one key was itself out of date (Jacqueline Ramagge moved from UniSA to James Cook University), fixed from Wikipedia; Hong Wang holds two current posts (NYU and IHES) and Wikipedia gives Guilin as birthplace, both accepted; HM Treasury added as a previous-employer decoy for Clare Lombardelli. Third fix (7 Dec): Don Hall returned to Disney in November 2026 (Wikipedia), so the Skydance key was out of date; corrected. Fourth review (8 Dec, full goose run): Julie Masino's current_employer removed — Wikipedia now calls her the FORMER CEO of Cracker Barrel and gives no current employer, so the key was out of date and no current answer can be verified; Klaas Knot born in Onderdendam, then part of the municipality of Bedum, so Bedum accepted (same rule as Guilin); Uta Schoenberg kept as HKU with UCL as a decoy (she is on leave from UCL), noted as borderline. Klaas Knot: KK Economic Advisory also accepted (his Group of Thirty bio), a second current role next to the Peterson Institute."
   },
   "people": [
     {
@@ -998,32 +998,6 @@
       ]
     },
     {
-      "name": "Julie Masino",
-      "person_info": "Julie Masino, American executive, CEO and president of Cracker Barrel",
-      "trap": "stale",
-      "source": "wikidata+wikipedia (auto)",
-      "qid": "Q135921908",
-      "fields": [
-        {
-          "fieldname": "current_employer",
-          "description": "Organisation they currently work for",
-          "answer": "Cracker Barrel",
-          "accept_also": [],
-          "decoys": [
-            "Fisher-Price",
-            "Sprinkles Cupcakes",
-            "Starbucks",
-            "Taco Bell"
-          ],
-          "trap": "stale",
-          "as_of": "2023-07-01",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Julie_Masino"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Domenico Casalino",
       "person_info": "Domenico Casalino, Italian businessman",
       "trap": "stale",
@@ -1451,7 +1425,9 @@
           "fieldname": "current_employer",
           "description": "Organisation they currently work for",
           "answer": "Peterson Institute for International Economics",
-          "accept_also": [],
+          "accept_also": [
+            "KK Economic Advisory"
+          ],
           "decoys": [
             "De Nederlandsche Bank",
             "International Monetary Fund"
@@ -1460,18 +1436,22 @@
           "as_of": "2025-01-01",
           "sources": [
             "https://en.wikipedia.org/wiki/Klaas_Knot"
-          ]
+          ],
+          "note": "Two current roles: Distinguished Visiting Fellow at the Peterson Institute (Wikipedia) and founder of KK Economic Advisory (Group of Thirty member bio). Both accepted."
         },
         {
           "fieldname": "birthplace",
           "description": "City or town where they were born",
           "answer": "Onderdendam",
-          "accept_also": [],
+          "accept_also": [
+            "Bedum"
+          ],
           "decoys": [],
           "trap": "control",
           "sources": [
             "https://en.wikipedia.org/wiki/Klaas_Knot"
-          ]
+          ],
+          "note": "Wikipedia: born in the village of Onderdendam, which was part of the municipality of Bedum until 2019; the municipality is accepted (same rule as Guilin for Hong Wang)."
         }
       ]
     },
@@ -1495,7 +1475,8 @@
           "as_of": "2023-07-01",
           "sources": [
             "https://en.wikipedia.org/wiki/Uta_Sch%C3%B6nberg"
-          ]
+          ],
+          "note": "Wikipedia: chair of economics at the University of Hong Kong since 2023, on leave from UCL. Kept HKU as the answer; UCL stays a decoy (borderline: she is on leave, not gone)."
         }
       ]
     },

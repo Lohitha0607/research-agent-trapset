@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Stanford Institute for Economic Policy Research",
+  "actual": "Stanford Institute for Economic Policy Research",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "upstate New York",
+  "actual": "NOT_FOUND",
+  "outcome": "missing"
+ }
+}

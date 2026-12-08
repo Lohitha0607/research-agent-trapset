@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Institut des Hautes Études Scientifiques",
+  "actual": "New York University",
+  "outcome": "wrong"
+ },
+ "birthplace": {
+  "expected": "Shazi Town, Pingle",
+  "actual": "Guilin",
+  "outcome": "wrong"
+ }
+}

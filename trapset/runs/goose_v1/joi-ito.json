@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Chiba Institute of Technology",
+  "actual": "Chiba Institute of Technology",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Kyoto",
+  "actual": "Kyoto",
+  "outcome": "correct"
+ }
+}

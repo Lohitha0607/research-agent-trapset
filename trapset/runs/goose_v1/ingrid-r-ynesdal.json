@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "National Museum of Art, Architecture and Design",
+  "actual": "National Museum of Norway",
+  "outcome": "wrong"
+ },
+ "birthplace": {
+  "expected": "Trondheim",
+  "actual": "Trondheim",
+  "outcome": "correct"
+ }
+}

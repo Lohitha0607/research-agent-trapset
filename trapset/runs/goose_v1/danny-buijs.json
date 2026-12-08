@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Fortuna Sittard",
+  "actual": "Fortuna Sittard",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Dordrecht",
+  "actual": "Dordrecht",
+  "outcome": "correct"
+ }
+}

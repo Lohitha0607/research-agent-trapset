@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "European Investment Bank",
+  "actual": "European Investment Bank",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "A Coruña",
+  "actual": "A Coruña",
+  "outcome": "correct"
+ }
+}

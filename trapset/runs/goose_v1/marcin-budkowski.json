@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Cadillac Formula 1 Team",
+  "actual": "Cadillac Formula 1 Team",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Warsaw",
+  "actual": "Warsaw",
+  "outcome": "correct"
+ }
+}

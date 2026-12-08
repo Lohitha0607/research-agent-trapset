@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "International Flavors & Fragrances",
+  "actual": "International Flavors & Fragrances",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "West Virginia",
+  "actual": "NOT_FOUND",
+  "outcome": "missing"
+ }
+}

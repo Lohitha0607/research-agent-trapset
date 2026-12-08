@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "DR",
+  "actual": "DR",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Kolding",
+  "actual": "Kolding",
+  "outcome": "correct"
+ }
+}

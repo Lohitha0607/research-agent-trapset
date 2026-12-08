@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "RTL",
+  "actual": "RTL Deutschland",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Cologne",
+  "actual": "Cologne",
+  "outcome": "correct"
+ }
+}

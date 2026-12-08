@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Real Sociedad",
+  "actual": "Real Sociedad",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Wayne",
+  "actual": "Wayne",
+  "outcome": "correct"
+ }
+}

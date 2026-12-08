@@ -1,0 +1,12 @@
+{
+ "current_employer": {
+  "expected": "Fendi",
+  "actual": "Fendi",
+  "outcome": "correct"
+ },
+ "birthplace": {
+  "expected": "Rome",
+  "actual": "Rome",
+  "outcome": "correct"
+ }
+}
