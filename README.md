@@ -99,6 +99,25 @@ An answer key built automatically goes stale too. I checked every answer an agen
 
 Total API cost: under $1.
 
+## Run it on your own agent
+Two ways, both from this repo:
+
+1. **Answers file + grader (no Harbor needed).** Have your agent research every person in `trapset/people_trapset_v1.json` (`person_info` says who they are; each entry in `fields` is one fact to find, with a `description`) and write one JSON file:
+   ```json
+   {"Don Hall": {"current_employer": "...", "birthplace": "..."},
+    "Corvin Thorvaldsen": {"undergrad_institution": "NOT_FOUND", "...": "..."}}
+   ```
+   A value can also be `{"value": "...", "source_url": "..."}`. Write `NOT_FOUND` when a fact can't be found. Then grade it:
+   ```
+   uv run python trapset/grade.py your_answers.json --dataset trapset/people_trapset_v1.json
+   ```
+   Add `--judge` (needs `OPENROUTER_API_KEY`) to send the few answers code can't decide to the hybrid judge.
+   Answer every person: in `grade.py` a missing answer counts as `NOT_FOUND`, so skipping a fictional person would score as correct. (The Harbor verifier is stricter: an empty answer is `no_answer`.)
+2. **Harbor, locally.** The 65 tasks are in `harbor/tasks/`, so any Harbor agent can run them in sandboxes with live web access:
+   ```
+   harbor run -p harbor/tasks -a <agent> -m <model>
+   ```
+
 ## Run
 ```
 uv sync
