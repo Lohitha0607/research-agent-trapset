@@ -8,6 +8,14 @@ Research agents look people and companies up on the web. Three mistakes matter m
 
 This trap set plants all three and grades answers **by code**, so every mistake is labelled with its cause. A hybrid LLM judge handles only the answers code can't decide.
 
+## Key findings (v1: 65 people, 127 facts)
+- **Search is what makes the difference:** 118–120 of 127 correct with web search, 52–58 from memory.
+- **With search, agents rarely invent:** goose 0 of 36 facts about fictional people, GPT-4.1-mini 1 (without search, GPT-4.1-mini invented 8).
+- **Stale pages are the main remaining risk:** agents searched, but trusted pages that hadn't been updated (2–3 old jobs out of 54).
+- **Proving absence is hard:** goose made 48 tool calls on one fictional person and ran out of time without concluding `NOT_FOUND`.
+- **Answer keys go stale too:** auditing the key found 3 facts out of date; twice the agent was right and the key was wrong. A people-facts benchmark needs re-checking on a schedule.
+- 1 run per agent: the results show the kinds of mistakes, not a ranking (details and limits below).
+
 ## The dataset
 
 `trapset/people_trapset_v0.json`: **8 people, 24 fields**, public professional facts only, each verified with a source (as of 6 Dec 2026). The layout is a common `people_data.json` format (`person_info`, `name`, `fields[fieldname, description, answer, accept_also]`) plus keys the grader uses: `trap`, `decoys`, `as_of`, `sources`.
@@ -37,7 +45,7 @@ The automatic entries were first 48 people and 76 facts; the answer-key audit be
 - `trapset/grade.py`: code first (answer + aliases, decoys, `NOT_FOUND`, hedging). Outcomes: correct, missing, fabrication, wrong_person, stale, hedged, wrong. `--judge` sends the rest to the hybrid judge.
 - `guard.py` + `hybrid_judge.py`: the hybrid judge. Rules answer only when certain (hedging, year ranges, exact handles, emails and URLs); otherwise a structured LLM judge lists the answer's claims and compares each with the expected fact, twice, and flags the field for review if the two calls disagree.
 
-## On Harbor Hub
+## On Harbor Hub (public, v1.2.0, 11 Dec 2026)
 `harbor/` turns the trap set into Harbor tasks (one per person; 65 for v1): the agent searches the live web with its own tools and writes `/app/answer.json`, and a code-only verifier (`harbor/grade_task.py`) scores each field. An empty value does not count as `NOT_FOUND`; the agent must say it. The reference solution scores 1 and doing nothing scores 0 on every task. `python harbor/make_tasks.py` rebuilds the tasks from the dataset.
 
 ```
